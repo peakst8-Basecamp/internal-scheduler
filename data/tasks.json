@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-05T06:00:19+05:30",
+  "updated": "2026-12-05T22:28:25+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -418,7 +418,7 @@
         "shravan"
       ],
       "stage": "Testing",
-      "status": "on-track",
+      "status": "at-risk",
       "requested": "2026-11-27",
       "target": null,
       "shipped": null,
@@ -996,12 +996,16 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-03",
+      "last_activity": "2026-12-05",
       "next": "Raghav takes the Stoga and 150 contracts forward (Stoga from January); Hansel posts a plan per ask.",
       "links": [
         {
           "label": "Link",
           "url": "https://www.linkedin.com/showcase/founders-peak"
+        },
+        {
+          "label": "Sheet · Biopeak P&L",
+          "url": "https://docs.google.com/spreadsheets/d/1WYE10mzBr2Zzzkrk4NdWAlvbUg0QuGe69_SYRByAK3U/edit"
         }
       ],
       "gaps": [
@@ -1165,6 +1169,19 @@
           "who": "dilip",
           "text": "Takeaway: the name \"Military\" can intimidate people who are not regular fitness goers.",
           "link": "xizzxhy8kbnymngpqs8coggk9a"
+        },
+        {
+          "date": "2026-12-05",
+          "who": "jayanti",
+          "text": "Shared the Biopeak P&L sheet in Project founders peak (input for the Biopeak options ask).",
+          "link": "1ykosspxxbbjdcztg994kz6j8c",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Sheet · Biopeak P&L",
+              "url": "https://docs.google.com/spreadsheets/d/1WYE10mzBr2Zzzkrk4NdWAlvbUg0QuGe69_SYRByAK3U/edit"
+            }
+          ]
         }
       ],
       "keywords": [
