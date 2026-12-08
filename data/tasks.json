@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-08T16:49:09+05:30",
+  "updated": "2026-12-09T00:18:54+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -400,13 +400,13 @@
         {
           "date": "2026-12-07",
           "who": "shravan",
-          "text": "Found Passport flow edge cases with 3 international coaches; today: Noida packages with Indian coaches, Himalayan Trek add-on, Ironman packages.",
+          "text": "Found Passport flow edge cases with 3 international coaches; today: Noida packages with Indian coaches, Himalayan Trek add-on, Ironman…",
           "link": "e6do4k4xhtfwbmpk8kn33tugtw"
         },
         {
           "date": "2026-12-07",
           "who": "shravan",
-          "text": "HYROX Noida GTM: coaches from Bali, Abu Dhabi, Italy on a revenue-share pilot; HTC talks outside NCR; Radisson Blu room quote; approval needed.",
+          "text": "HYROX Noida GTM: coaches from Bali, Abu Dhabi, Italy on a revenue-share pilot; HTC talks outside NCR; Radisson Blu room quote; approval…",
           "link": "9rx4z7cjufno9bxgj1fdtrwzwc"
         },
         {
@@ -1040,7 +1040,7 @@
       "shipped": null,
       "product_note": null,
       "last_activity": "2026-12-08",
-      "next": "Jayanti answers Sagar on founder selection and the Biopeak win-win; Raghav posts the Stoga/150 Fit contract status; Hansel posts a plan per ask.",
+      "next": "Arvind and Jayanti answer Dilip's effort question in the P&L thread; Jayanti answers Sagar on founder selection and the Biopeak win-win; Raghav posts the Stoga/150 Fit contract status.",
       "links": [
         {
           "label": "Link",
@@ -1067,6 +1067,10 @@
         {
           "q": "How are the 15 founders for the Invictus 6-week programme selected, and what does Biopeak get from a regular cadence?",
           "fix": "Jayanti answers Sagar's two questions in the channel; Hansel and Arvind note what the platform needs for curation and a 6-week cohort."
+        },
+        {
+          "q": "How much effort do the other team members put into the Founders Peak sessions, for the Biopeak and Invictus P&Ls?",
+          "fix": "Arvind and Jayanti reply in the P&L thread with the effort split so Dilip can apportion costs."
         }
       ],
       "timeline": [
@@ -1286,6 +1290,13 @@
           "who": "sagar",
           "text": "Asked how the 15 Invictus founders get picked, and what the plan is to make the Biopeak arrangement a win-win.",
           "link": "5yxmn3xnrfbei8q1gqsiod77ee"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "dilip",
+          "text": "Asked Jayanti and Arvind what effort the other team members put into the Biopeak/Invictus P&Ls; no reply yet.",
+          "link": "ziucc8j9aiyrxy9ubpusekhgow",
+          "flag": "gap"
         }
       ],
       "keywords": [
@@ -1567,7 +1578,7 @@
         {
           "date": "2026-12-07",
           "who": "arth",
-          "text": "Mahiyar + Shoumik: call with Raghav and Megha, projection of HTC/IRONMAN clubs; outreach tracker pending too long. Also Circle, UTM, Discover asks.",
+          "text": "Mahiyar + Shoumik: call with Raghav and Megha, projection of HTC/IRONMAN clubs; outreach tracker pending too long. Also Circle, UTM…",
           "link": "r1i18prphbrsxx63y3tnrnurqh",
           "flag": "gap",
           "refs": [
@@ -1774,7 +1785,7 @@
         {
           "date": "2026-12-07",
           "who": "rohitsharma",
-          "text": "Ported Yoska's coach assignment module (14 APIs) and built a Postman collection comparing Yoska vs peakst8. Next: fix mismatches, data import.",
+          "text": "Ported Yoska's coach assignment module (14 APIs) and built a Postman collection comparing Yoska vs peakst8. Next: fix mismatches, data…",
           "link": "3pynawxnt3bxmkzej7g97jdsur"
         },
         {
@@ -2107,7 +2118,7 @@
         {
           "date": "2026-11-27",
           "who": "arth",
-          "text": "Looped Jithin in with Harsha (FTW) on WhatsApp: FTW to build HealthKit + Health Connect on the peakst8 account; Jithin to brief them on our connectors.",
+          "text": "Looped Jithin in with Harsha (FTW) on WhatsApp: FTW to build HealthKit + Health Connect on the peakst8 account; Jithin to brief them on…",
           "link": null
         },
         {
@@ -2721,7 +2732,7 @@
         {
           "date": "2026-12-03",
           "who": "hansel",
-          "text": "Priority: revamped Discovery (Home, Experiences, Venues, Packages), a Venue Detail page and a Venue Finder wizard; asks for UX-only feedback.",
+          "text": "Priority: revamped Discovery (Home, Experiences, Venues, Packages), a Venue Detail page and a Venue Finder wizard; asks for UX-only…",
           "link": "41zbq5jd17nhbjande16hrbime",
           "refs": [
             {
@@ -2797,7 +2808,7 @@
         {
           "date": "2026-12-07",
           "who": "hansel",
-          "text": "Completed all mobile UX changes from the feedback; now translating the mobile experience into web designs. Asked about Yoska Coach Deck scope.",
+          "text": "Completed all mobile UX changes from the feedback; now translating the mobile experience into web designs. Asked about Yoska Coach Deck…",
           "link": "po4aokgimbbfjcur4kb5eygana"
         }
       ]
@@ -3216,13 +3227,13 @@
         "shravan"
       ],
       "stage": "Building",
-      "status": "on-track",
+      "status": "at-risk",
       "requested": "2026-12-03",
       "target": null,
       "shipped": null,
       "product_note": null,
       "last_activity": "2026-12-03",
-      "next": "Jithin confirms tomorrow's Daily Updates post arrives once, on time, from the Cloudflare cron.",
+      "next": "Jithin checks why the 9 Dec Daily Updates post did not go out and confirms the 10 Dec post arrives once at 9 AM IST.",
       "keywords": [
         "daily updates",
         "cron",
@@ -3235,6 +3246,10 @@
         {
           "q": "Is there a product note for this?",
           "fix": "Jithin drafts one in the product-notes repo."
+        },
+        {
+          "q": "No Daily Updates post appeared in Team Platform on Wed 9 Dec; did the 9 AM IST Cloudflare cron fire?",
+          "fix": "Jithin checks the Worker's cron log and reposts the thread; Arvind confirms the Mac scheduled task stays off."
         }
       ],
       "timeline": [
@@ -3429,7 +3444,7 @@
         {
           "date": "2026-12-03",
           "who": "arth",
-          "text": "Product note: build UTM + ps8.club short links in-app (Manage Event, Insights), move off Dub for events; go-live week of 7 Dec, switch 10 Dec.",
+          "text": "Product note: build UTM + ps8.club short links in-app (Manage Event, Insights), move off Dub for events; go-live week of 7 Dec, switch 10…",
           "link": "etbuco753jy13jfd8xxwrk5n7a",
           "refs": [
             {
@@ -3461,7 +3476,7 @@
         {
           "date": "2026-12-07",
           "who": "jijin_vj",
-          "text": "Short links (ps8.club): testing all endpoints in Postman, fixing backend issues, click-data deletion follow-up, then referral links + dashboard.",
+          "text": "Short links (ps8.club): testing all endpoints in Postman, fixing backend issues, click-data deletion follow-up, then referral links +…",
           "link": "sz4ij4demf8ndroxpa5ryzbn4e"
         },
         {
