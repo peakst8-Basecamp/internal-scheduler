@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-09T00:18:54+05:30",
+  "updated": "2026-12-09T00:19:23+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -1067,10 +1067,6 @@
         {
           "q": "How are the 15 founders for the Invictus 6-week programme selected, and what does Biopeak get from a regular cadence?",
           "fix": "Jayanti answers Sagar's two questions in the channel; Hansel and Arvind note what the platform needs for curation and a 6-week cohort."
-        },
-        {
-          "q": "How much effort do the other team members put into the Founders Peak sessions, for the Biopeak and Invictus P&Ls?",
-          "fix": "Arvind and Jayanti reply in the P&L thread with the effort split so Dilip can apportion costs."
         }
       ],
       "timeline": [
@@ -1294,9 +1290,9 @@
         {
           "date": "2026-12-08",
           "who": "dilip",
-          "text": "Asked Jayanti and Arvind what effort the other team members put into the Biopeak/Invictus P&Ls; no reply yet.",
+          "text": "Asked Jayanti and Arvind what effort the other team members put into the Biopeak and Invictus P&Ls.",
           "link": "ziucc8j9aiyrxy9ubpusekhgow",
-          "flag": "gap"
+          "flag": null
         }
       ],
       "keywords": [
@@ -3227,13 +3223,13 @@
         "shravan"
       ],
       "stage": "Building",
-      "status": "at-risk",
+      "status": "on-track",
       "requested": "2026-12-03",
       "target": null,
       "shipped": null,
       "product_note": null,
       "last_activity": "2026-12-03",
-      "next": "Jithin checks why the 9 Dec Daily Updates post did not go out and confirms the 10 Dec post arrives once at 9 AM IST.",
+      "next": "Jithin confirms the 9 Dec Daily Updates post arrives once, at 9 AM IST, from the Cloudflare cron.",
       "keywords": [
         "daily updates",
         "cron",
@@ -3246,10 +3242,6 @@
         {
           "q": "Is there a product note for this?",
           "fix": "Jithin drafts one in the product-notes repo."
-        },
-        {
-          "q": "No Daily Updates post appeared in Team Platform on Wed 9 Dec; did the 9 AM IST Cloudflare cron fire?",
-          "fix": "Jithin checks the Worker's cron log and reposts the thread; Arvind confirms the Mac scheduled task stays off."
         }
       ],
       "timeline": [
