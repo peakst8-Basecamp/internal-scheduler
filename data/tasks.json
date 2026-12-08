@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-08T06:00:20+05:30",
+  "updated": "2026-12-08T16:49:09+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -279,8 +279,8 @@
       "target": "2026-11-26",
       "shipped": null,
       "product_note": "https://docs.google.com/document/d/1qnzkGiLLcJpk15_hM-SJD9obiMcwn9zdTLtc2aWQL_M/edit",
-      "last_activity": "2026-12-07",
-      "next": "Shravan gets Goutham's go-ahead on blocking the Radisson Blu rooms before HYROX Noida tickets go live on 8 Dec.",
+      "last_activity": "2026-12-08",
+      "next": "Shravan closes Radisson B2B pricing and the room decision with Goutham, launches the Ironman packages with registration links, and sends Sagar a copy reference for the collab post.",
       "gaps": [
         {
           "q": "The feature list landed on 19 Nov but the build started on 24 Nov for a 26 Nov launch. How do we give design and engineering more lead time on the next launch?",
@@ -414,6 +414,25 @@
           "who": "shravan",
           "text": "Asked Goutham to act fast as Noida tickets go live tomorrow; Ironman Amdavad and Chennai quotes in, GTM in progress.",
           "link": "roxnjxxrgpywjy9mxbzp3ke6mr"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "jithinksunil",
+          "text": "Passport flow: new ticket tab with the inclusive-ticket logic changes done.",
+          "link": "wjbiia9mjiy18jwjydbni8fg4w",
+          "flag": "done"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "sagar",
+          "text": "HYROX India collab post: Sagar will sort it with Manav; asked Shravan for a copy reference and how passport is positioned against HYROX.",
+          "link": "rmp13srux7f6ijt6qeotzkkm7a"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "shravan",
+          "text": "Daily: Noida packages pitched to Shreyas, Mita, Kunal; Runcation for Ironman Chennai; Hike Challenge add-on added; today: Ironman packages, Radisson.",
+          "link": "87j94xsegjda3pbafxrj5mdw8r"
         }
       ],
       "keywords": [
@@ -1015,13 +1034,13 @@
         "arth"
       ],
       "stage": "Assigned",
-      "status": "on-track",
+      "status": "at-risk",
       "requested": "2026-10-28",
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-07",
-      "next": "Dilip explains how horizontal team effort (tech, comms, tools) is apportioned in the Biopeak P&L; Hansel posts a plan per ask.",
+      "last_activity": "2026-12-08",
+      "next": "Jayanti answers Sagar on founder selection and the Biopeak win-win; Raghav posts the Stoga/150 Fit contract status; Hansel posts a plan per ask.",
       "links": [
         {
           "label": "Link",
@@ -1030,12 +1049,24 @@
         {
           "label": "Sheet · Biopeak P&L",
           "url": "https://docs.google.com/spreadsheets/d/1WYE10mzBr2Zzzkrk4NdWAlvbUg0QuGe69_SYRByAK3U/edit"
+        },
+        {
+          "label": "Sheet · Invictus P&L",
+          "url": "https://docs.google.com/spreadsheets/d/1v3h7y6zFZY49wDPHhSDj5uIqd_bhpRZbr38mD0Ffv90/edit"
         }
       ],
       "gaps": [
         {
           "q": "What came out of the 26 Nov call with Jayanti, and what's the plan for each of her six asks?",
           "fix": "Hansel posts the notes and a plan per ask in the Founders Peak thread."
+        },
+        {
+          "q": "Jayanti's 3 Dec ask to start the Stoga and 150 Fit contracts has had no reply in the thread; who is drafting them?",
+          "fix": "Raghav speaks to Sai and posts the contract status in the Founders Peak thread."
+        },
+        {
+          "q": "How are the 15 founders for the Invictus 6-week programme selected, and what does Biopeak get from a regular cadence?",
+          "fix": "Jayanti answers Sagar's two questions in the channel; Hansel and Arvind note what the platform needs for curation and a 6-week cohort."
         }
       ],
       "timeline": [
@@ -1212,6 +1243,49 @@
           "who": "arth",
           "text": "Asked Dilip how horizontal teams' effort is attributed in the Biopeak P&L, to plan tech, comms and tool costs accordingly.",
           "link": "ncfqxk79jbr9um68sn4jb7j1yc"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "jayanti",
+          "text": "Bumped Raghav on the Stoga and 150 Fit contracts (asked 3 Dec): partners happy with the last session and talking of expanding; asked him to talk to Sai.",
+          "link": "bmb6s1ezjjyyjgr3hf76bi1hwa",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "jayanti",
+          "text": "Shared the Invictus P&L sheet.",
+          "link": "7q8mikyjgfbfu8ij1zshmdn8dh",
+          "refs": [
+            {
+              "label": "Sheet · Invictus P&L",
+              "url": "https://docs.google.com/spreadsheets/d/1v3h7y6zFZY49wDPHhSDj5uIqd_bhpRZbr38mD0Ffv90/edit"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "who": "jayanti",
+          "text": "Invictus wants a 6-week founders programme: 15 founders committing to 6 weeks, mixed-level training in a team format.",
+          "link": "ho4en14sybf5dxsf996os4hx6e"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "jayanti",
+          "text": "Biopeak wants to plan the next session and run sessions on a more regular basis.",
+          "link": "ijj6px4mebfetmdz9iawzajh8a"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "jayanti",
+          "text": "150 Fit confirmed sponsoring the next 12 sessions; asked Raghav to speak to Sai so it goes into the contract.",
+          "link": "7umozphkgjnqmntq8z8yp7y3fw"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "sagar",
+          "text": "Asked how the 15 Invictus founders get picked, and what the plan is to make the Biopeak arrangement a win-win.",
+          "link": "5yxmn3xnrfbei8q1gqsiod77ee"
         }
       ],
       "keywords": [
@@ -1558,8 +1632,8 @@
       "target": "2026-12-31",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/yoska-training-migration/",
-      "last_activity": "2026-12-07",
-      "next": "Rohit runs the Postman comparison collection against local Yoska and peakst8, fixes mismatches and plans the Yoska data import.",
+      "last_activity": "2026-12-08",
+      "next": "Rohit runs the Postman flow end to end against Yoska and peakst8 and ports coach menu access to close Phase 1; Shravan posts the milestones agreed on today's call.",
       "links": [
         {
           "label": "Artifact",
@@ -1577,7 +1651,7 @@
       "gaps": [
         {
           "q": "What are the steps and dates to finish before January?",
-          "fix": "Rohit adds a dated checklist to the plan."
+          "fix": "Shravan posts the milestones agreed on the 8 Dec review call in the Daily Updates thread; Rohit adds a dated checklist to the plan."
         },
         {
           "q": "Yoska data is not in peakst8 yet, so most same-answer checks will fail. When will the data import happen?",
@@ -1760,6 +1834,24 @@
               "url": "https://github.com/peakst8-Basecamp/product-notes/blob/main/yoska-training-migration/TECH-SPEC.md"
             }
           ]
+        },
+        {
+          "date": "2026-12-08",
+          "who": "rohitsharma",
+          "text": "Daily: Postman parity flow rebuilt step by step; one-call coach onboarding, Yoska coach login and admin privileges ported; migrations replay clean.",
+          "link": "f4wanmmyxi8qjcgx16kws334he"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "shravan",
+          "text": "Called a 3 pm review with Rohit, Jithin and Hansel on migration progress and readiness to onboard new organisations.",
+          "link": "5osh5euw7pyo3qbocbkjmgkmsh"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "jithinksunil",
+          "text": "Migration review call held around 3:30 pm IST with Shravan, Hansel and Rohit (moved for the PUMA call).",
+          "link": "3zke6yaa47nhtcpsmafyma1wkc"
         }
       ],
       "keywords": [
@@ -1871,17 +1963,21 @@
         "arth"
       ],
       "stage": "Building",
-      "status": "on-track",
+      "status": "at-risk",
       "requested": "2026-11-09",
       "target": "2026-12-07",
       "shipped": null,
       "product_note": "https://github.com/peakst8-Basecamp/product-notes/tree/main/athlete-os-cubbon-classic",
-      "last_activity": "2026-12-07",
-      "next": "Jithin posts the outcome of the Cubbon Classic ticketing configuration call and the new go-live date.",
+      "last_activity": "2026-12-08",
+      "next": "Arvind confirms a new configuration call time with Nithin; Jithin posts the new go-live date after the call.",
       "gaps": [
         {
           "q": "Does Cubbon Classic need the backend migration, or can it run on the existing Project 3 flow (Shravan, 1 Dec)?",
           "fix": "Arvind answers in the retro thread and links the Cubbon product note; the retro lists Cubbon as blocked for the first week of Dec."
+        },
+        {
+          "q": "The Cubbon Classic configuration call has been missed twice; when is it rescheduled, and what is the new go-live date?",
+          "fix": "Arvind confirms a time with Nithin and posts it, with the new go-live date, in the Cubbon Classic thread."
         }
       ],
       "timeline": [
@@ -1909,6 +2005,13 @@
           "who": "jithinksunil",
           "text": "Today: Cubbon Classic ticketing module configuration call; also passport ticket tab logic and the training migration call.",
           "link": "yoh9amhz3fbj9yyi9kte7pef3c"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "jithinksunil",
+          "text": "Cubbon Classic ticketing configuration call did not happen: Nithin did not join the Meet even after one reschedule; flagged to Arvind.",
+          "link": "wjbiia9mjiy18jwjydbni8fg4w",
+          "flag": "gap"
         }
       ],
       "keywords": [
@@ -1976,8 +2079,8 @@
       "target": "2026-12-05",
       "shipped": "2026-12-07",
       "product_note": "https://claude.ai/artifact/RuJMPgmkL9TwCJK4C81knS",
-      "last_activity": "2026-12-07",
-      "next": "Shravan tries the walkathon app on TestFlight; Arvind and Jithin plan how the challenge app scales beyond one event.",
+      "last_activity": "2026-12-08",
+      "next": "Jithin writes up the connector limitations; the in-house tracker app is tracked as PS-36.",
       "links": [
         {
           "label": "Artifact",
@@ -2082,6 +2185,12 @@
               "url": "https://testflight.apple.com/join/CYMwNS32"
             }
           ]
+        },
+        {
+          "date": "2026-12-08",
+          "who": "jithinksunil",
+          "text": "After POCs, HealthKit, Health Connect and similar connectors hit rate-limit, data-access and policy limits for leaderboards; in-house tracker proposed.",
+          "link": "wjbiia9mjiy18jwjydbni8fg4w"
         }
       ],
       "keywords": [
@@ -3029,8 +3138,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-03",
-      "next": "Sagar confirms the go-live date with AG; Mahiyar sends the slot nudge to paid athletes; Arvind finds the FITTR POC.",
+      "last_activity": "2026-12-08",
+      "next": "Mahiyar creates the founder-specific festival code and shares it with Jayanti; Sagar confirms the go-live date with AG; Arvind finds the FITTR POC.",
       "keywords": [
         "festival comms",
         "fittr",
@@ -3079,6 +3188,18 @@
           "who": "shravan",
           "text": "With FITTR we did four things: a video with JC, Dilip and Nithin, a discount affiliate link, coach links and an in-app banner.",
           "link": "uo6fn4zi77nstbtmemw87341hw"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "jayanti",
+          "text": "Founders Peak founders are recommending the festival internally; asked Mahiyar for a founder-specific code to share with ~100 past FP founders.",
+          "link": "xzinwdqbg3f65fo6y6xjq9huto"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "mahiyar",
+          "text": "Tried to create the festival coupon; the coupon manage page would not load (fixed the same day, see PS-37).",
+          "link": "uor4pey5qjdy3gk5pkwdysfajc"
         }
       ]
     },
@@ -3225,8 +3346,8 @@
       "target": "2026-12-10",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/utm-links/",
-      "last_activity": "2026-12-07",
-      "next": "Jijin tests the short-link endpoints in Postman, then builds referral links and the frontend dashboard for the 10 Dec switch off Dub.",
+      "last_activity": "2026-12-08",
+      "next": "Jijin and Jithin take the ps8.club short links live ahead of the 10 Dec Dub switch-off; the link-performance dashboard for Shravan follows.",
       "keywords": [
         "dub",
         "short links",
@@ -3342,6 +3463,18 @@
           "who": "jijin_vj",
           "text": "Short links (ps8.club): testing all endpoints in Postman, fixing backend issues, click-data deletion follow-up, then referral links + dashboard.",
           "link": "sz4ij4demf8ndroxpa5ryzbn4e"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "jithinksunil",
+          "text": "Focus today: working closely with Jijin to take the URL shortener live.",
+          "link": "wjbiia9mjiy18jwjydbni8fg4w"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "shravan",
+          "text": "Wants a dashboard to track link performance for the passport links (in today's task list).",
+          "link": "87j94xsegjda3pbafxrj5mdw8r"
         }
       ]
     },
@@ -3409,8 +3542,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-04",
-      "next": "Shravan meets HR leaders to validate corporate cohorts, agreeing external POCs with Arvind, Raghav and Sagar.",
+      "last_activity": "2026-12-08",
+      "next": "Shravan sends the Motilal Oswal deck and email, and agrees POC ownership with Arvind, Raghav and Sagar.",
       "keywords": [
         "corporate",
         "motilal oswal",
@@ -3447,6 +3580,12 @@
           "who": "shravan",
           "text": "Architecture is high level; Yoska Training is migrating; pilot went well, so testing corporate cohorts with HR leaders next.",
           "link": "9y6b75ytyjrztqy1aa3japfidw"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "shravan",
+          "text": "Daily: spoke with Biopeak about their offering, may explore Trifit band integration for peakst8 Corporate; today: send the Motilal Oswal deck and email.",
+          "link": "87j94xsegjda3pbafxrj5mdw8r"
         }
       ]
     },
@@ -3463,13 +3602,13 @@
         "arth"
       ],
       "stage": "Assigned",
-      "status": "at-risk",
+      "status": "on-track",
       "requested": "2026-12-04",
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-07",
-      "next": "Jithin checks why the selfie upload option is missing on The Lock In experience wall; Mahiyar gets Cava to upload in batches of 200.",
+      "last_activity": "2026-12-08",
+      "next": "Mahiyar gets Cava to upload the photos in batches of 200 from the event edit page, then checks the wall signed in as a registered athlete.",
       "keywords": [
         "photos",
         "cava",
@@ -3487,10 +3626,6 @@
         {
           "q": "Is there a product note for this?",
           "fix": "Jithin drafts one in the product-notes repo."
-        },
-        {
-          "q": "Why is the selfie upload option not showing on The Lock In experience wall?",
-          "fix": "Jithin kindly checks the experience wall and confirms the fix to Mahiyar in the thread."
         }
       ],
       "timeline": [
@@ -3608,6 +3743,13 @@
               "url": "https://app.peakst8.club/event/the-lock-in/experience-wall"
             }
           ]
+        },
+        {
+          "date": "2026-12-08",
+          "who": "jithinksunil",
+          "text": "Selfie upload on The Lock In experience wall shows only for registered athletes, so visitors who are not registered cannot see it.",
+          "link": "enjmwbso67f9xkb8e6em6j8fho",
+          "flag": "done"
         }
       ]
     },
@@ -3628,8 +3770,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-07",
-      "next": "Jayanti shares past Founders Peak social mentions; Arvind turns them into the wall of love design.",
+      "last_activity": "2026-12-08",
+      "next": "Arvind drafts the product note and designs the wall from Jayanti's feedback and the two photo sets.",
       "keywords": [
         "wall of love",
         "founders peak",
@@ -3637,7 +3779,16 @@
         "testimonials",
         "socials"
       ],
-      "links": [],
+      "links": [
+        {
+          "label": "Drive · peakst8 set",
+          "url": "https://drive.google.com/drive/folders/1G57OA9fy1wBh7d-RbMPXg4z0riiXMJYw"
+        },
+        {
+          "label": "Drive · Invictus set",
+          "url": "https://drive.google.com/drive/folders/1rdlgaJGHc7lsHSRgqFBhNa_jr3P1ZRXw"
+        }
+      ],
       "gaps": [
         {
           "q": "Is there a product note for this?",
@@ -3656,6 +3807,28 @@
           "who": "arth",
           "text": "Spoke with Jayanti: she will collect data across past Founders Peaks and share it; Arvind will bake it into a design.",
           "link": "14it4ktd4bycjypegc9otj6hio"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "jayanti",
+          "text": "Shared feedback from the last Founders Peak session as input for the wall of love.",
+          "link": "xshyh8qksjgzxr91hettgfr3bh"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "jayanti",
+          "text": "Shared two Drive folders of session photos (peakst8 set, Invictus set) in case images go on the wall.",
+          "link": "au1reywrnpd588o1jkw3ix7kpr",
+          "refs": [
+            {
+              "label": "Drive · peakst8 set",
+              "url": "https://drive.google.com/drive/folders/1G57OA9fy1wBh7d-RbMPXg4z0riiXMJYw"
+            },
+            {
+              "label": "Drive · Invictus set",
+              "url": "https://drive.google.com/drive/folders/1rdlgaJGHc7lsHSRgqFBhNa_jr3P1ZRXw"
+            }
+          ]
         }
       ]
     },
@@ -3677,8 +3850,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-07",
-      "next": "Mahiyar writes the recovery IP concept note for HYROX Noida and TMM and shares a plan for Wednesday's jam with Arvind.",
+      "last_activity": "2026-12-08",
+      "next": "Mahiyar shares the recovery format in the thread; Arvind and Raghav sync on the Noida after-party on Wednesday.",
       "keywords": [
         "recovery ip",
         "after party",
@@ -3717,6 +3890,12 @@
           "who": "mahiyar",
           "text": "Today: HTC onboarding plan, Cava loops for The Lock In, FP at Invictus, Bastian India partnership, Dezerv for the next Circle IP.",
           "link": "sagrhcfmc7fg98qtu4ya4m5d4e"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "arth",
+          "text": "Asked Mahiyar to share the recovery format for the HYROX Noida after-party / recovery IP.",
+          "link": "wr7d54ygspn3bmnk64cw4sghph"
         }
       ]
     },
@@ -3864,6 +4043,131 @@
           "flag": "done"
         }
       ]
+    },
+    {
+      "id": "PS-36",
+      "title": "In-house peakst8 Tracker app: activity tracking beyond HealthKit/Health Connect limits (later into Athlete OS)",
+      "type": "feature",
+      "workstream": "platform",
+      "owners": [
+        "jithinksunil"
+      ],
+      "reviewers": [
+        "arth",
+        "shravan"
+      ],
+      "stage": "Requested",
+      "status": "on-track",
+      "requested": "2026-12-08",
+      "target": null,
+      "shipped": null,
+      "product_note": null,
+      "last_activity": "2026-12-08",
+      "next": "Jithin writes a product note covering the connector limits found, what the tracker must capture for leaderboards, and a POC plan; Arvind and Shravan review.",
+      "keywords": [
+        "tracker",
+        "activity tracker",
+        "in-house tracker",
+        "athlete os",
+        "healthkit"
+      ],
+      "links": [],
+      "gaps": [
+        {
+          "q": "Is there a product note for this?",
+          "fix": "Jithin drafts one in the product-notes repo."
+        },
+        {
+          "q": "Which leaderboard and analytics requirements do HealthKit and Health Connect fail on, and would a tracker app need its own Apple and Google review?",
+          "fix": "Jithin lists the limits found in the POCs and the app-store implications in the product note before building."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-08",
+          "who": "jithinksunil",
+          "text": "Proposed an in-house peakst8 Tracker app after HealthKit/Health Connect POCs hit rate, access and policy limits; could fold into Athlete OS.",
+          "link": "wjbiia9mjiy18jwjydbni8fg4w"
+        }
+      ]
+    },
+    {
+      "id": "PS-37",
+      "title": "Festival: coupon manage page not loading (scalability issue from many coupons)",
+      "type": "bug",
+      "workstream": "festival",
+      "owners": [
+        "jithinksunil",
+        "jijin_vj"
+      ],
+      "reviewers": [
+        "arth"
+      ],
+      "stage": "Shipped",
+      "status": "shipped",
+      "requested": "2026-12-08",
+      "target": null,
+      "shipped": "2026-12-08",
+      "product_note": null,
+      "last_activity": "2026-12-08",
+      "next": "Mahiyar confirms the coupon page loads and that the founder-specific festival code is created.",
+      "keywords": [
+        "coupon",
+        "coupons",
+        "coupon page",
+        "festival coupon"
+      ],
+      "links": [
+        {
+          "label": "Link",
+          "url": "https://app.peakst8.club/event/peakst8-festival/manage?tab=coupons"
+        }
+      ],
+      "gaps": [
+        {
+          "q": "Has Mahiyar confirmed the coupon page works and created the founder code?",
+          "fix": "Mahiyar confirms in the thread once the festival coupon is live."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-08",
+          "who": "mahiyar",
+          "text": "Cannot create a festival coupon: the coupon manage page is not loading; flagged to Jithin and Jijin.",
+          "link": "uor4pey5qjdy3gk5pkwdysfajc",
+          "refs": [
+            {
+              "label": "Link",
+              "url": "https://app.peakst8.club/event/peakst8-festival/manage?tab=coupons"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "who": "jithinksunil",
+          "text": "Replied 'Fixed' on a screenshot Mahiyar posted during the coupon issue (image only; mapped here by timing).",
+          "link": "8rduk66rx78j5rd8apdq9zaiqo"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "jithinksunil",
+          "text": "Coupon page fixed.",
+          "link": "ootxrzorejyafcpdxusjrs66oy",
+          "flag": "done"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "arth",
+          "text": "Asked whether this is part of the short link + UTM + coupon code flow being built; Jithin said no.",
+          "link": "qa3wu8p8ifyx3kmmqfdznqd7hc"
+        },
+        {
+          "date": "2026-12-08",
+          "who": "jithinksunil",
+          "text": "Root cause: a scalability issue from a large number of coupons; system-design level changes made and fixed.",
+          "link": "de76kb9hzjnwpptqwytrrbq6kw"
+        }
+      ]
     }
   ],
   "threads": {
@@ -3905,6 +4209,8 @@
     "3ryu8bjf5brtze61nsmbis3zeh": "PS-34",
     "s3fqd4jiy7f1dnj8pchc7ga7ro": "PS-35",
     "tdtaa683afrwxyteuyuezroziw": "PS-35",
-    "8ixh1hifc3yi8gg6kus4s59cpy": "PS-35"
+    "8ixh1hifc3yi8gg6kus4s59cpy": "PS-35",
+    "uor4pey5qjdy3gk5pkwdysfajc": "PS-37",
+    "ub77nswxsbr7zc4gsinkayw37a": "PS-37"
   }
 }
