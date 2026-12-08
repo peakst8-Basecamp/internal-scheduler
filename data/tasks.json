@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-07T09:55:40+05:30",
+  "updated": "2026-12-08T06:00:20+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -254,7 +254,8 @@
     "raghav": "Raghav",
     "krishna": "Krishna",
     "dilip": "Dilip",
-    "avinash": "Avinash"
+    "avinash": "Avinash",
+    "anand.bhat": "anand.bhat"
   },
   "tasks": [
     {
@@ -278,8 +279,8 @@
       "target": "2026-11-26",
       "shipped": null,
       "product_note": "https://docs.google.com/document/d/1qnzkGiLLcJpk15_hM-SJD9obiMcwn9zdTLtc2aWQL_M/edit",
-      "last_activity": "2026-12-04",
-      "next": "Shravan shares the affiliate links with partners and finalises the Ironman packages with Goutham.",
+      "last_activity": "2026-12-07",
+      "next": "Shravan gets Goutham's go-ahead on blocking the Radisson Blu rooms before HYROX Noida tickets go live on 8 Dec.",
       "gaps": [
         {
           "q": "The feature list landed on 19 Nov but the build started on 24 Nov for a 26 Nov launch. How do we give design and engineering more lead time on the next launch?",
@@ -300,6 +301,10 @@
         {
           "q": "The retro lists the passport booking flow as \"to be built\" while this task is in Testing. Which is it?",
           "fix": "Shravan states what is live, what is in test and what is unbuilt in the passport thread, and shares the onboarding tracker."
+        },
+        {
+          "q": "Should we block the HYROX Noida rooms through Sangeetha, and increase the room inventory to cover internal bookings?",
+          "fix": "Goutham and Shravan agree the room decision in the passport channel before Noida tickets go live on 8 Dec."
         }
       ],
       "timeline": [
@@ -391,6 +396,24 @@
           "who": "shravan",
           "text": "Lead-ID registration links ready for partners; Alun to help mobilise Middle East athletes for HYROX Noida; Ironman packages next.",
           "link": "bfrkup7ekfbob85epzz7f49cba"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "shravan",
+          "text": "Found Passport flow edge cases with 3 international coaches; today: Noida packages with Indian coaches, Himalayan Trek add-on, Ironman packages.",
+          "link": "e6do4k4xhtfwbmpk8kn33tugtw"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "shravan",
+          "text": "HYROX Noida GTM: coaches from Bali, Abu Dhabi, Italy on a revenue-share pilot; HTC talks outside NCR; Radisson Blu room quote; approval needed.",
+          "link": "9rx4z7cjufno9bxgj1fdtrwzwc"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "shravan",
+          "text": "Asked Goutham to act fast as Noida tickets go live tomorrow; Ironman Amdavad and Chennai quotes in, GTM in progress.",
+          "link": "roxnjxxrgpywjy9mxbzp3ke6mr"
         }
       ],
       "keywords": [
@@ -984,7 +1007,8 @@
       "type": "feature",
       "workstream": "fp",
       "owners": [
-        "hansel"
+        "hansel",
+        "arth"
       ],
       "reviewers": [
         "jayanti",
@@ -996,8 +1020,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-05",
-      "next": "Raghav takes the Stoga and 150 contracts forward (Stoga from January); Hansel posts a plan per ask.",
+      "last_activity": "2026-12-07",
+      "next": "Dilip explains how horizontal team effort (tech, comms, tools) is apportioned in the Biopeak P&L; Hansel posts a plan per ask.",
       "links": [
         {
           "label": "Link",
@@ -1182,6 +1206,12 @@
               "url": "https://docs.google.com/spreadsheets/d/1WYE10mzBr2Zzzkrk4NdWAlvbUg0QuGe69_SYRByAK3U/edit"
             }
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "who": "arth",
+          "text": "Asked Dilip how horizontal teams' effort is attributed in the Biopeak P&L, to plan tech, comms and tool costs accordingly.",
+          "link": "ncfqxk79jbr9um68sn4jb7j1yc"
         }
       ],
       "keywords": [
@@ -1292,13 +1322,13 @@
         "shravan"
       ],
       "stage": "Building",
-      "status": "on-track",
+      "status": "at-risk",
       "requested": "2026-11-09",
       "target": null,
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/onboarding-clubs/",
-      "last_activity": "2026-12-04",
-      "next": "Mahiyar and Shoumik share the master list of clubs and an action plan before the weekly HTC onboarding call.",
+      "last_activity": "2026-12-07",
+      "next": "Mahiyar and Shoumik agree a plan with Raghav and Megha and share a projection of HTC and IRONMAN clubs we can onboard, before Wednesday.",
       "gaps": [
         {
           "q": "Which clubs do we reach out to first, and what do their current apps do that we do not?",
@@ -1309,12 +1339,12 @@
           "fix": "Agree an owner for the progress meter."
         },
         {
-          "q": "HTC onboarding is marked blocked in the retro. What is the blocker?",
-          "fix": "Shoumik posts the blocker and who can unblock it in Team Platform."
+          "q": "Where is the tracker of clubs we can reach on our own, and the plan to reach them?",
+          "fix": "Mahiyar kindly shares the tracker and outreach plan in Team Platform before the Wednesday jam."
         },
         {
-          "q": "Is the venue onboarding flow approved, and does a venue stay linked to a club?",
-          "fix": "Arvind comments on Hansel's prototype and answers Shoumik in the thread so Shoumik can start building."
+          "q": "How will we schedule calls with the HTCs on the scraped master list?",
+          "fix": "Shoumik and Mahiyar propose a call schedule for the master list in the thread."
         }
       ],
       "timeline": [
@@ -1440,6 +1470,50 @@
           "who": "arth",
           "text": "Added Mahiyar and Shoumik to the weekly HTC onboarding call; needs the master club list and action plan before it (Arvind out 7 Dec).",
           "link": "kqm7z3bbrtfotxtbsm4mq4ienc"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "shoumik",
+          "text": "Shared a sheet with the master list of HYROX training clubs scraped from the HYROX site, for Arvind and Mahiyar.",
+          "link": "mi6dedei9bfzjnmxixffgcoppr",
+          "refs": [
+            {
+              "label": "Link",
+              "url": "https://hyrox.co.in/find-a-hyrox-training-club/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "who": "shoumik",
+          "text": "Club / gym / venue onboarding is live. Today: revamp event and package discovery + venue screens; edit activities and slots.",
+          "link": "z8me4jb3ipycbgohr6ewy5rese",
+          "flag": "done"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "arth",
+          "text": "Mahiyar + Shoumik: call with Raghav and Megha, projection of HTC/IRONMAN clubs; outreach tracker pending too long. Also Circle, UTM, Discover asks.",
+          "link": "r1i18prphbrsxx63y3tnrnurqh",
+          "flag": "gap",
+          "refs": [
+            {
+              "label": "Link",
+              "url": "https://watch.ps8.in/"
+            },
+            {
+              "label": "Link",
+              "url": "https://watch.ps8.in/"
+            },
+            {
+              "label": "Link",
+              "url": "https://mattermost.ps8.in/peakst8/pl/keqy8e4rgifzpcy5s57wzusueh"
+            },
+            {
+              "label": "Link",
+              "url": "https://mattermost.ps8.in/peakst8/pl/keqy8e4rgifzpcy5s57wzusueh"
+            }
+          ]
         }
       ],
       "keywords": [
@@ -1456,6 +1530,10 @@
         {
           "label": "Product note",
           "url": "https://peakst8-basecamp.github.io/product-notes/onboarding-clubs/"
+        },
+        {
+          "label": "Link",
+          "url": "https://hyrox.co.in/find-a-hyrox-training-club/"
         }
       ]
     },
@@ -1479,27 +1557,35 @@
       "requested": "2026-11-09",
       "target": "2026-12-31",
       "shipped": null,
-      "product_note": null,
-      "last_activity": "2026-12-04",
-      "next": "Rohit adds the coach role, admin coach endpoints and scoping, and the script to import Yoska coaches and athlete assignments.",
+      "product_note": "https://peakst8-basecamp.github.io/product-notes/yoska-training-migration/",
+      "last_activity": "2026-12-07",
+      "next": "Rohit runs the Postman comparison collection against local Yoska and peakst8, fixes mismatches and plans the Yoska data import.",
       "links": [
         {
           "label": "Artifact",
           "url": "https://claude.ai/artifact/6ppHaBSzE3eTskq55UgjR2"
+        },
+        {
+          "label": "Link",
+          "url": "https://tel.meet/uer-nozz-bxm?pin=7742977942872"
+        },
+        {
+          "label": "Product note",
+          "url": "https://peakst8-basecamp.github.io/product-notes/yoska-training-migration/"
         }
       ],
       "gaps": [
-        {
-          "q": "Can everyone see the migration plan?",
-          "fix": "Rohit shares the plan link in Team Platform with view access for the team."
-        },
         {
           "q": "What are the steps and dates to finish before January?",
           "fix": "Rohit adds a dated checklist to the plan."
         },
         {
-          "q": "The retro lists the Yoska migration as blocked. What is the blocker and who can clear it?",
-          "fix": "Jithin and Rohit post the blocker after the next migration call, with Arvind on the call as Shravan asked."
+          "q": "Yoska data is not in peakst8 yet, so most same-answer checks will fail. When will the data import happen?",
+          "fix": "Rohit shares the Yoska data import plan with dates in the migration thread."
+        },
+        {
+          "q": "Is the Yoska Coach Deck migration in the current scope, and does it move to the peakst8 design system or keep its structure?",
+          "fix": "Shravan and Arvind answer Hansel's question in the Daily Updates thread so the design effort can be scoped."
         },
         {
           "q": "Will the backend be migrated before the end of December so Cubbon Classic can use embedded ticketing and the training/leaderboard module (Arvind, 2 Dec)?",
@@ -1610,6 +1696,70 @@
           "who": "rohitsharma",
           "text": "Onboarding done. Next: COACH role + coach profile table, admin coach endpoints, coach scoping, import of Yoska coaches and athletes.",
           "link": "xppznfpehbyxup4y4eecetaz3h"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "rohitsharma",
+          "text": "Ported Yoska's coach assignment module (14 APIs) and built a Postman collection comparing Yoska vs peakst8. Next: fix mismatches, data import.",
+          "link": "3pynawxnt3bxmkzej7g97jdsur"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "jithinksunil",
+          "text": "Proposed a call with Rohit and Chandra at 12 PM on requirements and the migration architecture.",
+          "link": "wnaqez568fgkjbwcfb9bew6ore"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "jithinksunil",
+          "text": "Shared the invite for the Yoska training module architecture and requirements call.",
+          "link": "o7kiq1wx9jnxmq6wht1hacz9xy",
+          "refs": [
+            {
+              "label": "Link",
+              "url": "https://tel.meet/uer-nozz-bxm?pin=7742977942872"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "who": "arth",
+          "text": "Asked Jithin for a tech spec note and to share the product note with the final git.",
+          "link": "3nks5m91dfdn88a4po88sx9ear"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "rohitsharma",
+          "text": "Asked to move the call to around 1 PM.",
+          "link": "wn3yccddtigedeh4pj8k6mq3hh"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "jithinksunil",
+          "text": "Will add the tech spec note.",
+          "link": "xi1551ia7jn37dumbtb41dexqh"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "jithinksunil",
+          "text": "Moved the call time as Rohit asked.",
+          "link": "5d6k4zd95tdr8fs43tx1t9iq5y"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "jithinksunil",
+          "text": "Shared the Yoska training migration product note and tech spec with Arvind, Rohit and Chandra.",
+          "link": "1unws8tkctfxir6yuyiky4ftiw",
+          "refs": [
+            {
+              "label": "Product note",
+              "url": "https://peakst8-basecamp.github.io/product-notes/yoska-training-migration/"
+            },
+            {
+              "label": "Product note",
+              "url": "https://github.com/peakst8-Basecamp/product-notes/blob/main/yoska-training-migration/TECH-SPEC.md"
+            }
+          ]
         }
       ],
       "keywords": [
@@ -1721,13 +1871,13 @@
         "arth"
       ],
       "stage": "Building",
-      "status": "at-risk",
+      "status": "on-track",
       "requested": "2026-11-09",
       "target": "2026-12-07",
       "shipped": null,
       "product_note": "https://github.com/peakst8-Basecamp/product-notes/tree/main/athlete-os-cubbon-classic",
-      "last_activity": "2026-12-02",
-      "next": "Arvind confirms the Cubbon approach (migrate vs Project 3 flow) so Jithin can go live in the first week of December.",
+      "last_activity": "2026-12-07",
+      "next": "Jithin posts the outcome of the Cubbon Classic ticketing configuration call and the new go-live date.",
       "gaps": [
         {
           "q": "Does Cubbon Classic need the backend migration, or can it run on the existing Project 3 flow (Shravan, 1 Dec)?",
@@ -1753,6 +1903,12 @@
           "text": "Pointed Shravan to the Cubbon Classic thread in reply to the migrate-vs-Project-3 question.",
           "link": "httdgorr7b8wmgfasjy5e5q54e",
           "flag": null
+        },
+        {
+          "date": "2026-12-07",
+          "who": "jithinksunil",
+          "text": "Today: Cubbon Classic ticketing module configuration call; also passport ticket tab logic and the training migration call.",
+          "link": "yoh9amhz3fbj9yyi9kte7pef3c"
         }
       ],
       "keywords": [
@@ -1814,23 +1970,25 @@
       "reviewers": [
         "shravan"
       ],
-      "stage": "Building",
-      "status": "on-track",
+      "stage": "Shipped",
+      "status": "shipped",
       "requested": "2026-11-27",
       "target": "2026-12-05",
-      "shipped": null,
-      "product_note": null,
-      "last_activity": "2026-12-03",
-      "next": "Arvind posts the HealthKit / Health Connect test results before the weekend walkathon; Jithin + Shoumik fix what comes up.",
+      "shipped": "2026-12-07",
+      "product_note": "https://claude.ai/artifact/RuJMPgmkL9TwCJK4C81knS",
+      "last_activity": "2026-12-07",
+      "next": "Shravan tries the walkathon app on TestFlight; Arvind and Jithin plan how the challenge app scales beyond one event.",
+      "links": [
+        {
+          "label": "Artifact",
+          "url": "https://claude.ai/artifact/RuJMPgmkL9TwCJK4C81knS"
+        },
+        {
+          "label": "Link",
+          "url": "https://testflight.apple.com/join/CYMwNS32"
+        }
+      ],
       "gaps": [
-        {
-          "q": "The plan changed on 2 Dec from FTW building this to in-house. Is FTW aligned, and what do they still need from us for the weekend walkathon?",
-          "fix": "Arvind confirms the split with Harsha and posts it in Team Platform."
-        },
-        {
-          "q": "What does done look like for this integration, and by when?",
-          "fix": "Jithin and Arvind post the scope and the first milestone here."
-        },
         {
           "q": "Is there a product note for the health integration?",
           "fix": "Jithin drafts one in the product-notes repo, covering consent and the data we read."
@@ -1881,6 +2039,49 @@
           "who": "arth",
           "text": "Today: testing Apple HealthKit and Google Health Connect; also Circle 5th-event pre-production check and Dec format planning.",
           "link": "89m3wbmjaiypzya93tfhr1oago"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "arth",
+          "text": "Step-athon challenge app built with an FTW dev and Jithin: built, launched for 20 users and approved in under 24 hours.",
+          "link": "4tdje3zpfins8gfqnppd33quoe",
+          "flag": "done",
+          "refs": [
+            {
+              "label": "Artifact",
+              "url": "https://claude.ai/artifact/RuJMPgmkL9TwCJK4C81knS"
+            },
+            {
+              "label": "Artifact",
+              "url": "https://claude.ai/artifact/AWMvLziPsUBFb6bFzPa72x"
+            },
+            {
+              "label": "Link",
+              "url": "https://challenge.peakst8.club/admin"
+            },
+            {
+              "label": "Link",
+              "url": "https://challenge.peakst8.club/admin"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "who": "shravan",
+          "text": "Asked Arvind for the TestFlight link for the walkathon app.",
+          "link": "jp16jkkcj3y4u8k3bn6dogw6ic"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "arth",
+          "text": "Shared the TestFlight link with Shravan; admin app details are in the earlier post.",
+          "link": "crw55rtdc7fauegib4h3oqhmsy",
+          "refs": [
+            {
+              "label": "Link",
+              "url": "https://testflight.apple.com/join/CYMwNS32"
+            }
+          ]
         }
       ],
       "keywords": [
@@ -2174,8 +2375,8 @@
       "target": "2026-12-07",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/onboarding-clubs/",
-      "last_activity": "2026-12-04",
-      "next": "Hansel updates Discover with Arvind's UX feedback (approved by Shravan); Shoumik starts building it.",
+      "last_activity": "2026-12-07",
+      "next": "Hansel translates the updated mobile Discover experience into web designs; Shoumik builds the discovery revamp.",
       "keywords": [
         "training discovery",
         "training sessions",
@@ -2483,6 +2684,12 @@
           "who": "shravan",
           "text": "Good to go; asked the team to action it.",
           "link": "x5fgewk77br6pd9hcddzbqcgic"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "hansel",
+          "text": "Completed all mobile UX changes from the feedback; now translating the mobile experience into web designs. Asked about Yoska Coach Deck scope.",
+          "link": "po4aokgimbbfjcur4kb5eygana"
         }
       ]
     },
@@ -3012,14 +3219,14 @@
       "reviewers": [
         "shravan"
       ],
-      "stage": "Assigned",
+      "stage": "Building",
       "status": "on-track",
       "requested": "2026-12-03",
       "target": "2026-12-10",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/utm-links/",
-      "last_activity": "2026-12-04",
-      "next": "Jijin and Jithin build UTM + short links in Manage Event → Overview per the product note, for the 10 Dec switch off Dub.",
+      "last_activity": "2026-12-07",
+      "next": "Jijin tests the short-link endpoints in Postman, then builds referral links and the frontend dashboard for the 10 Dec switch off Dub.",
       "keywords": [
         "dub",
         "short links",
@@ -3129,6 +3336,12 @@
               "url": "https://mattermost.ps8.in/peakst8/pl/etbuco753jy13jfd8xxwrk5n7a"
             }
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "who": "jijin_vj",
+          "text": "Short links (ps8.club): testing all endpoints in Postman, fixing backend issues, click-data deletion follow-up, then referral links + dashboard.",
+          "link": "sz4ij4demf8ndroxpa5ryzbn4e"
         }
       ]
     },
@@ -3243,19 +3456,20 @@
       "type": "feature",
       "workstream": "circle",
       "owners": [
-        "jithinksunil"
+        "jithinksunil",
+        "mahiyar"
       ],
       "reviewers": [
         "arth"
       ],
-      "stage": "Requested",
-      "status": "on-track",
+      "stage": "Assigned",
+      "status": "at-risk",
       "requested": "2026-12-04",
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-04",
-      "next": "Jithin sets Cava up to upload photos via the event edit page images section; Mahiyar confirms with Cava after the event.",
+      "last_activity": "2026-12-07",
+      "next": "Jithin checks why the selfie upload option is missing on The Lock In experience wall; Mahiyar gets Cava to upload in batches of 200.",
       "keywords": [
         "photos",
         "cava",
@@ -3263,11 +3477,20 @@
         "images",
         "post-event"
       ],
-      "links": [],
+      "links": [
+        {
+          "label": "Link",
+          "url": "https://app.peakst8.club/event/the-lock-in/experience-wall"
+        }
+      ],
       "gaps": [
         {
           "q": "Is there a product note for this?",
           "fix": "Jithin drafts one in the product-notes repo."
+        },
+        {
+          "q": "Why is the selfie upload option not showing on The Lock In experience wall?",
+          "fix": "Jithin kindly checks the experience wall and confirms the fix to Mahiyar in the thread."
         }
       ],
       "timeline": [
@@ -3330,6 +3553,61 @@
           "who": "jithinksunil",
           "text": "Cava can update the images section from the event edit page.",
           "link": "8pnunkemxjn3xfjbs5zjyyr6aa"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "arth",
+          "text": "This is a feature adoption exercise; asked Mahiyar to push Cava and get the photos going out.",
+          "link": "7d1r578unt858c3b1f4fsidhnr"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "mahiyar",
+          "text": "Has the Google Drive links with over 1000 images; asked Jithin if uploading via the front end is feasible.",
+          "link": "ftmfwhjc438sbdwd5uz97iakdh"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "jithinksunil",
+          "text": "Feasible, with a limit of 200 images per upload.",
+          "link": "sg9zrpib67fime81rbeu9hestw"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "arth",
+          "text": "Asked Jithin whether additional uploads need purchased credits.",
+          "link": "px11ya5fiibqdbedh1dhhsz1ar"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "jithinksunil",
+          "text": "No credits needed.",
+          "link": "mja8d3zmyjdgugi381ps1b5j9a"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "jithinksunil",
+          "text": "Cava can upload all the photos in 5 batches.",
+          "link": "31pr9g8fefbjbrk95gprsj19ye"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "jithinksunil",
+          "text": "200 per batch, so 5 batches cover the 1000 images.",
+          "link": "t1o4zom18trx3q8dfkefjjdqzy"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "mahiyar",
+          "text": "Cannot see the selfie upload option on The Lock In experience wall.",
+          "link": "onc1ba6sw7n9mpoii8egtqpeua",
+          "flag": "gap",
+          "refs": [
+            {
+              "label": "Link",
+              "url": "https://app.peakst8.club/event/the-lock-in/experience-wall"
+            }
+          ]
         }
       ]
     },
@@ -3350,8 +3628,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-04",
-      "next": "Arvind scopes the Founders Peak wall of love page and collects past social mentions.",
+      "last_activity": "2026-12-07",
+      "next": "Jayanti shares past Founders Peak social mentions; Arvind turns them into the wall of love design.",
       "keywords": [
         "wall of love",
         "founders peak",
@@ -3372,6 +3650,218 @@
           "who": "dilip",
           "text": "Asked Arvind to create a Founders Peak wall of love showing past social mentions (e.g. LinkedIn), at a page like peakst8.club/FP.",
           "link": "gj3unzf7qjnspyq3z61k98xh4r"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "arth",
+          "text": "Spoke with Jayanti: she will collect data across past Founders Peaks and share it; Arvind will bake it into a design.",
+          "link": "14it4ktd4bycjypegc9otj6hio"
+        }
+      ]
+    },
+    {
+      "id": "PS-34",
+      "title": "peakst8 Circle: next IP pipeline, HYROX Noida after-party / recovery IP (Bombay Shaving Company, Bastian, Dezerv)",
+      "type": "feature",
+      "workstream": "circle",
+      "owners": [
+        "arth",
+        "mahiyar"
+      ],
+      "reviewers": [
+        "arth"
+      ],
+      "stage": "Requested",
+      "status": "on-track",
+      "requested": "2026-12-07",
+      "target": null,
+      "shipped": null,
+      "product_note": null,
+      "last_activity": "2026-12-07",
+      "next": "Mahiyar writes the recovery IP concept note for HYROX Noida and TMM and shares a plan for Wednesday's jam with Arvind.",
+      "keywords": [
+        "recovery ip",
+        "after party",
+        "hyrox noida",
+        "bombay shaving",
+        "circle ip",
+        "dezerv"
+      ],
+      "links": [
+        {
+          "label": "Link",
+          "url": "https://mattermost.ps8.in/peakst8/pl/rmmj1e7mi3f57birtf96djzz9y"
+        }
+      ],
+      "gaps": [
+        {
+          "q": "Is there a product note for this?",
+          "fix": "Arvind drafts one in the product-notes repo."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "who": "arth",
+          "text": "HYROX Noida after-party: Arvind and Raghav spoke to Bombay Shaving Company about activating it; follow-up with Raghav on Wednesday.",
+          "link": "6poazetqcbfqtyeyz9sc6epoic",
+          "refs": [
+            {
+              "label": "Link",
+              "url": "https://mattermost.ps8.in/peakst8/pl/rmmj1e7mi3f57birtf96djzz9y"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "who": "mahiyar",
+          "text": "Today: HTC onboarding plan, Cava loops for The Lock In, FP at Invictus, Bastian India partnership, Dezerv for the next Circle IP.",
+          "link": "sagrhcfmc7fg98qtu4ya4m5d4e"
+        }
+      ]
+    },
+    {
+      "id": "PS-35",
+      "title": "Festival: experience slots overbooked (freediving 42 of 40; paddleboarding, rope flow)",
+      "type": "bug",
+      "workstream": "festival",
+      "owners": [
+        "shoumik"
+      ],
+      "reviewers": [
+        "shravan"
+      ],
+      "stage": "Shipped",
+      "status": "shipped",
+      "requested": "2026-12-07",
+      "target": null,
+      "shipped": "2026-12-07",
+      "product_note": null,
+      "last_activity": "2026-12-07",
+      "next": "Shoumik finishes rescheduling the affected athletes into other activities and confirms in the festival channel.",
+      "keywords": [
+        "overbooked",
+        "overbooking",
+        "slot inventory",
+        "freediving",
+        "surplus"
+      ],
+      "links": [
+        {
+          "label": "Doc",
+          "url": "https://docs.google.com/document/d/1PBDnj-h-QRDW7XQr-rCQCK574omfDA6sNTnGVBCrfys/edit?usp=sharing"
+        }
+      ],
+      "gaps": [
+        {
+          "q": "Is there a product note for this?",
+          "fix": "Shoumik drafts one in the product-notes repo."
+        },
+        {
+          "q": "Have all affected athletes been moved to another activity or slot?",
+          "fix": "Shoumik confirms in the festival channel once each affected athlete is rescheduled."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "who": "arth",
+          "text": "Asked Shoumik to check how freediving got 42 slots booked against an inventory of 40.",
+          "link": "s3fqd4jiy7f1dnj8pchc7ga7ro"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "shoumik",
+          "text": "Checking the overbooking.",
+          "link": "tdtaa683afrwxyteuyuezroziw"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "shoumik",
+          "text": "Found a bug in the slot calculation and pushed a fix; 4 surplus bookings across 3 sold-out activities.",
+          "link": "165k5n1isfgj3kd833z79npwoe",
+          "flag": "done"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "arth",
+          "text": "Asked how Shoumik suggests fixing the overbooking.",
+          "link": "xbf8fg45yigkdd1okfd5u3goay"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "shoumik",
+          "text": "Suggests reaching out to the 4 people who booked last and asking them to pick a different activity.",
+          "link": "g1mepfnzspbr38sgzz78bgqhia"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "arth",
+          "text": "Asked whether the same happened at No Parking and how to solve it.",
+          "link": "k69bnqcy6iycpnhwa4jjy1ywao"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "shoumik",
+          "text": "Not at No Parking; there the issue was people not confirming participation for their team.",
+          "link": "ihswzrzbytyw3pwjkq3yxr31gw"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "anand.bhat",
+          "text": "Freediving instruction is overbooked (42 against 40); asked whether it is a test entry or a backend error.",
+          "link": "8ixh1hifc3yi8gg6kus4s59cpy",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "anand.bhat",
+          "text": "Same case in water paddleboarding and rope flow; asked Arvind to check.",
+          "link": "8csog1f8n78qf8881i5aynbfer"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "arth",
+          "text": "Identified; Shoumik will share the overbooked people and activities, then we reach out with a rescheduling plan.",
+          "link": "hh3w9g3ucpbt8mkjq9c715ew9y"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "shreyans",
+          "text": "Asked whether this was an error in planning the backend, and why we are overbooked.",
+          "link": "5htiwnbjo7bg8cw1eiydgfnhur"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "arth",
+          "text": "Asked Shoumik if it is fixed, and for the RCA and the list of overbooked activities.",
+          "link": "19tf7fu9yi8atx93wp919gd37w"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "arth",
+          "text": "Overbooking hampers the experience; as a ticketing platform we cannot afford this.",
+          "link": "fjx4w69p13ydudys5j5k5194kh",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-07",
+          "who": "shoumik",
+          "text": "Shared the RCA listing affected activities and athletes; already reaching out to reschedule their slots.",
+          "link": "46imqwxiujfbbeek3owaf4ianh",
+          "refs": [
+            {
+              "label": "Doc",
+              "url": "https://docs.google.com/document/d/1PBDnj-h-QRDW7XQr-rCQCK574omfDA6sNTnGVBCrfys/edit?usp=sharing"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "who": "shoumik",
+          "text": "Confirmed the fix is in; RCA shared in the festival group.",
+          "link": "f3jphc6m43fapjmbcj9qkrc8ja",
+          "flag": "done"
         }
       ]
     }
@@ -3404,10 +3894,17 @@
     "xizzxhy8kbnymngpqs8coggk9a": "PS-07",
     "hb45j1576tgmzypcqdzptfhnpy": "PS-30",
     "3te4igfuxfdt5yofnnrwa8rsbc": "PS-31",
-    "fg1w4xu6g7y9bdu64sb3x8wieo": "PS-29",
+    "fg1w4xu6g7y9bdu64sb3x8wieo": "PS-10",
     "xdr67nxss3neugj8ksfu5nmxoc": "PS-06",
     "gxkujuj9wir8bnaiek4aqw357c": "PS-31",
     "ow4ee34jd3g9tfngks1b9yxn9w": "PS-32",
-    "gj3unzf7qjnspyq3z61k98xh4r": "PS-33"
+    "gj3unzf7qjnspyq3z61k98xh4r": "PS-33",
+    "9kwsw11wai8jb8hcddm4mhgy8c": "PS-34",
+    "9rx4z7cjufno9bxgj1fdtrwzwc": "PS-01",
+    "1ykosspxxbbjdcztg994kz6j8c": "PS-07",
+    "3ryu8bjf5brtze61nsmbis3zeh": "PS-34",
+    "s3fqd4jiy7f1dnj8pchc7ga7ro": "PS-35",
+    "tdtaa683afrwxyteuyuezroziw": "PS-35",
+    "8ixh1hifc3yi8gg6kus4s59cpy": "PS-35"
   }
 }
