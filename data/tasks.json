@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-09T00:19:23+05:30",
+  "updated": "2026-12-09T06:00:20+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -1039,8 +1039,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-08",
-      "next": "Arvind and Jayanti answer Dilip's effort question in the P&L thread; Jayanti answers Sagar on founder selection and the Biopeak win-win; Raghav posts the Stoga/150 Fit contract status.",
+      "last_activity": "2026-12-09",
+      "next": "Jayanti adds her view on team effort for the P&Ls (Arvind has answered Dilip); Jayanti answers Sagar on founder selection and the Biopeak win-win; Raghav posts the Stoga/150 Fit contract status.",
       "links": [
         {
           "label": "Link",
@@ -1293,6 +1293,12 @@
           "text": "Asked Jayanti and Arvind what effort the other team members put into the Biopeak and Invictus P&Ls.",
           "link": "ziucc8j9aiyrxy9ubpusekhgow",
           "flag": null
+        },
+        {
+          "date": "2026-12-09",
+          "who": "arth",
+          "text": "Answered Dilip: team effort on the P&Ls is mainly platform setup and ticket distribution, plus comms to attendees (email + WhatsApp).",
+          "link": "qpaam7gm3prutg1wr4n9s84n5r"
         }
       ],
       "keywords": [
@@ -3549,8 +3555,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-08",
-      "next": "Shravan sends the Motilal Oswal deck and email, and agrees POC ownership with Arvind, Raghav and Sagar.",
+      "last_activity": "2026-12-09",
+      "next": "Shravan gets an answer on whether the cohort-based Athlete OS design is as intended, sends the Motilal Oswal deck and email, and agrees POC ownership with Arvind, Raghav and Sagar.",
       "keywords": [
         "corporate",
         "motilal oswal",
@@ -3593,6 +3599,12 @@
           "who": "shravan",
           "text": "Daily: spoke with Biopeak; may explore Trifit band integration for peakst8 Corporate. Today: send the Motilal Oswal deck and email.",
           "link": "87j94xsegjda3pbafxrj5mdw8r"
+        },
+        {
+          "date": "2026-12-09",
+          "who": "shravan",
+          "text": "In the Athlete OS scaling thread (cohort-based app beyond Project 3), asked whether this is how it is designed.",
+          "link": "we5qa4askb86typaum5m5fpbyy"
         }
       ]
     },
