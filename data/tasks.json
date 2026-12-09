@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-09T06:00:20+05:30",
+  "updated": "2026-12-09T21:09:27+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -279,8 +279,8 @@
       "target": "2026-11-26",
       "shipped": null,
       "product_note": "https://docs.google.com/document/d/1qnzkGiLLcJpk15_hM-SJD9obiMcwn9zdTLtc2aWQL_M/edit",
-      "last_activity": "2026-12-08",
-      "next": "Shravan closes Radisson B2B pricing and the room decision with Goutham, launches the Ironman packages with registration links, and sends Sagar a copy reference for the collab post.",
+      "last_activity": "2026-12-09",
+      "next": "Shravan shares the HYROX-branded carousel and the all-access positioning with Sagar for the collab post, and closes the Radisson room decision with Goutham.",
       "gaps": [
         {
           "q": "The feature list landed on 19 Nov but the build started on 24 Nov for a 26 Nov launch. How do we give design and engineering more lead time on the next launch?",
@@ -433,6 +433,12 @@
           "who": "shravan",
           "text": "Daily: Noida packages pitched to Shreyas, Mita, Kunal; Runcation for Ironman Chennai; Hike Challenge add-on; today: Ironman, Radisson.",
           "link": "87j94xsegjda3pbafxrj5mdw8r"
+        },
+        {
+          "date": "2026-12-09",
+          "who": "shravan",
+          "text": "Collab post: not positioned as packages; exploring \"all access / inner circle, limited slots\". Carousel made in HYROX branding.",
+          "link": "b14scwtxuj8r5k7za11p7ustgc"
         }
       ],
       "keywords": [
@@ -1040,7 +1046,7 @@
       "shipped": null,
       "product_note": null,
       "last_activity": "2026-12-09",
-      "next": "Jayanti adds her view on team effort for the P&Ls (Arvind has answered Dilip); Jayanti answers Sagar on founder selection and the Biopeak win-win; Raghav posts the Stoga/150 Fit contract status.",
+      "next": "Jayanti and Arvind fix pricing and format for the Invictus cohort; Jayanti checks the fintech portfolio for a bank partner as Dilip asked; Raghav posts the Stoga/150 Fit contract status.",
       "links": [
         {
           "label": "Link",
@@ -1065,8 +1071,8 @@
           "fix": "Raghav speaks to Sai and posts the contract status in the Founders Peak thread."
         },
         {
-          "q": "How are the 15 founders for the Invictus 6-week programme selected, and what does Biopeak get from a regular cadence?",
-          "fix": "Jayanti answers Sagar's two questions in the channel; Hansel and Arvind note what the platform needs for curation and a 6-week cohort."
+          "q": "Pricing, format and the application flow for the 100-founder Invictus cohort are still open. Who decides them and by when?",
+          "fix": "Jayanti and Arvind agree pricing and format; Hansel notes what the platform needs for applications and curation in the Founders Peak thread."
         }
       ],
       "timeline": [
@@ -1299,6 +1305,49 @@
           "who": "arth",
           "text": "Answered Dilip: team effort on the P&Ls is mainly platform setup and ticket distribution, plus comms to attendees (email + WhatsApp).",
           "link": "qpaam7gm3prutg1wr4n9s84n5r"
+        },
+        {
+          "date": "2026-12-09",
+          "who": "jayanti",
+          "text": "Answered Sagar: 100-founder group opens for applications, Invictus picks; pricing and format to be fixed beforehand.",
+          "link": "tecjwdcj4fgqxy378sbo7ctjfw",
+          "flag": "done"
+        },
+        {
+          "date": "2026-12-09",
+          "who": "jayanti",
+          "text": "Biopeak can return only after the 12 sessions as 150 Fit extended; Biopeak introduced to Ladies Who Lead for the same format.",
+          "link": "qe76uhwaxjghbpg9749uznbu6w"
+        },
+        {
+          "date": "2026-12-09",
+          "who": "jayanti",
+          "text": "With Stoga and 150 Fit onboard, focus is now scaling Founders Peak pan-India.",
+          "link": "d741519eobbe9yygwydxqx9zpy"
+        },
+        {
+          "date": "2026-12-09",
+          "who": "jayanti",
+          "text": "On P&L team effort: Jayanti works only with Mahiyar on Founders Peak.",
+          "link": "371pn9wmq78838ppkw6rztwjma"
+        },
+        {
+          "date": "2026-12-09",
+          "who": "dilip",
+          "text": "Suggested banks (current/premium accounts, cards) as partners; asked Jayanti to check the fintech portfolio for synergy.",
+          "link": "oq443qotbffxtfrtaq5xgndfxe"
+        },
+        {
+          "date": "2026-12-09",
+          "who": "sagar",
+          "text": "Suggested Financialist as a fintech partner.",
+          "link": "kdsq6emeqf8u8psnspmi1m6dja"
+        },
+        {
+          "date": "2026-12-09",
+          "who": "jayanti",
+          "text": "Will try Financialist, but few conversations so far; thinks IHI would do better.",
+          "link": "ea98sor94fgfmf4cc44q65sxsc"
         }
       ],
       "keywords": [
@@ -1645,8 +1694,8 @@
       "target": "2026-12-31",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/yoska-training-migration/",
-      "last_activity": "2026-12-08",
-      "next": "Rohit runs the Postman flow end to end against Yoska and peakst8 and ports coach menu access to close Phase 1; Shravan posts the milestones agreed on today's call.",
+      "last_activity": "2026-12-09",
+      "next": "Rohit builds \"refresh\", wires this phase into the Postman parity collection and runs end to end; Shravan posts the milestones agreed on the 8 Dec call.",
       "links": [
         {
           "label": "Artifact",
@@ -1663,8 +1712,8 @@
       ],
       "gaps": [
         {
-          "q": "What are the steps and dates to finish before January?",
-          "fix": "Shravan posts the milestones agreed on the 8 Dec review call in the Daily Updates thread; Rohit adds a dated checklist to the plan."
+          "q": "The re-scoped plan (athlete journey only) has no dates yet. What are the steps and dates to finish before January?",
+          "fix": "Rohit adds a dated checklist to the new plan; Shravan posts the milestones agreed on the 8 Dec review call."
         },
         {
           "q": "Yoska data is not in peakst8 yet, so most same-answer checks will fail. When will the data import happen?",
@@ -1677,6 +1726,10 @@
         {
           "q": "Will the backend be migrated before the end of December so Cubbon Classic can use embedded ticketing and the training/leaderboard module (Arvind, 2 Dec)?",
           "fix": "Jithin posts the migration dates in the Cubbon Classic thread."
+        },
+        {
+          "q": "EJS/legacy, Strava and auth/sync were dropped from the migration scope. Has product signed off on what Yoska users lose?",
+          "fix": "Shravan or Arvind confirm the reduced scope in the migration thread, or list what comes back in a later phase."
         }
       ],
       "timeline": [
@@ -1865,6 +1918,18 @@
           "who": "jithinksunil",
           "text": "Migration review call held around 3:30 pm IST with Shravan, Hansel and Rohit (moved for the PUMA call).",
           "link": "3zke6yaa47nhtcpsmafyma1wkc"
+        },
+        {
+          "date": "2026-12-09",
+          "who": "rohitsharma",
+          "text": "Daily: assign-block-at-scale, athlete calendar CRUD, switch and unlink built; plan re-scoped to the athlete journey. Next: refresh + e2e.",
+          "link": "meih6ta59b8i5e8tzqrwcy9uxr"
+        },
+        {
+          "date": "2026-12-09",
+          "who": "jithinksunil",
+          "text": "New migration plan from Rohit shared in the migration thread (EJS/legacy, Strava and auth/sync dropped from scope).",
+          "link": "3xjdcfiw5bnqjmb385pimf53xr"
         }
       ],
       "keywords": [
@@ -3228,14 +3293,14 @@
       "reviewers": [
         "shravan"
       ],
-      "stage": "Building",
+      "stage": "Testing",
       "status": "on-track",
       "requested": "2026-12-03",
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-03",
-      "next": "Jithin confirms the 9 Dec Daily Updates post arrives once, at 9 AM IST, from the Cloudflare cron.",
+      "last_activity": "2026-12-09",
+      "next": "Jithin watches the next few days for a single on-time post, then announces the fix in Team Platform so this can close.",
       "keywords": [
         "daily updates",
         "cron",
@@ -3286,6 +3351,13 @@
           "who": "jithinksunil",
           "text": "Expect an on-time update message daily from tomorrow.",
           "link": "1id5rhntob8etqnp1noddyrrsy"
+        },
+        {
+          "date": "2026-12-09",
+          "who": "arth",
+          "text": "Daily Updates · Wed 09 Dec posted once at 9:00 AM IST from the Cloudflare cron; no duplicate seen.",
+          "link": "js4jh3qnoj8pdmmdmozifzrgqw",
+          "flag": "done"
         }
       ]
     },
