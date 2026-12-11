@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-11T06:00:18+05:30",
+  "updated": "2026-12-11T22:26:16+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -279,8 +279,8 @@
       "target": "2026-11-26",
       "shipped": null,
       "product_note": "https://docs.google.com/document/d/1qnzkGiLLcJpk15_hM-SJD9obiMcwn9zdTLtc2aWQL_M/edit",
-      "last_activity": "2026-12-10",
-      "next": "Shravan works the package feedback (Shwe's community, Vyb Active) into pricing and decides on differential pricing for Indian athletes.",
+      "last_activity": "2026-12-11",
+      "next": "Shravan closes B2B hotel pricing (Radisson, or Plume / Expoinn) and folds the Noida feedback into the proposition.",
       "gaps": [
         {
           "q": "The feature list landed on 19 Nov but the build started on 24 Nov for a 26 Nov launch. How do we give design and engineering more lead time on the next launch?",
@@ -499,6 +499,12 @@
           "who": "shravan",
           "text": "Shared feedback from Vyb Active.",
           "link": "ymsem94q6jgwxp8tjik1suzqhe"
+        },
+        {
+          "date": "2026-12-11",
+          "who": "shravan",
+          "text": "8-10 Dec: feedback from Shwe, Abhishek and Edoardo; Noida proposition reworked. Today: close B2B hotel pricing (Radisson or alternatives).",
+          "link": "t6bnezoi5fywxjikib7pxrsgew"
         }
       ],
       "keywords": [
@@ -1109,7 +1115,7 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-10",
+      "last_activity": "2026-12-11",
       "next": "Jayanti and Arvind fix pricing and format for the Invictus cohort; Jayanti checks the fintech portfolio for a bank partner as Dilip asked; Raghav posts the Stoga/150 Fit contract status.",
       "links": [
         {
@@ -1418,6 +1424,24 @@
           "who": "jayanti",
           "text": "Suggested Pension Box or Ditto may be better fintech partners than Financialist.",
           "link": "ny3j6dhh3iymudxoajm34uruac"
+        },
+        {
+          "date": "2026-12-11",
+          "who": "dilip",
+          "text": "Running an RM health founders meetup; adding a Founders Peak link on the form to cross-promote.",
+          "link": "an4tq7z1ajyh5dd6ngjc1xhzew"
+        },
+        {
+          "date": "2026-12-11",
+          "who": "jayanti",
+          "text": "Shared the Founders Peak page link for the meetup form and a write-in address for interested founders.",
+          "link": "yagfab71htdiujbbpajrqco7zc",
+          "refs": [
+            {
+              "label": "Link",
+              "url": "https://peakst8.club/founders-peak/"
+            }
+          ]
         }
       ],
       "keywords": [
@@ -1771,8 +1795,8 @@
       "target": "2026-12-31",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/yoska-training-migration/",
-      "last_activity": "2026-12-10",
-      "next": "Jithin shares one end-to-end Cubbon V1 plan (owners, dates, GitHub links) for the 12 Dec review; Rohit runs the Postman parity collection end to end.",
+      "last_activity": "2026-12-11",
+      "next": "Jithin shares one end-to-end Cubbon V1 plan (owners, dates, GitHub links) for the 12 Dec review; Rohit runs the Postman parity pass; Shravan sets up the tracker.",
       "links": [
         {
           "label": "Artifact",
@@ -2024,6 +2048,18 @@
           "who": "rohitsharma",
           "text": "Switch, unlink and refresh built and verified; next: Postman parity run end to end, then the new CoachDesk design from Hansel.",
           "link": "kf3rw9qbapbm3mwoisfq17knaw"
+        },
+        {
+          "date": "2026-12-11",
+          "who": "shravan",
+          "text": "Discussed the migration action plan with Jithin, Hansel and Rohit; a tracker will be created to simplify progress tracking.",
+          "link": "t6bnezoi5fywxjikib7pxrsgew"
+        },
+        {
+          "date": "2026-12-11",
+          "who": "rohitsharma",
+          "text": "Training-plan set done (assign per athlete/coach/org, calendar, switch/unlink/refresh); HealthKit branch merged. Next: Postman pass.",
+          "link": "kky939sddtfuxnumo9bsmrhqso"
         }
       ],
       "keywords": [
@@ -2142,8 +2178,8 @@
       "target": "2026-12-07",
       "shipped": "2026-12-10",
       "product_note": "https://github.com/peakst8-Basecamp/product-notes/blob/main/embedded-ticketing/USER-EXPERIENCE.md",
-      "last_activity": "2026-12-10",
-      "next": "Jithin works with the organiser's developer to fix the live registration issues per Arvind's updated UX spec; Hansel designs multi-registration.",
+      "last_activity": "2026-12-11",
+      "next": "Jithin builds multiple registrations per email; Hansel adjusts the floating-bar design; Arvind re-flags the 404 only if it recurs.",
       "links": [
         {
           "label": "Link",
@@ -2160,12 +2196,12 @@
           "fix": "Arvind answers in the retro thread and links the Cubbon product note; the retro lists Cubbon as blocked for the first week of Dec."
         },
         {
-          "q": "Why do the live Cubbon Classic registration forms point to different databases, and which issues on the live site are still open?",
-          "fix": "Jithin lists the open issues with a fix date for each, and agrees a pre-rollout checklist with Arvind for future go-lives."
-        },
-        {
           "q": "Should one email allow multiple ticket registrations, and does that change the floating-bar design?",
           "fix": "Shravan and Arvind confirm the scope; Hansel and Jithin agree the design in the Cubbon thread."
+        },
+        {
+          "q": "The embed 404 could not be reproduced (Jijin, 11 Dec). Which other issues on the live Cubbon Classic site are still open?",
+          "fix": "Jithin lists the open issues with a fix date for each, and agrees a pre-rollout checklist with Arvind for future go-lives."
         }
       ],
       "timeline": [
@@ -2305,6 +2341,30 @@
               "url": "https://github.com/peakst8-Basecamp/product-notes/blob/main/embedded-ticketing/USER-EXPERIENCE.md"
             }
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "who": "jithinksunil",
+          "text": "Asked Jijin to fix the 404 Arvind flagged on the live Cubbon Classic embed.",
+          "link": "a6cdyr6gs7nabex8nmq84w4mcc"
+        },
+        {
+          "date": "2026-12-11",
+          "who": "jithinksunil",
+          "text": "Focus today: ability to register multiple times from the same email address (the organiser ask).",
+          "link": "ayqfpofmwfboiyjpr1tzyze86y"
+        },
+        {
+          "date": "2026-12-11",
+          "who": "jijin_vj",
+          "text": "Tested the embed 404: 130+ prod reloads, 35 test reloads, code, AWS logs, PostHog, 200-request load test; could not reproduce.",
+          "link": "4zqgfup1sirwmfkmc7tj5mbiuw"
+        },
+        {
+          "date": "2026-12-11",
+          "who": "arth",
+          "text": "Thanked Jijin; will flag the 404 if it happens again.",
+          "link": "wbogpt9astfebk1odco93ukona"
         }
       ],
       "keywords": [
@@ -2329,7 +2389,7 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-11-27",
+      "last_activity": "2026-12-11",
       "next": "Feasibility → build.",
       "gaps": [],
       "timeline": [
@@ -2344,6 +2404,18 @@
           "who": "arth",
           "text": "\"Can we pick that up?\"",
           "link": "185jkgwjhbbtdbt7uddm4iaiee"
+        },
+        {
+          "date": "2026-12-11",
+          "who": "shravan",
+          "text": "Shared a Liquid Glass UI reference for Hansel; suggested stats-style widgets and a paid UI for the ticket-success screen.",
+          "link": "4qqonmpkrirw5phfyd4fjx4sbh",
+          "refs": [
+            {
+              "label": "Reference",
+              "url": "https://liquidglass.onemorethink.dev"
+            }
+          ]
         }
       ],
       "keywords": [
@@ -2351,6 +2423,12 @@
         "ticketing",
         "sdk",
         "iframe"
+      ],
+      "links": [
+        {
+          "label": "Reference",
+          "url": "https://liquidglass.onemorethink.dev"
+        }
       ]
     },
     {
@@ -3652,7 +3730,7 @@
       "target": "2026-12-10",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/utm-links/",
-      "last_activity": "2026-12-08",
+      "last_activity": "2026-12-11",
       "next": "Jijin and Jithin take the ps8.club short links live ahead of the 10 Dec Dub switch-off; the link-performance dashboard for Shravan follows.",
       "keywords": [
         "dub",
@@ -3781,6 +3859,12 @@
           "who": "shravan",
           "text": "Wants a dashboard to track link performance for the passport links (in today's task list).",
           "link": "87j94xsegjda3pbafxrj5mdw8r"
+        },
+        {
+          "date": "2026-12-11",
+          "who": "shravan",
+          "text": "Today: create a dashboard to track link performance for peakst8 passport links.",
+          "link": "t6bnezoi5fywxjikib7pxrsgew"
         }
       ]
     },
@@ -3848,8 +3932,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-09",
-      "next": "Shravan gets an answer on whether the cohort-based Athlete OS design is as intended, sends the Motilal Oswal deck and email, and agrees POC ownership with Arvind, Raghav and Sagar.",
+      "last_activity": "2026-12-11",
+      "next": "Shravan reviews the Athlete OS flow from Hansel, follows up Motilal Oswal on the deck, and agrees POC ownership with Arvind, Raghav and Sagar.",
       "keywords": [
         "corporate",
         "motilal oswal",
@@ -3898,6 +3982,12 @@
           "who": "shravan",
           "text": "In the Athlete OS scaling thread (cohort-based app beyond Project 3), asked whether this is how it is designed.",
           "link": "we5qa4askb86typaum5m5fpbyy"
+        },
+        {
+          "date": "2026-12-11",
+          "who": "shravan",
+          "text": "Sent the updated deck to Motilal Oswal; reworked the Noida proposition on feedback. Today: review the Athlete OS flow Hansel created.",
+          "link": "t6bnezoi5fywxjikib7pxrsgew"
         }
       ]
     },
@@ -4396,7 +4486,7 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-10",
+      "last_activity": "2026-12-11",
       "next": "Jithin builds the HealthKit activity data layer in Athlete OS and writes the product note on the connector limits; Arvind and Shravan review.",
       "keywords": [
         "tracker",
@@ -4446,6 +4536,12 @@
           "who": "jithinksunil",
           "text": "HealthKit part done; started implementing it in Athlete OS.",
           "link": "7tdpjkfodtfxip68kgzk7eaqtw"
+        },
+        {
+          "date": "2026-12-11",
+          "who": "jithinksunil",
+          "text": "Focus today: complete the HealthKit / Health Connect integration.",
+          "link": "ayqfpofmwfboiyjpr1tzyze86y"
         }
       ]
     },
@@ -4533,19 +4629,20 @@
       "type": "bug",
       "workstream": "festival",
       "owners": [
-        "jithinksunil"
+        "jithinksunil",
+        "shoumik"
       ],
       "reviewers": [
         "shravan"
       ],
-      "stage": "Requested",
-      "status": "on-track",
+      "stage": "Shipped",
+      "status": "shipped",
       "requested": "2026-12-10",
       "target": null,
-      "shipped": null,
+      "shipped": "2026-12-11",
       "product_note": null,
-      "last_activity": "2026-12-10",
-      "next": "Jithin updates the partner on the booking experiences page once Anand shares the replacement name.",
+      "last_activity": "2026-12-11",
+      "next": "Anand confirms the partner name now shown for the Sundowner Cardio Party is correct.",
       "keywords": [
         "my third space",
         "sundowner",
@@ -4554,16 +4651,7 @@
         "booking experiences"
       ],
       "links": [],
-      "gaps": [
-        {
-          "q": "Is there a product note for this?",
-          "fix": "Jithin drafts one in the product-notes repo."
-        },
-        {
-          "q": "Which partner name should replace My Third Space for the Sundowner Cardio Party?",
-          "fix": "Arvind gets the replacement name from Anand and shares it with Jithin in the thread."
-        }
-      ],
+      "gaps": [],
       "timeline": [
         {
           "date": "2026-12-10",
@@ -4576,6 +4664,13 @@
           "who": "arth",
           "text": "Asked Anand for a replacement name, and Jithin to pick this up while Shoumik is on leave.",
           "link": "j4nt7z8463bb5kr8eoydaw8a4e"
+        },
+        {
+          "date": "2026-12-11",
+          "who": "shoumik",
+          "text": "Updated the Sundowner Cardio Party partner on the booking experiences page, referencing the curation sheet.",
+          "link": "ikw8cmujc78wipfmcwbai4q61w",
+          "flag": "done"
         }
       ]
     },
@@ -4629,6 +4724,78 @@
           "link": "afwagqoga3rjbdfgm6fckwt4uh"
         }
       ]
+    },
+    {
+      "id": "PS-40",
+      "title": "Passport: Ironman Amdavad packages — registration links, package PDFs, email campaign to the existing cohort",
+      "type": "feature",
+      "workstream": "passport",
+      "owners": [
+        "shravan",
+        "goutham",
+        "jijin_vj",
+        "jithinksunil"
+      ],
+      "reviewers": [
+        "shravan"
+      ],
+      "stage": "Assigned",
+      "status": "on-track",
+      "requested": "2026-12-11",
+      "target": "2026-12-11",
+      "shipped": null,
+      "product_note": null,
+      "last_activity": "2026-12-11",
+      "next": "Goutham creates the Ironman Amdavad experience and packages with Jithin on call; Shravan triggers the email campaign once the link is live.",
+      "keywords": [
+        "ironman",
+        "amdavad",
+        "packages",
+        "race-cation"
+      ],
+      "links": [],
+      "gaps": [
+        {
+          "q": "Is there a product note for this?",
+          "fix": "Shravan drafts one in the product-notes repo."
+        },
+        {
+          "q": "The link was due today (11 Dec) for the email campaign; is it live?",
+          "fix": "Goutham or Jijin post the Ironman Amdavad link in the passport thread, or a new date."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-11",
+          "who": "shravan",
+          "text": "Started a thread for Ironman Amdavad packages with Goutham and Jijin.",
+          "link": "ihu35w44b7b4in4dtkoq7drbpc"
+        },
+        {
+          "date": "2026-12-11",
+          "who": "shravan",
+          "text": "Wants the link ready today to trigger an email campaign to existing passport customers.",
+          "link": "fn973ucwypgqbetge357uhk66e"
+        },
+        {
+          "date": "2026-12-11",
+          "who": "shravan",
+          "text": "Today: create Ironman registration links, package PDFs and email comms; run the campaign for the existing cohort and gauge response.",
+          "link": "t6bnezoi5fywxjikib7pxrsgew"
+        },
+        {
+          "date": "2026-12-11",
+          "who": "jithinksunil",
+          "text": "Made Goutham a host; offered a call to help with the experience creation.",
+          "link": "hwofnwxbx3rturz7sdzr3ebroe"
+        },
+        {
+          "date": "2026-12-11",
+          "who": "goutham",
+          "text": "Will reach out to Jithin for the experience setup.",
+          "link": "cca9tta6ji8otqq9rps35iiypo"
+        }
+      ]
     }
   ],
   "threads": {
@@ -4678,6 +4845,9 @@
     "1x44heoco3yg3dt6a48axu5wgy": "PS-36",
     "b41439boofbtdpk9q4taopa83w": "PS-13",
     "uaz7b3q5tjr55yqxu5q1eahfxy": "PS-38",
-    "uwqawqq5ef87mfnu9sut9e9nyy": "PS-39"
+    "uwqawqq5ef87mfnu9sut9e9nyy": "PS-39",
+    "4qqonmpkrirw5phfyd4fjx4sbh": "PS-14",
+    "an4tq7z1ajyh5dd6ngjc1xhzew": "PS-07",
+    "ihu35w44b7b4in4dtkoq7drbpc": "PS-40"
   }
 }
