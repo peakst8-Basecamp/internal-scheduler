@@ -1,10 +1,10 @@
-# Daily-update prompt in the Team EMS channel, every day 09:00 IST. Same as daily-update-team-platform.yml, without the watchlist link.
+# Daily-update prompt in the Team EMS channel, Monday to Friday 09:00 IST. Same as daily-update-team-platform.yml, without the watchlist link.
 #
 # Needs repo secret      MM_TEAM_EMS_WEBHOOK_URL          = an incoming webhook URL locked to the Team EMS channel.
 # Optional repo variable DAILY_UPDATE_TEAM_EMS_NOTION_URL = Notion board link (the line is left out while it's empty).
 #
 # No `schedule:` on purpose: GitHub's cron runs hours late. The Cloudflare Worker daily-update-trigger-team-ems
-# (cloudflare/daily-update-team-ems.wrangler.toml) starts this workflow at 09:00 IST.
+# (cloudflare/daily-update-team-ems.wrangler.toml) starts this workflow at 09:00 IST, Monday to Friday.
 name: daily-update-team-ems
 
 on:

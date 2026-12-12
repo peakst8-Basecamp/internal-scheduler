@@ -1,11 +1,11 @@
-# Daily-update prompt in #team-platform, every day 09:00 IST. Moved here from the peakst8-mattermost repo.
+# Daily-update prompt in #team-platform, Monday to Friday 09:00 IST. Moved here from the peakst8-mattermost repo.
 #
 # Needs repo secret      MM_TEAM_PLATFORM_WEBHOOK_URL          = the "Platform daily update" incoming webhook URL.
 # Optional repo variable DAILY_UPDATE_TEAM_PLATFORM_NOTION_URL = Notion board link (the line is left out while it's empty).
 # Optional repo variable WATCHLIST_URL                         = watchlist page link (defaults to https://watch.ps8.in; '-' hides it).
 #
 # No `schedule:` on purpose: GitHub's cron runs hours late. The Cloudflare Worker daily-update-trigger-team-platform
-# (cloudflare/daily-update-team-platform.wrangler.toml) starts this workflow at 09:00 IST. A schedule here would post twice.
+# (cloudflare/daily-update-team-platform.wrangler.toml) starts this workflow at 09:00 IST, Monday to Friday. A schedule here would post twice.
 name: daily-update-team-platform
 
 on:

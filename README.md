@@ -15,12 +15,12 @@ Mattermost posts ──► crawler (06:00 IST, daily) ──► data/tasks.json 
 | When | Job | What it does |
 |---|---|---|
 | **06:00 IST**, every day | `collect` (`watchlist.yml`) | Reads the previous day's posts from the work channels and updates `data/tasks.json`. The page redeploys. |
-| **09:00 IST**, every day | `post` (`daily-update-team-platform.yml`) | Posts the "Daily Updates" thread in #team-platform through the `MM_TEAM_PLATFORM_WEBHOOK_URL` webhook, with a link to this watchlist. |
-| **09:00 IST**, every day | `post` (`daily-update-team-ems.yml`) | Posts the same "Daily Updates" thread in the Team EMS channel through the `MM_TEAM_EMS_WEBHOOK_URL` webhook, without the watchlist link. |
+| **09:00 IST**, Monday to Friday | `post` (`daily-update-team-platform.yml`) | Posts the "Daily Updates" thread in #team-platform through the `MM_TEAM_PLATFORM_WEBHOOK_URL` webhook, with a link to this watchlist. |
+| **09:00 IST**, Monday to Friday | `post` (`daily-update-team-ems.yml`) | Posts the same "Daily Updates" thread in the Team EMS channel through the `MM_TEAM_EMS_WEBHOOK_URL` webhook, without the watchlist link. |
 
 All run on **GitHub Actions**, each started on time by its own **Cloudflare Worker** (`cloudflare/`, same code):
-`watchlist-trigger` (`wrangler.toml`, 06:00 IST), `daily-update-trigger-team-platform` (`daily-update-team-platform.wrangler.toml`, 09:00 IST)
-and `daily-update-trigger-team-ems` (`daily-update-team-ems.wrangler.toml`, 09:00 IST). No server, no laptop.
+`watchlist-trigger` (`wrangler.toml`, 06:00 IST), `daily-update-trigger-team-platform` (`daily-update-team-platform.wrangler.toml`, 09:00 IST Mon–Fri)
+and `daily-update-trigger-team-ems` (`daily-update-team-ems.wrangler.toml`, 09:00 IST Mon–Fri). No server, no laptop.
 
 ---
 
@@ -42,10 +42,10 @@ and `daily-update-trigger-team-ems` (`daily-update-team-ems.wrangler.toml`, 09:0
   # watchlist-trigger: 00:30 UTC = 06:00 IST → watchlist.yml
   npx wrangler deploy
   npx wrangler secret put GH_TOKEN                               # paste the token
-  # daily-update-trigger-team-platform: 03:30 UTC = 09:00 IST → daily-update-team-platform.yml
+  # daily-update-trigger-team-platform: 03:30 UTC = 09:00 IST, Mon–Fri → daily-update-team-platform.yml
   npx wrangler deploy -c daily-update-team-platform.wrangler.toml
   npx wrangler secret put GH_TOKEN -c daily-update-team-platform.wrangler.toml # same token
-  # daily-update-trigger-team-ems: 03:30 UTC = 09:00 IST → daily-update-team-ems.yml
+  # daily-update-trigger-team-ems: 03:30 UTC = 09:00 IST, Mon–Fri → daily-update-team-ems.yml
   npx wrangler deploy -c daily-update-team-ems.wrangler.toml
   npx wrangler secret put GH_TOKEN -c daily-update-team-ems.wrangler.toml # same token
   ```
