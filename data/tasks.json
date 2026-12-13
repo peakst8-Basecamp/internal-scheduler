@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-11T22:26:16+05:30",
+  "updated": "2026-12-13T23:25:00+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -274,13 +274,13 @@
         "arth"
       ],
       "stage": "Testing",
-      "status": "on-track",
+      "status": "at-risk",
       "requested": "2026-11-09",
       "target": "2026-11-26",
       "shipped": null,
       "product_note": "https://docs.google.com/document/d/1qnzkGiLLcJpk15_hM-SJD9obiMcwn9zdTLtc2aWQL_M/edit",
-      "last_activity": "2026-12-11",
-      "next": "Shravan closes B2B hotel pricing (Radisson, or Plume / Expoinn) and folds the Noida feedback into the proposition.",
+      "last_activity": "2026-12-13",
+      "next": "Shravan posts the Noida packages sold count and converts the Bali, Italy, Hyderabad and Ahmedabad leads; ExpoInn stay is confirmed.",
       "gaps": [
         {
           "q": "The feature list landed on 19 Nov but the build started on 24 Nov for a 26 Nov launch. How do we give design and engineering more lead time on the next launch?",
@@ -303,8 +303,8 @@
           "fix": "Shravan states what is live, what is in test and what is unbuilt in the passport thread, and shares the onboarding tracker."
         },
         {
-          "q": "Should we block the HYROX Noida rooms through Sangeetha, and increase the room inventory to cover internal bookings?",
-          "fix": "Goutham and Shravan agree the room decision in the passport channel before Noida tickets go live on 8 Dec."
+          "q": "Dilip asked how many HYROX Noida packages have sold; the reply listed leads but no count. What is the number?",
+          "fix": "Shravan posts the sold count and the lead pipeline in the passport thread."
         }
       ],
       "timeline": [
@@ -505,6 +505,20 @@
           "who": "shravan",
           "text": "8-10 Dec: feedback from Shwe, Abhishek and Edoardo; Noida proposition reworked. Today: close B2B hotel pricing (Radisson or alternatives).",
           "link": "t6bnezoi5fywxjikib7pxrsgew"
+        },
+        {
+          "date": "2026-12-13",
+          "who": "dilip",
+          "text": "Asked how many HYROX Noida packages have sold.",
+          "link": "9m18krhq87bizymi6a3r5gfbfa",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-13",
+          "who": "shravan",
+          "text": "Active leads from Bali, Italy, Hyderabad and Ahmedabad for 15-20 athletes; flights via a partner; stay moved from Radisson to ExpoInn with the internal team.",
+          "link": "kywk7ghom78xfq4sbuto4j5snh",
+          "flag": "done"
         }
       ],
       "keywords": [
@@ -1115,8 +1129,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-11",
-      "next": "Jayanti and Arvind fix pricing and format for the Invictus cohort; Jayanti checks the fintech portfolio for a bank partner as Dilip asked; Raghav posts the Stoga/150 Fit contract status.",
+      "last_activity": "2026-12-13",
+      "next": "Jayanti and Arvind fix pricing and format for the Invictus cohort; Raghav posts the Stoga/150 Fit contract status; someone owns reach tracking for sponsor reels.",
       "links": [
         {
           "label": "Link",
@@ -1440,6 +1454,33 @@
             {
               "label": "Link",
               "url": "https://peakst8.club/founders-peak/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "who": "dilip",
+          "text": "On the P&L effort question: asked whether all of this can be automated with a backend tool.",
+          "link": "3gjpnepjrprj9epk5ju3pedsia",
+          "flag": null
+        },
+        {
+          "date": "2026-12-13",
+          "who": "jayanti",
+          "text": "Replied: Founders Peak is ~95% automated; she tweaks copy on one or two emails per event and needs tech only for site bugs.",
+          "link": "p851zan8npbzmxmt9146wm4pdc",
+          "flag": null
+        },
+        {
+          "date": "2026-12-13",
+          "who": "jayanti",
+          "text": "Asked the team to engage with the Invictus reel; with sponsors onboard, reach will need tracking.",
+          "link": "pecfxm5pr7nj8pa3ft4jw4dtuo",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Instagram · Invictus reel",
+              "url": "https://www.instagram.com/reel/Dg4cC5GTd4d/"
             }
           ]
         }
