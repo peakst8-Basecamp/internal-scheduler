@@ -17,7 +17,7 @@ Mattermost posts ──► crawler (06:00 IST, daily) ──► data/tasks.json 
 | **06:00 IST**, every day | `collect` (`watchlist.yml`) | Reads the previous day's posts from the work channels and updates `data/tasks.json`. The page redeploys. |
 | **09:00 IST**, Monday to Friday | `post` (`daily-update-team-platform.yml`) | Posts the "Daily Updates" thread in #team-platform through the `MM_TEAM_PLATFORM_WEBHOOK_URL` webhook, with a link to this watchlist. |
 | **09:00 IST**, Monday to Friday | `post` (`daily-update-team-ems.yml`) | Posts the same "Daily Updates" thread in the Team EMS channel through the `MM_TEAM_EMS_WEBHOOK_URL` webhook, without the watchlist link. |
-| **09:00 IST**, Monday to Friday | `post` (`daily-update-passport.yml`) | Posts the same "Daily Updates" thread in the peakst8-passport channel through the `MM_PASSPORT_WEBHOOK_URL` webhook, with the watchlist link. |
+| **09:00 IST**, Monday to Friday | `post` (`daily-update-passport.yml`) | Posts the same "Daily Updates" thread in the peakst8-passport channel through the `MM_PASSPORT_WEBHOOK_URL` webhook, without the watchlist link. |
 
 All run on **GitHub Actions**, each started on time by its own **Cloudflare Worker** (`cloudflare/`, same code):
 `watchlist-trigger` (`wrangler.toml`, 06:00 IST), `daily-update-trigger-team-platform` (`daily-update-team-platform.wrangler.toml`, 09:00 IST Mon–Fri)
