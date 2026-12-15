@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-14T23:35:00+05:30",
+  "updated": "2026-12-15T22:45:00+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -1129,7 +1129,7 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-13",
+      "last_activity": "2026-12-15",
       "next": "Jayanti and Arvind fix pricing and format for the Invictus cohort; Raghav posts the Stoga/150 Fit contract status; someone owns reach tracking for sponsor reels.",
       "links": [
         {
@@ -1156,7 +1156,7 @@
         },
         {
           "q": "Pricing, format and the application flow for the 100-founder Invictus cohort are still open. Who decides them and by when?",
-          "fix": "Jayanti and Arvind agree pricing and format; Hansel notes what the platform needs for applications and curation in the Founders Peak thread."
+          "fix": "Varun drafts the format; Jayanti and Arvind agree pricing; Hansel notes what the platform needs for applications and curation in the Founders Peak thread."
         }
       ],
       "timeline": [
@@ -1483,6 +1483,34 @@
               "url": "https://www.instagram.com/reel/Dg4cC5GTd4d/"
             }
           ]
+        },
+        {
+          "date": "2026-12-15",
+          "who": "jayanti",
+          "text": "Founders Peak's independent social handle (Sagar, since Oct) crossed 1 lakh views in two months.",
+          "link": "jq7b4cuqwbnyb8zkyq4we9wo1a",
+          "flag": null
+        },
+        {
+          "date": "2026-12-15",
+          "who": "jayanti",
+          "text": "Asked Varun to shape a format for the 6-week Invictus x Founders Peak programme.",
+          "link": "uai9eyue73r98m6c81ycfj5zye",
+          "flag": null
+        },
+        {
+          "date": "2026-12-15",
+          "who": "jayanti",
+          "text": "Shared the brand delivery doc for 150 (main sponsor) with Raghav; also usable to bring more brands on board.",
+          "link": "y8ca44hke7b4zpkcanptui1c4h",
+          "flag": null
+        },
+        {
+          "date": "2026-12-15",
+          "who": "raghav",
+          "text": "Will use the 150 brand delivery doc as the reference.",
+          "link": "wm3uw6e1xffo3x71guxgzgqyfy",
+          "flag": null
         }
       ],
       "keywords": [
@@ -1598,8 +1626,8 @@
       "target": null,
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/onboarding-clubs/",
-      "last_activity": "2026-12-14",
-      "next": "Shoumik shares the TestFlight invite code and drafts the HTC feature manual and platform video; Mahiyar shares the clubs-onboarded count and tracker Arvind asked for.",
+      "last_activity": "2026-12-15",
+      "next": "Mahiyar posts the three-group club tracker and pitch and starts scheduling calls; Shoumik shares the TestFlight code, HTC feature manual and platform video.",
       "gaps": [
         {
           "q": "Which clubs do we reach out to first, and what do their current apps do that we do not?",
@@ -1798,6 +1826,13 @@
           "who": "mahiyar",
           "text": "Call outcome: Shoumik writes the HTC feature manual, makes a quick platform video for interested parties, shares the TestFlight code.",
           "link": "3njgt76hwjrmfc5ahzay15sjpo"
+        },
+        {
+          "date": "2026-12-15",
+          "who": "arth",
+          "text": "Stand-up P0: Mahiyar builds one tracker (HTCs, IRONMAN clubs, run/social clubs) and a pitch, and starts scheduling calls.",
+          "link": "y9obo9xm9pys3rctz9fswib4ar",
+          "flag": null
         }
       ],
       "keywords": [
@@ -1842,8 +1877,8 @@
       "target": "2026-12-31",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/yoska-training-migration/",
-      "last_activity": "2026-12-14",
-      "next": "Rohit ports the remaining modules and runs a testing pass; Jithin shares the Cubbon V1 end-to-end plan (owners, dates, GitHub links); Shravan sets up the tracker.",
+      "last_activity": "2026-12-15",
+      "next": "Jithin runs the one DB update so Rohit's coach-portal change goes live; Rohit and Jithin fill the three plan gaps from the stand-up.",
       "links": [
         {
           "label": "Artifact",
@@ -1878,6 +1913,10 @@
         {
           "q": "Is there one end-to-end plan for Cubbon on the peakst8 backend (registration, Health sync, challenges, leaderboards, organiser admin) with owners and dates?",
           "fix": "Jithin shares the plan as GitHub links by 12 Dec for Arvind to review, ahead of the 18 Dec app-store submission checkpoint."
+        },
+        {
+          "q": "The migration plan does not yet cover Yoska user comms, the fit.yoska.in UI prototype or a data-based scope. Where are these?",
+          "fix": "Rohit and Jithin add the comms plan, the prototype link and the 90/180-day active-user numbers to the plan and link it in the Daily Updates thread."
         }
       ],
       "timeline": [
@@ -2134,6 +2173,20 @@
           "text": "Confirmed: Cubbon Classic can be onboarded on the migrated backend as a SaaS version.",
           "link": "httk8d7k8jdc3ykcpjpjr8dqdr",
           "flag": "done"
+        },
+        {
+          "date": "2026-12-15",
+          "who": "rohitsharma",
+          "text": "Daily: coach-portal admin done (settings, coaches, activities); 5 parity gaps closed in blocks/templates. Needs one DB update to go live.",
+          "link": "6xfd9axfjtyni813ukh89mofay",
+          "flag": null
+        },
+        {
+          "date": "2026-12-15",
+          "who": "arth",
+          "text": "Stand-up: migration plan must add Yoska user comms, the fit.yoska.in prototype link and a data plan with 90/180-day active user counts.",
+          "link": "y9obo9xm9pys3rctz9fswib4ar",
+          "flag": "gap"
         }
       ],
       "keywords": [
@@ -2464,14 +2517,19 @@
         "arth"
       ],
       "stage": "Tech review",
-      "status": "on-track",
+      "status": "at-risk",
       "requested": "2026-11-23",
       "target": null,
       "shipped": null,
-      "product_note": null,
-      "last_activity": "2026-12-11",
-      "next": "Feasibility → build.",
-      "gaps": [],
+      "product_note": "https://github.com/peakst8-Basecamp/product-notes/blob/main/embedded-ticketing/USER-EXPERIENCE.md",
+      "last_activity": "2026-12-15",
+      "next": "Jithin posts status against the embedded-ticketing spec and sets up the Find Your Fit demo (embedded onboarding + custom email) on staging before Arvind's call.",
+      "gaps": [
+        {
+          "q": "The Cubbon embedded ticketing UX was flagged on 10 Dec and is still not fixed. What is the status against the spec?",
+          "fix": "Jithin posts the status item by item against the USER-EXPERIENCE spec in the Daily Updates thread."
+        }
+      ],
       "timeline": [
         {
           "date": "2026-11-23",
@@ -2496,6 +2554,39 @@
               "url": "https://liquidglass.onemorethink.dev"
             }
           ]
+        },
+        {
+          "date": "2026-12-15",
+          "who": "arth",
+          "text": "Stand-up: Cubbon embedded ticketing UX still not fixed (flagged 10 Dec); Jithin to post status against the spec.",
+          "link": "y9obo9xm9pys3rctz9fswib4ar",
+          "flag": "gap",
+          "refs": [
+            {
+              "label": "Product note · spec",
+              "url": "https://github.com/peakst8-Basecamp/product-notes/blob/main/embedded-ticketing/USER-EXPERIENCE.md"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "who": "arth",
+          "text": "Find Your Fit call: Arvind to pitch embedded onboarding + custom emails; asked Jithin to replicate their flow on staging + e2e analytics.",
+          "link": "5x63r6hb5ty7t8q4xdceoyrx1a",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Find Your Fit",
+              "url": "https://www.findyourfit.club/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "who": "jithinksunil",
+          "text": "Agreed to set up the Find Your Fit demo on staging.",
+          "link": "wsq5kuxb8trytrcfj1ehaexe5r",
+          "flag": null
         }
       ],
       "keywords": [
@@ -2508,6 +2599,14 @@
         {
           "label": "Reference",
           "url": "https://liquidglass.onemorethink.dev"
+        },
+        {
+          "label": "Product note",
+          "url": "https://github.com/peakst8-Basecamp/product-notes/blob/main/embedded-ticketing/USER-EXPERIENCE.md"
+        },
+        {
+          "label": "Find Your Fit",
+          "url": "https://www.findyourfit.club/"
         }
       ]
     },
@@ -2669,7 +2768,7 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-10",
+      "last_activity": "2026-12-15",
       "next": "Arvind researches and writes the commerce spec for the Agilitas opportunity, and confirms in-house vs FTW for the commerce layer with Jithin.",
       "gaps": [
         {
@@ -2716,6 +2815,13 @@
           "who": "arth",
           "text": "Daily: commerce play has traction with Agilitas; Arvind to research and write a spec. Also ticketing prospects and Circle.",
           "link": "8jrfbwo9eif1ufcee6j6ch934o"
+        },
+        {
+          "date": "2026-12-15",
+          "who": "arth",
+          "text": "Stand-up: Arvind owns the commerce play with Agilitas this week.",
+          "link": "y9obo9xm9pys3rctz9fswib4ar",
+          "flag": null
         }
       ],
       "keywords": [
@@ -2941,8 +3047,8 @@
       "target": "2026-12-18",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/onboarding-clubs/",
-      "last_activity": "2026-12-14",
-      "next": "Hansel posts UI feedback on the staging discovery page; Shoumik ships it to production by 18 Dec.",
+      "last_activity": "2026-12-15",
+      "next": "Shoumik ships Discover to production (asked for 15 Dec evening, target 18 Dec) and posts the link, after Hansel's UI feedback.",
       "keywords": [
         "training discovery",
         "training sessions",
@@ -3268,6 +3374,20 @@
           "who": "mahiyar",
           "text": "Call outcome: discovery page is built and on staging; Hansel gives UI feedback; Shoumik takes it to production by Thu/Fri.",
           "link": "3njgt76hwjrmfc5ahzay15sjpo"
+        },
+        {
+          "date": "2026-12-15",
+          "who": "arth",
+          "text": "Stand-up P0: app and Discover ready to onboard HTCs, run clubs and IRONMAN clubs; aim to ship the Discover part this evening.",
+          "link": "y9obo9xm9pys3rctz9fswib4ar",
+          "flag": null
+        },
+        {
+          "date": "2026-12-15",
+          "who": "hansel",
+          "text": "Closing up the Discovery and Progress (training) design; the gamification tie-in waits until the core offering is solid.",
+          "link": "j9xqadej4fg3mckbq7ow3whceo",
+          "flag": null
         }
       ]
     },
@@ -3609,8 +3729,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-14",
-      "next": "Shoumik redirects the closed early-access/waitlist links to the main festival page and shares the Metabase coupon link; Mahiyar and Jijin create the 30% employee affiliate links; Arvind finds the FITTR POC.",
+      "last_activity": "2026-12-15",
+      "next": "Shoumik shares the Metabase coupon link; Mahiyar and Jijin create the 30% employee affiliate links once UTM v1 is live; Arvind finds the FITTR POC.",
       "keywords": [
         "festival comms",
         "fittr",
@@ -3735,6 +3855,13 @@
           "who": "arth",
           "text": "Today: festival catch-up on current activation and the plan for ticket sales.",
           "link": "hgiscq8bmjnzdkukge857s6gsy"
+        },
+        {
+          "date": "2026-12-15",
+          "who": "shoumik",
+          "text": "Confirmed: the closed early-access and waitlist links now redirect to the main festival page.",
+          "link": "sx9533raa3gaxffp79tiesc7ja",
+          "flag": "done"
         }
       ]
     },
@@ -3888,8 +4015,8 @@
       "target": "2026-12-10",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/utm-links/",
-      "last_activity": "2026-12-14",
-      "next": "Jijin reviews the UI with Hansel and pushes the short-link feature to production; then Jijin and Mahiyar create the employee affiliate links.",
+      "last_activity": "2026-12-15",
+      "next": "Jijin takes UTM v1 live after the UI review with Hansel; Mahiyar dogfoods it for Founders Peak and the festival and creates the employee affiliate links.",
       "keywords": [
         "dub",
         "short links",
@@ -4052,6 +4179,13 @@
           "text": "Made some UI changes; will review them with Hansel first, then push to production once finalised.",
           "link": "pccj7msb7jg59n11461doyjhne",
           "flag": "gap"
+        },
+        {
+          "date": "2026-12-15",
+          "who": "arth",
+          "text": "Stand-up: take UTM tracking v1 live (discount code, lead ID, ps8.club short link); Mahiyar dogfoods it for Founders Peak and the Festival.",
+          "link": "y9obo9xm9pys3rctz9fswib4ar",
+          "flag": null
         }
       ]
     },
@@ -4412,13 +4546,13 @@
         "shravan"
       ],
       "stage": "Requested",
-      "status": "on-track",
+      "status": "at-risk",
       "requested": "2026-12-04",
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-08",
-      "next": "Arvind drafts the product note and designs the wall from Jayanti's feedback and the two photo sets.",
+      "last_activity": "2026-12-15",
+      "next": "Arvind replies to Jayanti with the builder and drop-point for quotes and photos, then drafts the product note and the wall design.",
       "keywords": [
         "wall of love",
         "founders peak",
@@ -4440,6 +4574,10 @@
         {
           "q": "Is there a product note for this?",
           "fix": "Arvind drafts one in the product-notes repo."
+        },
+        {
+          "q": "Jayanti asked to be connected to whoever is building the wall of love; who is it?",
+          "fix": "Arvind replies in the thread naming the builder and where to drop quotes and photos."
         }
       ],
       "timeline": [
@@ -4476,6 +4614,13 @@
               "url": "https://drive.google.com/drive/folders/1rdlgaJGHc7lsHSRgqFBhNa_jr3P1ZRXw"
             }
           ]
+        },
+        {
+          "date": "2026-12-15",
+          "who": "jayanti",
+          "text": "Asked Arvind to connect her with whoever is building the wall of love so she can share more founder quotes and pictures.",
+          "link": "s5cxfm4uejdojfm4jq7939mskh",
+          "flag": "gap"
         }
       ]
     },
@@ -4497,8 +4642,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-14",
-      "next": "Arvind posts the outcome of the call with Raghav (go / no-go on the HYROX Noida recovery IP, venue given the Greater Noida distance).",
+      "last_activity": "2026-12-15",
+      "next": "Arvind posts the HYROX Noida decision and the January Circle plan; Mahiyar speaks to Bastian, Yoska and PUMA about the TMM recovery party.",
       "keywords": [
         "recovery ip",
         "after party",
@@ -4581,6 +4726,13 @@
           "who": "arth",
           "text": "Asked Raghav to speak today on the recovery IP; Raghav joined right away.",
           "link": "nouxmhxh5ibkdrx5i558kqa11h"
+        },
+        {
+          "date": "2026-12-15",
+          "who": "arth",
+          "text": "Stand-up: Arvind owns Circle for January; Mahiyar scopes a TMM recovery party with PUMA Project 3 athletes (Bastian, Yoska, PUMA).",
+          "link": "y9obo9xm9pys3rctz9fswib4ar",
+          "flag": null
         }
       ]
     },
@@ -5012,14 +5164,14 @@
       "reviewers": [
         "shravan"
       ],
-      "stage": "Assigned",
+      "stage": "Building",
       "status": "on-track",
       "requested": "2026-12-11",
       "target": "2026-12-11",
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-11",
-      "next": "Goutham creates the Ironman Amdavad experience and packages with Jithin on call; Shravan triggers the email campaign once the link is live.",
+      "last_activity": "2026-12-15",
+      "next": "Shravan fixes the package (drop race video, optional cycle logistics, clarify bike mode) and creates the link; then triggers the email campaign.",
       "keywords": [
         "ironman",
         "amdavad",
@@ -5033,8 +5185,8 @@
           "fix": "Shravan drafts one in the product-notes repo."
         },
         {
-          "q": "The link was due today (11 Dec) for the email campaign; is it live?",
-          "fix": "Goutham or Jijin post the Ironman Amdavad link in the passport thread, or a new date."
+          "q": "The registration link was due 11 Dec and is still not live; what is the new date?",
+          "fix": "Shravan updates the package per Goutham's review and posts the live-link date in the passport thread."
         }
       ],
       "timeline": [
@@ -5067,6 +5219,20 @@
           "who": "goutham",
           "text": "Will reach out to Jithin for the experience setup.",
           "link": "cca9tta6ji8otqq9rps35iiypo"
+        },
+        {
+          "date": "2026-12-15",
+          "who": "shravan",
+          "text": "Shared the Ironman Amdavad package draft for Goutham's review; registration link to be created once it looks good.",
+          "link": "koyp5bfcqfgrznbf1augw5m5ko",
+          "flag": null
+        },
+        {
+          "date": "2026-12-15",
+          "who": "goutham",
+          "text": "Reviewed: drop the race video (Spotograf covers photos), cycle logistics optional, clarify bike mode (self-driven, cost, vehicles).",
+          "link": "fg8soqoc7tn5iemxdqp7xzdyih",
+          "flag": null
         }
       ]
     },
@@ -5237,6 +5403,205 @@
           "link": "ej8fp59fu78c9ruehkj6bed1te"
         }
       ]
+    },
+    {
+      "id": "PS-44",
+      "title": "Bulk ticketing from one email ID (at checkout + on the ticketing page) — design partners Cubbon Classic 10K and Find Your Fit",
+      "type": "feature",
+      "workstream": "platform",
+      "owners": [
+        "jithinksunil"
+      ],
+      "reviewers": [
+        "arth"
+      ],
+      "stage": "Assigned",
+      "status": "on-track",
+      "requested": "2026-12-15",
+      "target": null,
+      "shipped": null,
+      "product_note": null,
+      "last_activity": "2026-12-15",
+      "next": "Jithin posts the wrap-up date, releases bulk ticketing on staging, then engages Cubbon Classic 10K and Find Your Fit.",
+      "links": [],
+      "gaps": [
+        {
+          "q": "Is there a product note for this?",
+          "fix": "Jithin drafts one in the product-notes repo."
+        },
+        {
+          "q": "The stand-up left the wrap-up date blank; when does bulk ticketing land on staging?",
+          "fix": "Jithin posts a date in the Daily Updates thread."
+        }
+      ],
+      "keywords": [
+        "bulk ticketing",
+        "bulk tickets",
+        "one email",
+        "group booking"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-15",
+          "who": "arth",
+          "text": "Stand-up: bulk ticketing from one email ID, two flows (checkout, ticketing page); partners Cubbon Classic 10K and Find Your Fit.",
+          "link": "y9obo9xm9pys3rctz9fswib4ar",
+          "flag": "gap"
+        }
+      ]
+    },
+    {
+      "id": "PS-45",
+      "title": "Membership module for clubs: build, dogfood, then take live",
+      "type": "feature",
+      "workstream": "clubs",
+      "owners": [
+        "shoumik"
+      ],
+      "reviewers": [
+        "arth"
+      ],
+      "stage": "Building",
+      "status": "on-track",
+      "requested": "2026-12-02",
+      "target": "2026-12-19",
+      "shipped": null,
+      "product_note": null,
+      "last_activity": "2026-12-15",
+      "next": "Shoumik finishes the membership module before his leave next week (assumed 19 Dec) and posts a staging link so the team can dogfood it.",
+      "links": [],
+      "gaps": [
+        {
+          "q": "Is the membership module specced in the club-onboarding product note?",
+          "fix": "Shoumik links the section, or adds one in the product-notes repo."
+        }
+      ],
+      "keywords": [
+        "membership",
+        "membership module",
+        "club members"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-02",
+          "who": "arth",
+          "text": "Asked Shoumik to start the other tech pieces under club onboarding, for example the membership module.",
+          "link": "4finkiyooif1pecuerd7jghocw",
+          "flag": null
+        },
+        {
+          "date": "2026-12-03",
+          "who": "shoumik",
+          "text": "Tasks for the day: venue onboarding screens; start the membership module backend.",
+          "link": "1fs33o8zztno3nhk1yxt9k3ney",
+          "flag": null
+        },
+        {
+          "date": "2026-12-15",
+          "who": "arth",
+          "text": "Stand-up: finish the membership module before leave next week so the team can dogfood it and take it live.",
+          "link": "y9obo9xm9pys3rctz9fswib4ar",
+          "flag": null
+        }
+      ]
+    },
+    {
+      "id": "PS-46",
+      "title": "Athlete training update: let athletes depend less on the coach (design → build)",
+      "type": "feature",
+      "workstream": "platform",
+      "owners": [
+        "hansel",
+        "jijin_vj"
+      ],
+      "reviewers": [
+        "arth",
+        "shravan"
+      ],
+      "stage": "Assigned",
+      "status": "on-track",
+      "requested": "2026-12-15",
+      "target": null,
+      "shipped": null,
+      "product_note": null,
+      "last_activity": "2026-12-15",
+      "next": "Hansel designs the athlete training update and posts it; Jijin builds it once the design is ready.",
+      "links": [],
+      "gaps": [
+        {
+          "q": "Is there a product note for this?",
+          "fix": "Hansel drafts one in the product-notes repo."
+        }
+      ],
+      "keywords": [
+        "athlete training",
+        "training update",
+        "coach dependency",
+        "progress"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-15",
+          "who": "arth",
+          "text": "Stand-up: Hansel designs the athlete training update so athletes depend less on the coach; Jijin builds it after.",
+          "link": "y9obo9xm9pys3rctz9fswib4ar",
+          "flag": null
+        }
+      ]
+    },
+    {
+      "id": "PS-47",
+      "title": "Festival: post-purchase share flow (Hoka-style) + share nudges in email/WhatsApp, with a dashboard to track shares",
+      "type": "improvement",
+      "workstream": "festival",
+      "owners": [
+        "hansel"
+      ],
+      "reviewers": [
+        "arth"
+      ],
+      "stage": "Requested",
+      "status": "on-track",
+      "requested": "2026-12-15",
+      "target": null,
+      "shipped": null,
+      "product_note": null,
+      "last_activity": "2026-12-15",
+      "next": "Hansel reviews the Hoka post-purchase share flow and proposes how festival checkout, email and WhatsApp comms can drive shares, with a dashboard to track them.",
+      "links": [
+        {
+          "label": "Reference",
+          "url": "https://in.hoka.com/pages/early-access"
+        }
+      ],
+      "gaps": [
+        {
+          "q": "Is there a product note for this?",
+          "fix": "Hansel drafts one in the product-notes repo."
+        }
+      ],
+      "keywords": [
+        "share flow",
+        "post purchase",
+        "referral",
+        "hoka",
+        "festival shares"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-15",
+          "who": "arth",
+          "text": "Asked Hansel to study Hoka's post-purchase share flow and raise festival shares via checkout, email and WhatsApp nudges + dashboard.",
+          "link": "6whndjgcht8g787itrjjpr855a",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Reference · Hoka early access",
+              "url": "https://in.hoka.com/pages/early-access"
+            }
+          ]
+        }
+      ]
     }
   ],
   "threads": {
@@ -5296,6 +5661,7 @@
     "5n6z4ba5kpf6xgm5khz4jbo8aa": "PS-30",
     "1jbt7nbnh7nctxhtrmbkszyfae": "PS-30",
     "t44juaps9jnbbmatuhyp4pneqc": "PS-43",
-    "1eahg4j56td8mr8cqrpucftqoe": "PS-34"
+    "1eahg4j56td8mr8cqrpucftqoe": "PS-34",
+    "tecjwdcj4fgqxy378sbo7ctjfw": "PS-07"
   }
 }
