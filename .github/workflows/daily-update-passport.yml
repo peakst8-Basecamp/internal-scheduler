@@ -1,0 +1,59 @@
+# Daily-update prompt in the peakst8 Passport channel, Monday to Friday 09:00 IST. Same as daily-update-team-platform.yml.
+#
+# Needs repo secret      MM_PASSPORT_WEBHOOK_URL          = an incoming webhook URL locked to the peakst8-passport channel.
+# Optional repo variable DAILY_UPDATE_PASSPORT_NOTION_URL = Notion board link (the line is left out while it's empty).
+# Optional repo variable WATCHLIST_URL                    = watchlist page link (defaults to https://watch.ps8.in; '-' hides it).
+#
+# No `schedule:` on purpose: GitHub's cron runs hours late. The Cloudflare Worker daily-update-trigger-passport
+# (cloudflare/daily-update-passport.wrangler.toml) starts this workflow at 09:00 IST, Monday to Friday. A schedule here would post twice.
+name: daily-update-passport
+
+on:
+  workflow_dispatch: # started at 09:00 IST by the Cloudflare Worker, or by hand
+
+# The job only calls an external webhook; it needs no access to the repo or the GITHUB_TOKEN.
+permissions: {}
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      HOOK: ${{ secrets.MM_PASSPORT_WEBHOOK_URL }}
+      NOTION: ${{ vars.DAILY_UPDATE_PASSPORT_NOTION_URL }}
+      WATCHLIST: ${{ vars.WATCHLIST_URL || 'https://watch.ps8.in' }}
+    steps:
+      - name: Post the daily update prompt
+        # Only $HOOK is secret. GitHub masks it in logs; never echo it or pass it to anything but curl.
+        run: |
+          set -euo pipefail
+          if [ -z "${HOOK:-}" ]; then
+            echo "::error::MM_PASSPORT_WEBHOOK_URL secret is not set (repo Settings -> Secrets and variables -> Actions)"
+            exit 1
+          fi
+
+          day=$(TZ=Asia/Kolkata date '+%a %d %b')
+          text=$(printf '%s\n' \
+            "#### :spiral_calendar_pad: Daily Updates · $day" \
+            "@channel Please reply **in this thread** with your daily update:" \
+            "- What did you get done since your last update?" \
+            "- What are the next steps?" \
+            "- Any blockers?")
+          if [ -n "${NOTION:-}" ]; then
+            text=$(printf '%s\n\n%s' "$text" "Please update the [Notion board]($NOTION) as well!")
+          fi
+          if [ -n "${WATCHLIST:-}" ] && [ "$WATCHLIST" != "-" ]; then
+            text=$(printf '%s\n\n%s' "$text" ":eyes: Watch the team updates here: $WATCHLIST")
+          fi
+          payload=$(jq -n --arg t "$text" '{text: $t}')
+
+          # Mattermost answers 200 "ok" on success; anything else (404 unknown hook, 403 disabled, 5xx) is a failure.
+          status=$(curl -sS --connect-timeout 10 -m 15 -o response.txt -w '%{http_code}' \
+            -X POST -H 'Content-Type: application/json' -d "$payload" "$HOOK") \
+            || { echo "::error::Request to the Mattermost webhook failed (curl exit $?)"; exit 1; }
+          if [ "$status" != "200" ]; then
+            echo "::error::Mattermost returned HTTP $status"
+            head -c 2000 response.txt; echo
+            exit 1
+          fi
+          echo "Posted the daily update for $day (HTTP $status)."
