@@ -2,3 +2,4 @@
 inbox/
 .wrangler/
 .dev.vars
+.env
