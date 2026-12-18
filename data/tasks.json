@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-18T14:24:40+05:30",
+  "updated": "2026-12-18T21:10:00+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -3206,7 +3206,7 @@
       "target": "2026-12-18",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/onboarding-clubs/",
-      "last_activity": "2026-12-17",
+      "last_activity": "2026-12-18",
       "next": "Jijin finishes Hansel's remaining Discover changes; Shoumik posts the production link (target 18 Dec).",
       "keywords": [
         "training discovery",
@@ -3215,10 +3215,6 @@
         "programs"
       ],
       "links": [
-        {
-          "label": "Artifact",
-          "url": "https://claude.ai/artifact/PWXqqd9hjZ5UDxrtZrsD42#page-c3fa1ad5cf51"
-        },
         {
           "label": "Design",
           "url": "https://claude.ai/artifact/WwHzxSDXoPbJFu7MX3xbeg#page-dcb81aee8d83"
@@ -3234,6 +3230,10 @@
         {
           "label": "Link",
           "url": "https://app.peakst8.club/club/onboarding/new"
+        },
+        {
+          "label": "Artifact",
+          "url": "https://claude.ai/artifact/BSAoejJwuh536gp2WezsR9#7a03ea79-b5dc"
         }
       ],
       "gaps": [
@@ -3565,6 +3565,19 @@
           "text": "Jijin made some of Hansel's Discover changes; the rest stalled on Claude tokens.",
           "link": "nn8myqo83jd59cohsiqpynn4ce",
           "flag": "gap"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "mahiyar",
+          "text": "Shared notes from the platform sync with Shoumik and Hansel on the membership and discovery pages.",
+          "link": "e18xu7mydbrw7m1abkydhp9z9o",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Artifact",
+              "url": "https://claude.ai/artifact/BSAoejJwuh536gp2WezsR9#7a03ea79-b5dc"
+            }
+          ]
         }
       ]
     },
@@ -5161,8 +5174,8 @@
       "target": null,
       "shipped": "2026-12-07",
       "product_note": null,
-      "last_activity": "2026-12-10",
-      "next": "Shoumik answers Arvind on how and whom he is contacting, finishes rescheduling the affected athletes and confirms in the festival channel.",
+      "last_activity": "2026-12-18",
+      "next": "Mahiyar closes out the remaining overbooked athletes case by case and updates Metabase; Shoumik confirms when all are rescheduled.",
       "keywords": [
         "overbooked",
         "overbooking",
@@ -5292,6 +5305,27 @@
           "who": "arth",
           "text": "Asked Shoumik how the affected athletes are being contacted and who they are.",
           "link": "89ctbrdkbinem8szujj3gxzt9r"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "mahiyar",
+          "text": "Asked whether to offer an extra activity slot or freebies to athletes who move out of overbooked slots.",
+          "link": "4tjb1yodebdrznghqmz7a45s9r",
+          "flag": null
+        },
+        {
+          "date": "2026-12-18",
+          "who": "arth",
+          "text": "Speak to the overbooked athletes once and decide incentives case by case.",
+          "link": "3h13qjfdefbg3qcqa1wxe4emwa",
+          "flag": null
+        },
+        {
+          "date": "2026-12-18",
+          "who": "mahiyar",
+          "text": "Shoumik has already spoken to most of the athletes from the overbooked slots.",
+          "link": "cgcjhwtosfyo8j9twhet97nb3e",
+          "flag": null
         }
       ]
     },
@@ -5842,9 +5876,14 @@
       "target": "2026-12-19",
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-17",
+      "last_activity": "2026-12-18",
       "next": "Jijin finishes the membership frontend with admin-defined perks and posts a staging link for a 56 Run Club demo before January.",
-      "links": [],
+      "links": [
+        {
+          "label": "Artifact",
+          "url": "https://claude.ai/artifact/BSAoejJwuh536gp2WezsR9#7a03ea79-b5dc"
+        }
+      ],
       "gaps": [
         {
           "q": "Is the membership module specced in the club-onboarding product note?",
@@ -5891,6 +5930,19 @@
           "text": "Jijin started the membership module; backend nearly done, ready to test today or tomorrow.",
           "link": "nn8myqo83jd59cohsiqpynn4ce",
           "flag": null
+        },
+        {
+          "date": "2026-12-18",
+          "who": "mahiyar",
+          "text": "Shared notes from the platform sync with Shoumik and Hansel on the membership and discovery pages.",
+          "link": "e18xu7mydbrw7m1abkydhp9z9o",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Artifact",
+              "url": "https://claude.ai/artifact/BSAoejJwuh536gp2WezsR9#7a03ea79-b5dc"
+            }
+          ]
         }
       ]
     },
