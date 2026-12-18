@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-18T06:00:00+05:30",
+  "updated": "2026-12-18T14:24:40+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -274,14 +274,14 @@
         "shravan",
         "arth"
       ],
-      "stage": "Testing",
-      "status": "at-risk",
+      "stage": "Shipped",
+      "status": "shipped",
       "requested": "2026-11-09",
       "target": "2026-11-26",
-      "shipped": null,
+      "shipped": "2026-12-18",
       "product_note": "https://docs.google.com/document/d/1qnzkGiLLcJpk15_hM-SJD9obiMcwn9zdTLtc2aWQL_M/edit",
-      "last_activity": "2026-12-17",
-      "next": "Shravan posts the Noida packages sold count and converts the Bali, Italy, Hyderabad and Ahmedabad leads; ExpoInn stay is confirmed.",
+      "last_activity": "2026-12-18",
+      "next": "V1 is complete; Shravan posts the Noida packages sold count and converts the Bali, Italy, Hyderabad and Ahmedabad leads.",
       "gaps": [
         {
           "q": "The feature list landed on 19 Nov but the build started on 24 Nov for a 26 Nov launch. How do we give design and engineering more lead time on the next launch?",
@@ -541,6 +541,13 @@
           "text": "After Dilip's call: all sorted.",
           "link": "u7w8cifejpfczp9spik6cx3aee",
           "flag": "done"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "Watchlist update: Peakst8 Passport V1 (landing page, packages, booking flow) is complete.",
+          "link": "5xqzm8kkjjg89bctezuk7br77o",
+          "flag": "done"
         }
       ],
       "keywords": [
@@ -571,19 +578,15 @@
       "reviewers": [
         "shravan"
       ],
-      "stage": "Testing",
-      "status": "at-risk",
+      "stage": "Shipped",
+      "status": "shipped",
       "requested": "2026-11-27",
       "target": null,
-      "shipped": null,
+      "shipped": "2026-12-18",
       "product_note": "https://docs.google.com/document/d/1qnzkGiLLcJpk15_hM-SJD9obiMcwn9zdTLtc2aWQL_M/edit",
-      "last_activity": "2026-12-17",
-      "next": "Jijin and Jithin propose how the marketed USD price and the link price (base vs total with charges) line up; Shravan confirms.",
+      "last_activity": "2026-12-18",
+      "next": "Shipped; Jijin and Jithin confirm with Shravan how the marketed USD price and the link price (base vs total with charges) line up.",
       "gaps": [
-        {
-          "q": "Who owns the passport booking flow and by when?",
-          "fix": "Shravan names the owner and date in the thread, as Arvind asked."
-        },
         {
           "q": "The USD price used in marketing differs from the price shown on the passport link. How should they match?",
           "fix": "Jijin and Jithin share a pricing option (base vs total with charges, INR impact) with Shravan in the Passport update thread."
@@ -840,6 +843,13 @@
           "who": "mahiyar",
           "text": "Shoumik updated Passport pricing and the about section; Euro support confirmed done.",
           "link": "nn8myqo83jd59cohsiqpynn4ce",
+          "flag": "done"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "Watchlist update: multiple currencies, sort races by date and pre-fill for signed-in users all completed and shipped.",
+          "link": "5xqzm8kkjjg89bctezuk7br77o",
           "flag": "done"
         }
       ],
@@ -1630,14 +1640,14 @@
       "reviewers": [
         "hansel"
       ],
-      "stage": "Assigned",
-      "status": "on-track",
+      "stage": "Shipped",
+      "status": "shipped",
       "requested": "2026-11-27",
       "target": null,
-      "shipped": null,
+      "shipped": "2026-12-18",
       "product_note": null,
-      "last_activity": "2026-11-27",
-      "next": "Build and confirm in the channel.",
+      "last_activity": "2026-12-18",
+      "next": "Done; Hansel checks with Jayanti that the 2 featured sessions show as expected.",
       "gaps": [],
       "timeline": [
         {
@@ -1645,6 +1655,13 @@
           "who": "hansel",
           "text": "Jayanti wants Founders Peak featured; agreed to list 2 upcoming.",
           "link": "mr556sp74t8c5d3c7fc6txicuo"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "Watchlist update: Founders Peak as a featured event (2 upcoming sessions) completed and shipped.",
+          "link": "5xqzm8kkjjg89bctezuk7br77o",
+          "flag": "done"
         }
       ],
       "keywords": [
@@ -1991,7 +2008,7 @@
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/yoska-training-migration/",
       "last_activity": "2026-12-18",
-      "next": "Rohit takes V1 and V2 of the coach portal live by 24 Dec, fully tested: wire Organizations, Calendar and Workouts to the real backend, build the challenge screens, run the gamification migrations.",
+      "next": "Rohit takes V1 and V2 of the coach portal live by 24 Dec, fully tested (Jithin now reviewing; Jithin's update says 25 Dec, so Rohit and Jithin confirm one date).",
       "links": [
         {
           "label": "Artifact",
@@ -2341,6 +2358,19 @@
           "who": "arth",
           "text": "Stand-up: Rohit takes V1 and V2 live before 24 Dec, fully tested; training dashboard admin goes live in the first week of January.",
           "link": "w4zronddqffh7e1d3ktsc9r5hy",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "Focus today: test and review Rohit's changes for the training module migration.",
+          "link": "1pyzzayayfnezgnw3zzb5q4eho"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "HealthKit and Health Connect done; Yoska training module migration in progress, expected by 25 Dec (stand-up said 24 Dec).",
+          "link": "5xqzm8kkjjg89bctezuk7br77o",
           "flag": "gap"
         }
       ],
@@ -2777,6 +2807,13 @@
           "text": "Stand-up: embedding live; analytics script live (GA4, GTM, PostHog), GA4 and GTM tested; Find Your Fit and Cubbon Classic ready to go live.",
           "link": "w4zronddqffh7e1d3ktsc9r5hy",
           "flag": "done"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "Done: JS script based analytics for the embedded ticketing module.",
+          "link": "1pyzzayayfnezgnw3zzb5q4eho",
+          "flag": "done"
         }
       ],
       "keywords": [
@@ -3079,8 +3116,8 @@
       "target": "2026-11-27",
       "shipped": "2026-11-27",
       "product_note": "https://claude.ai/artifact/CZMza7PNf6f9KBYKxRtd3D",
-      "last_activity": "2026-11-27",
-      "next": "Run the event; measure take rate and acquisition.",
+      "last_activity": "2026-12-18",
+      "next": "Arvind shares the Cava deck with Mahiyar.",
       "gaps": [],
       "timeline": [
         {
@@ -3089,6 +3126,12 @@
           "text": "Live and sold out in under 48 hrs: 42 paid + 8 creators.",
           "link": "dtmixa4q93fs7j83gep1id53bc",
           "flag": "done"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "mahiyar",
+          "text": "Asked Arvind to share the Cava deck.",
+          "link": "dsnz3y4totfhm8eszy39stqeyy"
         }
       ],
       "keywords": [
@@ -3208,8 +3251,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-01",
-      "next": "Parked in backlog until an external request comes in; Jithin revisits then (Brevo covers internal events).",
+      "last_activity": "2026-12-18",
+      "next": "Dropped for now (club-level templates are enough); Jithin reopens it only if an event-level request comes in.",
       "keywords": [
         "custom email",
         "email template",
@@ -3271,6 +3314,12 @@
           "who": "arth",
           "text": "Suggests parking this in the backlog until there is a request.",
           "link": "xsmrq6ubg3g7xqeo8jbc1zpkfe"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "Dropped: no current need for event-level email customisation; club-level customisation is sufficient.",
+          "link": "5xqzm8kkjjg89bctezuk7br77o"
         }
       ]
     },
@@ -3665,14 +3714,14 @@
       "reviewers": [
         "shravan"
       ],
-      "stage": "Building",
+      "stage": "Testing",
       "status": "on-track",
       "requested": "2026-11-30",
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-03",
-      "next": "Jithin confirms Postmaster is set up to close the spam fix, then moves to the admin dashboard + backend for Cubbon Classic.",
+      "last_activity": "2026-12-18",
+      "next": "Jithin keeps monitoring domain reputation in Google Postmaster Tools and follows up the few isolated emails still landing in spam.",
       "keywords": [
         "spam",
         "deliverability",
@@ -3783,6 +3832,13 @@
           "who": "arth",
           "text": "Domain reputation checks look good; spam is sorted once Postmaster is set. Priority next: admin dashboard + backend for Cubbon Classic.",
           "link": "hob59y9zwjgrtyg4ffgn78exko"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "Domain added to Google Postmaster Tools and monitored; no significant reputation issues, only a few isolated emails in spam.",
+          "link": "5xqzm8kkjjg89bctezuk7br77o",
+          "flag": "done"
         }
       ]
     },
@@ -3910,14 +3966,14 @@
       "reviewers": [
         "arth"
       ],
-      "stage": "Building",
-      "status": "on-track",
+      "stage": "Shipped",
+      "status": "shipped",
       "requested": "2026-12-02",
       "target": null,
-      "shipped": null,
+      "shipped": "2026-12-18",
       "product_note": null,
-      "last_activity": "2026-12-03",
-      "next": "Arvind reviews Jijin's pushed UI so the simpler version can ship; keep watching for further template requests.",
+      "last_activity": "2026-12-18",
+      "next": "Shipped; Jithin watches for further template requests from Cubbon Classic and other clubs.",
       "keywords": [
         "custom email",
         "email template",
@@ -3969,6 +4025,13 @@
           "who": "jijin_vj",
           "text": "Custom email template UI done per Hansel's design and pushed.",
           "link": "t1sht5rmstrmty58yfwzwbwtsc"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "New club-level email template editor UI shipped.",
+          "link": "5xqzm8kkjjg89bctezuk7br77o",
+          "flag": "done"
         }
       ]
     },
@@ -3992,8 +4055,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-16",
-      "next": "Mahiyar creates the festival affiliate and employee links with the live short-link feature; Shoumik shares the Metabase coupon link; Arvind finds the FITTR POC.",
+      "last_activity": "2026-12-18",
+      "next": "Mahiyar shares what the waitlist email campaign will send, after the 4:30 PM meeting; FITTR and one8 campaigns are on hold (Arvind).",
       "keywords": [
         "festival comms",
         "fittr",
@@ -4018,6 +4081,10 @@
         {
           "q": "Who is our POC at FITTR?",
           "fix": "Arvind finds the FITTR POC and agrees the flat discount and code name with them."
+        },
+        {
+          "q": "What will the email campaign send to people still on the festival waitlist?",
+          "fix": "Mahiyar kindly shares the waitlist email draft and send date in Team Platform after the 18 Dec 4:30 PM meeting."
         }
       ],
       "timeline": [
@@ -4132,6 +4199,43 @@
           "text": "Asked Mahiyar to use the new short-link feature to create the festival links.",
           "link": "k7deasgi7tfwjb9pjatmcc1g3a",
           "flag": null
+        },
+        {
+          "date": "2026-12-18",
+          "who": "mahiyar",
+          "text": "Working with Sagar on festival marketing campaigns: FITTR, one8, waitlist and a new year campaign.",
+          "link": "qwmsi9p3efyrjr3tg9zan1uq8y"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "arth",
+          "text": "Asked which marketing campaign this is.",
+          "link": "5tst1mxociyyik6os9syt5sbzh"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "mahiyar",
+          "text": "Email campaign for people still on the waitlist, plus driving ticket sales via FITTR and one8.",
+          "link": "bwe39ghwzbykfj9h73pcj3355o"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "arth",
+          "text": "FITTR and one8 plans are on hold, to pick up later; asked what is being sent to the waitlist.",
+          "link": "g4aypwyn4irtmgp7e7fw76fnba",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "mahiyar",
+          "text": "Asked Arvind to check with Sagar; a meeting at 4:30 PM will discuss it.",
+          "link": "fdg33btmwb899fha9dww35pfhh"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "arth",
+          "text": "The 4:30 meeting is more of a plan discussion.",
+          "link": "twwj7ncehtd9prgt3rsjcc87ae"
         }
       ]
     },
@@ -4147,14 +4251,14 @@
       "reviewers": [
         "shravan"
       ],
-      "stage": "Testing",
-      "status": "on-track",
+      "stage": "Shipped",
+      "status": "shipped",
       "requested": "2026-12-03",
       "target": null,
-      "shipped": null,
+      "shipped": "2026-12-18",
       "product_note": null,
-      "last_activity": "2026-12-09",
-      "next": "Jithin watches the next few days for a single on-time post, then announces the fix in Team Platform so this can close.",
+      "last_activity": "2026-12-18",
+      "next": "Done; Jithin flags it in Team Platform if a duplicate or late Daily Updates post shows up again.",
       "keywords": [
         "daily updates",
         "cron",
@@ -4211,6 +4315,13 @@
           "who": "arth",
           "text": "Daily Updates · Wed 09 Dec posted once at 9:00 AM IST from the Cloudflare cron; no duplicate seen.",
           "link": "js4jh3qnoj8pdmmdmozifzrgqw",
+          "flag": "done"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "Fixed the duplicate scheduling issue and consolidated the bot to a single 9 AM IST trigger.",
+          "link": "5xqzm8kkjjg89bctezuk7br77o",
           "flag": "done"
         }
       ]
@@ -4704,14 +4815,14 @@
       "reviewers": [
         "arth"
       ],
-      "stage": "Assigned",
-      "status": "on-track",
+      "stage": "Shipped",
+      "status": "shipped",
       "requested": "2026-12-04",
       "target": null,
-      "shipped": null,
+      "shipped": "2026-12-18",
       "product_note": null,
-      "last_activity": "2026-12-08",
-      "next": "Mahiyar gets Cava to upload the photos in batches of 200 from the event edit page, then checks the wall signed in as a registered athlete.",
+      "last_activity": "2026-12-18",
+      "next": "Mahiyar gets Cava to upload the event photos with the new bulk upload and confirms attendees can see them.",
       "keywords": [
         "photos",
         "cava",
@@ -4853,6 +4964,20 @@
           "text": "Selfie upload on The Lock In experience wall shows only for registered athletes, so visitors who are not registered cannot see it.",
           "link": "enjmwbso67f9xkb8e6em6j8fho",
           "flag": "done"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "Done: Google Drive style photo upload in create/edit/clone event, and past-event photo upload from the host panel.",
+          "link": "1pyzzayayfnezgnw3zzb5q4eho",
+          "flag": "done"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "Post-event photo upload was already in place; added bulk image uploads with a Google Drive-like UX.",
+          "link": "5xqzm8kkjjg89bctezuk7br77o",
+          "flag": "done"
         }
       ]
     },
@@ -4873,8 +4998,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-17",
-      "next": "Arvind links each mention to its source post so Dilip can validate it; Jayanti sends source links and more founder quotes.",
+      "last_activity": "2026-12-18",
+      "next": "Arvind adds posts from the Founders Peak LinkedIn showcase page and links each mention to its source so Dilip can validate it.",
       "keywords": [
         "wall of love",
         "founders peak",
@@ -4894,6 +5019,10 @@
         {
           "label": "Artifact · wall of love draft",
           "url": "https://claude.ai/artifact/Fhp2TEACetFNw1ycMnbAzA"
+        },
+        {
+          "label": "Link",
+          "url": "https://www.linkedin.com/showcase/founders-peak/"
         }
       ],
       "gaps": [
@@ -4967,6 +5096,18 @@
           "text": "Screenshots of social mentions will not look genuine unless they can be validated.",
           "link": "7zao1ttehtfitqbwgz31iqziyc",
           "flag": "gap"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "jayanti",
+          "text": "Asked Arvind to also take some posts from the Founders Peak LinkedIn showcase page for the wall of love.",
+          "link": "hwhnyqy5gbnrbrb56sn15w4w8w",
+          "refs": [
+            {
+              "label": "Link",
+              "url": "https://www.linkedin.com/showcase/founders-peak/"
+            }
+          ]
         }
       ]
     },
@@ -5580,7 +5721,6 @@
       "workstream": "passport",
       "owners": [
         "shravan",
-        "goutham",
         "jijin_vj",
         "jithinksunil"
       ],
@@ -5844,8 +5984,7 @@
       "type": "feature",
       "workstream": "fp",
       "owners": [
-        "shravan",
-        "goutham"
+        "shravan"
       ],
       "reviewers": [
         "arth"
@@ -5903,11 +6042,11 @@
       "reviewers": [
         "arth"
       ],
-      "stage": "Testing",
-      "status": "on-track",
+      "stage": "Shipped",
+      "status": "shipped",
       "requested": "2026-12-15",
       "target": null,
-      "shipped": null,
+      "shipped": "2026-12-18",
       "product_note": null,
       "last_activity": "2026-12-18",
       "next": "Cubbon Classic (Nithin) turns on multiple tickets; Jithin adds partial check-in and tells apart tickets booked with one email.",
@@ -5958,6 +6097,20 @@
           "who": "arth",
           "text": "Stand-up: multiple tickets and category slots are live on production; Cubbon Classic can turn them on.",
           "link": "w4zronddqffh7e1d3ktsc9r5hy",
+          "flag": "done"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "Went live with multiple tickets and multiple slots from the same athlete email.",
+          "link": "1pyzzayayfnezgnw3zzb5q4eho",
+          "flag": "done"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "Launched buying multiple tickets and booking slots across multiple categories with one email ID.",
+          "link": "5xqzm8kkjjg89bctezuk7br77o",
           "flag": "done"
         }
       ]
@@ -6227,7 +6380,8 @@
       "type": "improvement",
       "workstream": "festival",
       "owners": [
-        "shoumik"
+        "shoumik",
+        "mahiyar"
       ],
       "reviewers": [
         "arth",
@@ -6239,9 +6393,14 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-16",
-      "next": "Shoumik adds Surf and Balance in place of aqua slacklining and builds the per-brand slot tracker Anushka wants to share with brands.",
-      "links": [],
+      "last_activity": "2026-12-18",
+      "next": "Mahiyar moves the overbooked athletes and updates Metabase, updates the event page for Surf and Balance, and readies comms for aqua slacklining bookers to send from next week.",
+      "links": [
+        {
+          "label": "Sheet",
+          "url": "https://docs.google.com/spreadsheets/d/1QLxyq_ZSas21uhuj6Q52qvNnb-A1rBfr6epWnfAEoZ0/edit?gid=1176692843#gid=1176692843"
+        }
+      ],
       "gaps": [
         {
           "q": "What should the per-brand slot tracker show, and is it a sheet export or a page brands can open?",
@@ -6276,6 +6435,18 @@
           "text": "Hid aqua slacklining and shared the sheet of its bookings with Arvind; Burnhouse capacity raised to 20.",
           "link": "a45y37won7ykpknrf14tnfq44o",
           "flag": "done"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "arth",
+          "text": "Asked Mahiyar to move overbooked athletes (Shoumik reached a few) and update Metabase; update page and comms for Surf and Balance.",
+          "link": "wordkqyk97nubgo7wiaszhxiqa",
+          "refs": [
+            {
+              "label": "Sheet",
+              "url": "https://docs.google.com/spreadsheets/d/1QLxyq_ZSas21uhuj6Q52qvNnb-A1rBfr6epWnfAEoZ0/edit?gid=1176692843#gid=1176692843"
+            }
+          ]
         }
       ]
     },
@@ -6330,7 +6501,8 @@
       "owners": [
         "hansel",
         "jijin_vj",
-        "shravan"
+        "shravan",
+        "jithinksunil"
       ],
       "reviewers": [
         "arth"
@@ -6342,7 +6514,7 @@
       "shipped": null,
       "product_note": null,
       "last_activity": "2026-12-18",
-      "next": "Hansel and Jijin start one log for Project 3: every piece of feedback marked bug or feature, ranked, and only then built. Shravan links where PUMA's own asks are tracked.",
+      "next": "Jithin finds why the app review is blocked and gets it live on the App Store; Hansel and Jijin start the single Project 3 feedback log.",
       "gaps": [
         {
           "q": "Project 3 discussion is spread across the PUMA P3 channel, Daily Updates and DMs. Where is the single record of what is being built and why?",
@@ -6396,6 +6568,12 @@
           "text": "Stand-up: app 0.7.2 rejected and not flagged; resubmit with 0.7.10. Feedback process: log, rank, then build.",
           "link": "w4zronddqffh7e1d3ktsc9r5hy",
           "flag": "gap"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "Focus today: understand why the app review is blocked and take the needed actions to go live on the App Store.",
+          "link": "1pyzzayayfnezgnw3zzb5q4eho"
         }
       ],
       "keywords": [
@@ -6411,6 +6589,95 @@
         {
           "label": "Prototype (Hansel)",
           "url": "https://claude.ai/artifact/T5FJet2RfLRKMWRZ6QryXJ"
+        }
+      ]
+    },
+    {
+      "id": "PS-52",
+      "title": "HYROX Bhutan website: deploy on Cloudflare with analytics",
+      "type": "feature",
+      "workstream": "platform",
+      "owners": [
+        "jithinksunil"
+      ],
+      "reviewers": [
+        "shravan"
+      ],
+      "stage": "Shipped",
+      "status": "shipped",
+      "requested": "2026-12-18",
+      "target": null,
+      "shipped": "2026-12-18",
+      "product_note": null,
+      "last_activity": "2026-12-18",
+      "next": "Jithin shares the live site link and the analytics view in Team Platform.",
+      "keywords": [
+        "hyrox bhutan",
+        "bhutan website",
+        "cloudflare",
+        "website analytics"
+      ],
+      "links": [],
+      "gaps": [
+        {
+          "q": "Is there a product note for this?",
+          "fix": "Jithin drafts one in the product-notes repo."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "Deployed the HYROX Bhutan website on Cloudflare and added analytics.",
+          "link": "1pyzzayayfnezgnw3zzb5q4eho",
+          "flag": "done"
+        }
+      ]
+    },
+    {
+      "id": "PS-53",
+      "title": "Team watchlist (watch.ps8.in): close out pending items",
+      "type": "improvement",
+      "workstream": "platform",
+      "owners": [
+        "jithinksunil"
+      ],
+      "reviewers": [
+        "shravan"
+      ],
+      "stage": "Building",
+      "status": "on-track",
+      "requested": "2026-12-18",
+      "target": null,
+      "shipped": null,
+      "product_note": null,
+      "last_activity": "2026-12-18",
+      "next": "Jithin closes the remaining open watchlist items (migration by 25 Dec, spam monitoring) and posts status in Daily Updates.",
+      "keywords": [
+        "watchlist",
+        "watch.ps8.in",
+        "watcher",
+        "pending items"
+      ],
+      "links": [],
+      "gaps": [
+        {
+          "q": "Is there a product note for this?",
+          "fix": "Jithin drafts one in the product-notes repo."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "Focus today: fix anything pending in watch.ps8.in.",
+          "link": "1pyzzayayfnezgnw3zzb5q4eho"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "Posted status on 10 watchlist items: 7 shipped or done, event-level templates dropped, spam monitoring on, migration due 25 Dec.",
+          "link": "5xqzm8kkjjg89bctezuk7br77o"
         }
       ]
     }
@@ -6479,6 +6746,7 @@
     "nqsh3gbsqi8xf88uoabdhe1uew": "PS-30",
     "8af57sriutgypypshk581gug5y": "PS-49",
     "pur7iaxmpfg7bbomqgdkxj56ky": "PS-10",
-    "j9xqadej4fg3mckbq7ow3whceo": "PS-16"
+    "j9xqadej4fg3mckbq7ow3whceo": "PS-16",
+    "ap5kkw3ns38ujk3f48x6ebq63a": "PS-53"
   }
 }
