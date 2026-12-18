@@ -3152,20 +3152,15 @@
       "reviewers": [
         "shravan"
       ],
-      "stage": "Testing",
-      "status": "at-risk",
+      "stage": "Shipped",
+      "status": "shipped",
       "requested": "2026-11-11",
       "target": null,
-      "shipped": null,
+      "shipped": "2026-12-18",
       "product_note": null,
-      "last_activity": "2026-12-16",
-      "next": "End-to-end test; publish the help doc.",
-      "gaps": [
-        {
-          "q": "Has multi-organiser onboarding been tested end to end, and when does it go live?",
-          "fix": "Jithin and Shravan agree a test date and go-live date, and publish the help doc."
-        }
-      ],
+      "last_activity": "2026-12-18",
+      "next": "Live; nothing further.",
+      "gaps": [],
       "timeline": [
         {
           "date": "2026-11-16",
@@ -3185,6 +3180,12 @@
           "text": "Stand-up gap: multi-organiser help doc still pending; date asked for by EOD.",
           "link": "noex18psd38ppp37qh7btgfgwh",
           "flag": "gap"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "Confirmed multi-organiser onboarding is already pushed live.",
+          "flag": "done"
         }
       ],
       "keywords": [
