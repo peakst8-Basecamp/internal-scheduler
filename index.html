@@ -275,9 +275,10 @@ const TYPE = { feature: ['blue', 'Feature'], bug: ['red', 'Bug'], improvement: [
 const pill = (s) => `<span class="pill ${PILL[s][0]}">${PILL[s][1]}</span>`;
 const attention = (t) => ['stalled', 'at-risk', 'blocked'].includes(status(t));
 
-function filtered() {
+// Tasks matching the type, search and (in Team view) the picked person, before the Active/Past split.
+function matching() {
   const q = $('#q').value.trim().toLowerCase();
-  return D.tasks.filter((t) => (when === 'past') === closedTask(t) && (!type || t.type === type)
+  return D.tasks.filter((t) => (!type || t.type === type) && (view !== 'team' || !person || t.owners.includes(person))
     && (!flt || (flt === 'open' ? !closedTask(t) : flt === 'attn' ? attention(t) : flt === 'nonote' ? !t.product_note && !closedTask(t) : status(t) === flt))
     && (!q || JSON.stringify(t).toLowerCase().includes(q) || t.owners.some((o) => who(o).toLowerCase().includes(q))));
 }
@@ -317,14 +318,16 @@ function header() {
   $('#crew').innerHTML = (D.team || []).map((m) => { const o = all.filter((t) => t.owners.includes(m.user) && !closedTask(t)), n = o.filter(attention).length;
     return `<button class="mate" data-p="${m.user}" title="${esc(m.role)}" aria-pressed="${person === m.user}"><span class="e">${m.emoji || '👤'}</span>${esc(m.name)} <small class="${n ? 'hot' : ''}">${o.length}${n ? ` · ${n}⚠` : ''}</small></button>`; }).join('');
   document.querySelectorAll('.mate').forEach((b) => (b.onclick = () => { person = person === b.dataset.p ? '' : b.dataset.p; setView(person ? 'team' : view); }));
-  document.querySelectorAll('#when button').forEach((b) => { b.setAttribute('aria-pressed', b.dataset.w === when); b.innerHTML = `${b.dataset.w === 'past' ? 'Past' : 'Active'} <small style="font-weight:500;opacity:.7">${b.dataset.w === 'past' ? all.length - open.length : open.length}</small>`; });
   const dot = (ts) => (ts.some((t) => status(t) === 'blocked' || status(t) === 'stalled') ? 'bad' : ts.some((t) => status(t) === 'at-risk') ? 'warn' : 'ok');
   document.querySelectorAll('#tabs button').forEach((b) => { b.querySelector('.tabdot')?.remove(); if (b.dataset.v !== 'board') b.insertAdjacentHTML('beforeend', `<span class="tabdot ${dot(open)}"></span>`); });
 }
 
 function render() {
   header();
-  const L = filtered();
+  const M = matching(), L = M.filter((t) => (when === 'past') === closedTask(t));
+  // The Active / Past counts follow the same filters as the list below them.
+  document.querySelectorAll('#when button').forEach((b) => { const past = b.dataset.w === 'past'; b.setAttribute('aria-pressed', b.dataset.w === when);
+    b.innerHTML = `${past ? 'Past' : 'Active'} <small style="font-weight:500;opacity:.7">${M.filter((t) => past === closedTask(t)).length}</small>`; });
   let h = '';
   if (view === 'ws') {
     for (const w of D.workstreams) {
