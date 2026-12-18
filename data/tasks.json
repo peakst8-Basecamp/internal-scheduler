@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-18T00:50:00+05:30",
+  "updated": "2026-12-18T14:30:00+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -1668,25 +1668,25 @@
         "meghna"
       ],
       "stage": "Building",
-      "status": "on-track",
+      "status": "at-risk",
       "requested": "2026-11-09",
-      "target": null,
+      "target": "2026-12-28",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/onboarding-clubs/",
-      "last_activity": "2026-12-17",
-      "next": "Hansel closes the HYROX/HTC UI tweaks this week; Mahiyar posts the churn feedback for discussion.",
+      "last_activity": "2026-12-18",
+      "next": "Every day in the Daily Updates thread, Mahiyar posts three numbers: clubs reached out to, calls scheduled, clubs onboarded. Start with the 10 HTCs that replied to Meghna. Shoumik and Hansel make the app ready to show (V1 checklist).",
       "gaps": [
         {
-          "q": "Which clubs do we reach out to first, and what do their current apps do that we do not?",
-          "fix": "Mahiyar and Shoumik post the December outreach plan (HYROX and non-HYROX) with a feature-parity list in a new thread."
+          "q": "Club onboarding has been raised 15 times since 9 Nov (in stand-ups, retros and threads), and the pitch deck, WhatsApp note and master lead file are all posted. We still have no numbers: how many clubs were reached, how many calls are booked, how many joined?",
+          "fix": "Mahiyar posts the three numbers every day in the Daily Updates thread, starting 18 Dec."
         },
         {
-          "q": "How will we track clubs onboarded and activated?",
-          "fix": "Agree an owner for the progress meter."
+          "q": "Which pitch are we using? Changes are being made in chats, so nobody knows what is working.",
+          "fix": "Mahiyar keeps one master pitch doc, versioned V1, V2, and links it here before using a new version."
         },
         {
-          "q": "How will we schedule calls with the HTCs on the scraped master list?",
-          "fix": "Shoumik and Mahiyar propose a call schedule for the master list in the thread."
+          "q": "Is the app ready to show clubs? Discovery is nearly live, but the membership module was built before it was designed.",
+          "fix": "Shoumik walks Hansel through membership and posts the V1 checklist (discovery, club profiles, events, member management); V2 is the social layer and memberships."
         }
       ],
       "timeline": [
@@ -1920,6 +1920,20 @@
           "text": "Asked hosts who stopped using the platform why they left; will share churn feedback here.",
           "link": "nn8myqo83jd59cohsiqpynn4ce",
           "flag": null
+        },
+        {
+          "date": "2026-12-18",
+          "who": "arth",
+          "text": "Stand-up: Mahiyar reports three numbers daily (reached out, calls scheduled, clubs onboarded); 10 HTCs replied to Meghna's outreach; pitch changes go into a versioned master doc.",
+          "link": "w4zronddqffh7e1d3ktsc9r5hy",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "arth",
+          "text": "Stand-up: Shoumik walks Hansel through membership and writes the V1 checklist; the app must be ready before it goes to clubs.",
+          "link": "w4zronddqffh7e1d3ktsc9r5hy",
+          "flag": null
         }
       ],
       "keywords": [
@@ -1973,11 +1987,11 @@
       "stage": "Building",
       "status": "at-risk",
       "requested": "2026-11-09",
-      "target": "2026-12-31",
+      "target": "2026-12-24",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/yoska-training-migration/",
-      "last_activity": "2026-12-17",
-      "next": "Arvind and Shravan decide whether Yoska workouts and plans are imported; Rohit shares the coach portal link once the new design is integrated.",
+      "last_activity": "2026-12-18",
+      "next": "Rohit takes V1 and V2 of the coach portal live by 24 Dec, fully tested: wire Organizations, Calendar and Workouts to the real backend, build the challenge screens, run the gamification migrations.",
       "links": [
         {
           "label": "Artifact",
@@ -1994,8 +2008,20 @@
       ],
       "gaps": [
         {
-          "q": "The deadline is now \"end of next week\" (~25 Dec). Which modules are still to be ported, and is there a dated checklist for them?",
-          "fix": "Rohit lists the remaining modules with dates in the Daily Updates thread; Shravan adds them to the migration tracker."
+          "q": "Open since 9 Nov (40 days). The deadline has moved from end of December, to ~25 Dec, to 24 Dec. What is the dated checklist from here to go-live?",
+          "fix": "Rohit posts the remaining items with a date each in the Daily Updates thread, and flags the day anything slips."
+        },
+        {
+          "q": "On 18 Dec, Organizations, Calendar and Workouts still ran on placeholder data, and there is no screen yet to create challenges. Can this be live and tested by 24 Dec?",
+          "fix": "Rohit and Jithin confirm, or name what moves to January."
+        },
+        {
+          "q": "Existing Yoska users stay on Yoska (16 Dec). Rohit is still importing coaches, programmes and workouts so plans don't have to be rebuilt. Templates only, with no athlete data?",
+          "fix": "Arvind and Shravan confirm in the Daily Updates thread."
+        },
+        {
+          "q": "Is there one end-to-end plan for Cubbon on the peakst8 backend (registration, Health sync, challenges, leaderboards, organiser admin), with owners and dates?",
+          "fix": "Jithin posts it as a GitHub link."
         },
         {
           "q": "Is the Yoska Coach Deck migration in the current scope, and does it move to the peakst8 design system or keep its structure?",
@@ -2004,18 +2030,6 @@
         {
           "q": "EJS/legacy, Strava and auth/sync were dropped from the migration scope. Has product signed off on what Yoska users lose?",
           "fix": "Shravan or Arvind confirm the reduced scope in the migration thread, or list what comes back in a later phase."
-        },
-        {
-          "q": "Is there one end-to-end plan for Cubbon on the peakst8 backend (registration, Health sync, challenges, leaderboards, organiser admin) with owners and dates?",
-          "fix": "Jithin shares the plan as GitHub links by 12 Dec for Arvind to review, ahead of the 18 Dec app-store submission checkpoint."
-        },
-        {
-          "q": "The stand-up still asks for the updated migration plan with the fit.yoska.in prototype link and 90/180-day active user numbers. When is it posted?",
-          "fix": "Rohit and Jithin reply with a date in the Daily Updates thread."
-        },
-        {
-          "q": "Are Yoska coaches, programmes and workout libraries imported into peakst8, or are new programmes built fresh (existing users stay on Yoska)?",
-          "fix": "Arvind and Shravan decide in the Daily Updates thread before Rohit starts the import."
         }
       ],
       "timeline": [
@@ -2313,6 +2327,20 @@
           "who": "rohitsharma",
           "text": "Coach portal not live yet (new design in integration); importing old workouts and plans avoids recreating them.",
           "link": "bdngemxdsidkbkt5dm9fd7cf6h",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "rohitsharma",
+          "text": "Gamification backend ported (challenge routes, weekly-challenge rules); Organizations, Calendar and Workouts UI built but on placeholder data; import scripts ready.",
+          "link": "ieeof9as9jbp88a5ssupsx6eec",
+          "flag": null
+        },
+        {
+          "date": "2026-12-18",
+          "who": "arth",
+          "text": "Stand-up: Rohit takes V1 and V2 live before 24 Dec, fully tested; training dashboard admin goes live in the first week of January.",
+          "link": "w4zronddqffh7e1d3ktsc9r5hy",
           "flag": "gap"
         }
       ],
@@ -2643,22 +2671,18 @@
       "reviewers": [
         "arth"
       ],
-      "stage": "Tech review",
-      "status": "at-risk",
+      "stage": "Testing",
+      "status": "on-track",
       "requested": "2026-11-23",
       "target": null,
       "shipped": null,
       "product_note": "https://github.com/peakst8-Basecamp/product-notes/blob/main/embedded-ticketing/USER-EXPERIENCE.md",
-      "last_activity": "2026-12-17",
-      "next": "Jithin ships the JS embed script and posts status against the embedded-ticketing spec.",
+      "last_activity": "2026-12-18",
+      "next": "Go live with Find Your Fit and Cubbon Classic (Nithin): Arvind books the calls; Jithin verifies the analytics script beyond GA4 and GTM, then posts status against the spec.",
       "gaps": [
         {
           "q": "The Cubbon embedded ticketing UX was flagged on 10 Dec and is still not fixed. What is the status against the spec?",
           "fix": "Jithin posts the status item by item against the USER-EXPERIENCE spec in the Daily Updates thread."
-        },
-        {
-          "q": "Arvind went into the Find Your Fit call without the staging demo. When is the full flow ready to test together?",
-          "fix": "Jithin posts the ready date in the Daily Updates thread and Arvind books the test call for the next day."
         }
       ],
       "timeline": [
@@ -2745,6 +2769,13 @@
           "who": "mahiyar",
           "text": "Jithin: embedding ticketing on external websites done; the JS embed script is next priority.",
           "link": "nn8myqo83jd59cohsiqpynn4ce",
+          "flag": "done"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "arth",
+          "text": "Stand-up: embedding live; analytics script live (GA4, GTM, PostHog), GA4 and GTM tested; Find Your Fit and Cubbon Classic ready to go live.",
+          "link": "w4zronddqffh7e1d3ktsc9r5hy",
           "flag": "done"
         }
       ],
@@ -5872,23 +5903,19 @@
       "reviewers": [
         "arth"
       ],
-      "stage": "Building",
-      "status": "at-risk",
+      "stage": "Testing",
+      "status": "on-track",
       "requested": "2026-12-15",
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-17",
-      "next": "Jithin adds the live price total, tells apart tickets booked with one email and adds partial check-in; then Arvind and Jithin test the flow.",
+      "last_activity": "2026-12-18",
+      "next": "Cubbon Classic (Nithin) turns on multiple tickets; Jithin adds partial check-in and tells apart tickets booked with one email.",
       "links": [],
       "gaps": [
         {
           "q": "Is there a product note for this?",
           "fix": "Jithin drafts one in the product-notes repo."
-        },
-        {
-          "q": "The stand-up left the wrap-up date blank; when does bulk ticketing land on staging?",
-          "fix": "Jithin posts a date in the Daily Updates thread."
         }
       ],
       "keywords": [
@@ -5924,6 +5951,13 @@
           "who": "mahiyar",
           "text": "Jithin: multi-slot checkout (GST incl.) and multiple tickets per user, each with its own QR, done.",
           "link": "nn8myqo83jd59cohsiqpynn4ce",
+          "flag": "done"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "arth",
+          "text": "Stand-up: multiple tickets and category slots are live on production; Cubbon Classic can turn them on.",
+          "link": "w4zronddqffh7e1d3ktsc9r5hy",
           "flag": "done"
         }
       ]
@@ -6285,6 +6319,98 @@
           "text": "Hansel fixed the Project 3 swapping UX flaw Jignesh found; Shoumik fixing the swap UI, backend mostly committed.",
           "link": "nn8myqo83jd59cohsiqpynn4ce",
           "flag": null
+        }
+      ]
+    },
+    {
+      "id": "PS-51",
+      "title": "PUMA Project 3: one place for status, feedback and changes",
+      "type": "improvement",
+      "workstream": "platform",
+      "owners": [
+        "hansel",
+        "jijin_vj",
+        "shravan"
+      ],
+      "reviewers": [
+        "arth"
+      ],
+      "stage": "Requested",
+      "status": "at-risk",
+      "requested": "2026-12-16",
+      "target": null,
+      "shipped": null,
+      "product_note": null,
+      "last_activity": "2026-12-18",
+      "next": "Hansel and Jijin start one log for Project 3: every piece of feedback marked bug or feature, ranked, and only then built. Shravan links where PUMA's own asks are tracked.",
+      "gaps": [
+        {
+          "q": "Project 3 discussion is spread across the PUMA P3 channel, Daily Updates and DMs. Where is the single record of what is being built and why?",
+          "fix": "Hansel keeps the log in the product-notes repo and links it here."
+        },
+        {
+          "q": "How does feedback become work? Changes like the swap flow were built straight from a report.",
+          "fix": "Log it (bug or feature), rank it (importance and effort), then build. Agreed in the 18 Dec stand-up."
+        },
+        {
+          "q": "How much more time goes into the leaderboard?",
+          "fix": "None. Scoring stays on training adherence (decided 16 Dec); time moves to club onboarding."
+        },
+        {
+          "q": "Version 0.7.2 was rejected by Apple and nobody flagged it in the channel. Who watches app review?",
+          "fix": "Shravan and Hansel post every review status in Team Platform; resubmit with build 0.7.10."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "who": "arth",
+          "text": "Asked Hansel to list the active development planned for Project 3.",
+          "link": "fw4ibrx5bbyhubfodk1m9oohpy",
+          "flag": null
+        },
+        {
+          "date": "2026-12-16",
+          "who": "hansel",
+          "text": "One active change: athletes can switch goals; more may follow from user feedback.",
+          "link": "opereocduby4j8rb55rhb7b3mw",
+          "flag": null
+        },
+        {
+          "date": "2026-12-16",
+          "who": "arth",
+          "text": "Decision: no more time on the Project 3 leaderboard; scoring stays on training adherence.",
+          "link": "noex18psd38ppp37qh7btgfgwh",
+          "flag": "done"
+        },
+        {
+          "date": "2026-12-17",
+          "who": "mahiyar",
+          "text": "Swap flow UX flaw fixed in design (Hansel); Shoumik fixing the swap UI (PS-50).",
+          "link": "nn8myqo83jd59cohsiqpynn4ce",
+          "flag": null
+        },
+        {
+          "date": "2026-12-18",
+          "who": "arth",
+          "text": "Stand-up: app 0.7.2 rejected and not flagged; resubmit with 0.7.10. Feedback process: log, rank, then build.",
+          "link": "w4zronddqffh7e1d3ktsc9r5hy",
+          "flag": "gap"
+        }
+      ],
+      "keywords": [
+        "project 3",
+        "project3",
+        "puma",
+        "p3",
+        "app review",
+        "testflight",
+        "feedback"
+      ],
+      "links": [
+        {
+          "label": "Prototype (Hansel)",
+          "url": "https://claude.ai/artifact/T5FJet2RfLRKMWRZ6QryXJ"
         }
       ]
     }
