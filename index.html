@@ -197,6 +197,9 @@
     <button role="tab" data-v="board" aria-selected="false">Pipeline</button>
   </div>
   <div class="tools">
+    <div class="seg" id="when">
+      <button aria-pressed="true" data-w="active">Active</button><button aria-pressed="false" data-w="past">Past</button>
+    </div>
     <div class="seg" id="types">
       <button aria-pressed="true" data-t="">All</button><button aria-pressed="false" data-t="feature">Features</button><button aria-pressed="false" data-t="bug">Bugs</button><button aria-pressed="false" data-t="improvement">Improvements</button>
     </div>
@@ -238,7 +241,7 @@
 </div>
 
 <script>
-let D, view = 'ws', type = '', flt = '', person = '';
+let D, view = 'ws', type = '', flt = '', person = '', when = 'active'; // when: 'active' = open tasks, 'past' = shipped or discarded
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const day = (d) => new Date(String(d).slice(0, 10));
@@ -274,7 +277,7 @@ const attention = (t) => ['stalled', 'at-risk', 'blocked'].includes(status(t));
 
 function filtered() {
   const q = $('#q').value.trim().toLowerCase();
-  return D.tasks.filter((t) => (!type || t.type === type)
+  return D.tasks.filter((t) => (when === 'past') === closedTask(t) && (!type || t.type === type)
     && (!flt || (flt === 'open' ? !closedTask(t) : flt === 'attn' ? attention(t) : flt === 'nonote' ? !t.product_note && !closedTask(t) : status(t) === flt))
     && (!q || JSON.stringify(t).toLowerCase().includes(q) || t.owners.some((o) => who(o).toLowerCase().includes(q))));
 }
@@ -314,6 +317,7 @@ function header() {
   $('#crew').innerHTML = (D.team || []).map((m) => { const o = all.filter((t) => t.owners.includes(m.user) && !closedTask(t)), n = o.filter(attention).length;
     return `<button class="mate" data-p="${m.user}" title="${esc(m.role)}" aria-pressed="${person === m.user}"><span class="e">${m.emoji || '👤'}</span>${esc(m.name)} <small class="${n ? 'hot' : ''}">${o.length}${n ? ` · ${n}⚠` : ''}</small></button>`; }).join('');
   document.querySelectorAll('.mate').forEach((b) => (b.onclick = () => { person = person === b.dataset.p ? '' : b.dataset.p; setView(person ? 'team' : view); }));
+  document.querySelectorAll('#when button').forEach((b) => { b.setAttribute('aria-pressed', b.dataset.w === when); b.innerHTML = `${b.dataset.w === 'past' ? 'Past' : 'Active'} <small style="font-weight:500;opacity:.7">${b.dataset.w === 'past' ? all.length - open.length : open.length}</small>`; });
   const dot = (ts) => (ts.some((t) => status(t) === 'blocked' || status(t) === 'stalled') ? 'bad' : ts.some((t) => status(t) === 'at-risk') ? 'warn' : 'ok');
   document.querySelectorAll('#tabs button').forEach((b) => { b.querySelector('.tabdot')?.remove(); if (b.dataset.v !== 'board') b.insertAdjacentHTML('beforeend', `<span class="tabdot ${dot(open)}"></span>`); });
 }
@@ -333,8 +337,8 @@ function render() {
     for (const p of [...tm, ...extra]) { if (person && p !== person) continue;
       const ts = L.filter((t) => t.owners.includes(p)), open = ts.filter((t) => !closedTask(t)), n = open.filter(attention).length;
       const role = (team.find((x) => x.user === p) || {}).role || 'Outside the platform team';
-      h += grp(`team:${p}`, `${emo(p)}${esc(who(p))}<span class="count">${open.length} open${n ? ` · <span style="color:#ff9a94">${n} could use a hand</span>` : ''}</span>`,
-        `<div class="lead">${esc(role)}</div>` + (ts.length ? table(ts) : `<div class="empty" style="padding:16px">Nothing tracked yet. Share what you’re working on, with the project name, and it’ll show up here, so the team can cheer you on.</div>`));
+      h += grp(`team:${p}`, `${emo(p)}${esc(who(p))}<span class="count">${when === 'past' ? `${ts.length} past` : `${open.length} open`}${n ? ` · <span style="color:#ff9a94">${n} could use a hand</span>` : ''}</span>`,
+        `<div class="lead">${esc(role)}</div>` + (ts.length ? table(ts) : when === 'past' ? `<div class="empty" style="padding:16px">Nothing shipped or dropped yet.</div>` : `<div class="empty" style="padding:16px">Nothing tracked yet. Share what you’re working on, with the project name, and it’ll show up here, so the team can cheer you on.</div>`));
     }
   } else {
     h = `<div class="board">${D.stages.map((s) => { const ts = L.filter((t) => t.stage === s); return `<div class="col"><div class="k">${s} · ${ts.length}</div>${ts.map((t) => `<div class="mini" data-go="${t.id}">${pill(status(t))}<div style="margin-top:4px">${esc(t.title)}</div><div class="sub">${t.owners.map(who).join(', ')}</div></div>`).join('')}</div>`; }).join('')}</div>`;
@@ -352,10 +356,11 @@ function toggle(id, force) {
   r.scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
 function setView(v) { view = v; document.querySelectorAll('#tabs button').forEach((b) => b.setAttribute('aria-selected', b.dataset.v === v)); render(); }
-function go(id) { flt = ''; $('#q').value = ''; setView('ws'); toggle(id, true); }
+function go(id) { const t = D.tasks.find((x) => x.id === id); if (t) when = closedTask(t) ? 'past' : 'active'; flt = ''; $('#q').value = ''; setView('ws'); toggle(id, true); }
 
 document.querySelectorAll('#tabs button').forEach((b) => (b.onclick = () => setView(b.dataset.v)));
 document.querySelectorAll('#types button').forEach((b) => (b.onclick = () => { type = b.dataset.t; document.querySelectorAll('#types button').forEach((x) => x.setAttribute('aria-pressed', x === b)); render(); }));
+document.querySelectorAll('#when button').forEach((b) => (b.onclick = () => { when = b.dataset.w; render(); }));
 $('#q').oninput = render;
 window.addEventListener('hashchange', () => location.hash && go(location.hash.slice(1)));
 applyStatic();
