@@ -17,6 +17,41 @@ The dashboard shows, for the platform team, what is pending and what is done, an
 the people in `team` (Arvind, Shravan, Hansel, Jithin, Jijin, Shoumik, Mahiyar, Rohit). **Only they are owners.**
 Anyone else who posts (clients, partners, other staff) can give an update on a task, but is never an owner.
 
+## How the dashboard shows the file
+
+The page (`index.html`) only reads `data/tasks.json`. You never edit the page; what you write in a field is what
+people see. Each part of the page, top to bottom, and the fields behind it:
+
+| Part of the page | What it shows | Fields that drive it |
+|---|---|---|
+| Team chips | Per team member: open tasks, and how many need attention | `owners`, `status`, `last_activity`, `target` |
+| Headline card | "N of M open tasks could use a hand" and the task quiet the longest | `status`, `last_activity`, `target` |
+| Workstreams tab | Tasks grouped by project | `workstream` |
+| Team tab | Tasks grouped by owner (a task shows under every owner) | `owners` |
+| Pipeline tab | One column per stage | `stage` |
+| Active / Past switch | **Active** = open tasks. **Past** = `status` `shipped` or `discarded` | `status` |
+| All / Features / Bugs / Improvements | Filter by kind of work | `type` |
+| Search box | Matches any text in the task | `title`, `keywords`, `next`, `timeline` text, owners |
+| Task row | Title, kind, project, "Next step", owners, stage bar, label, days since last update | `title`, `type`, `workstream`, `next`, `owners`, `stage`, `status`, `last_activity` |
+| "no product note yet" (red, on the row) | Shown while `product_note` is null and the task is not discarded | `product_note` |
+| Opened task: facts line | Requested, target and shipped dates, reviewers, link buttons | `requested`, `target`, `shipped`, `reviewers`, `product_note`, `links` |
+| Opened task: "Let's close these together" | Each open gap as a question and its fix | `gaps` |
+| Opened task: Work history | Every entry, oldest first, linked to its post; ⚠ on `flag` "gap", ✓ on `flag` "done" | `timeline` |
+
+The label on a task, in this order (first match wins):
+
+| Label | When the page shows it |
+|---|---|
+| Shipped | `status` is `shipped` |
+| No longer required | `status` is `discarded` |
+| Blocked | `status` is `blocked` |
+| Stalled | `last_activity` is 3 or more working days before the run. The page works this out; you don't set it |
+| At risk | `status` is `at-risk`, or `target` is in the past |
+| On track | everything else |
+
+So: a task leaves **Active** only when you set `shipped` or `discarded`. "Stalled" clears by itself when you add a
+new entry and move `last_activity`. Tasks under "need attention" are the stalled, at-risk and blocked ones.
+
 ## Decide what each post is
 
 Read every post with its thread and understand what it means. People write naturally; tags (`#feature`, `#bug`,
@@ -65,8 +100,9 @@ plus `"refs": [...]` copied from the post's `refs` when it has any, and `"flag"`
   is evidence.
 - `status`: `shipped` once shipped; `discarded` when a post clearly says the request is dropped, cancelled or no
   longer required (keep `stage` as it is, set `next` to "Request no longer required." and clear `gaps`; a later post
-  that revives the work sets it back to `on-track`); `blocked` if waiting on something outside the team; `at-risk` when a post starts
-  with "Shout:" or flags a gap today; otherwise `on-track`. A stalled task that gets a real update becomes `on-track`.
+  that revives the work sets it back to `on-track`); `blocked` if waiting on something outside the team; `at-risk`
+  when a post starts with "Shout:" or flags a gap today; otherwise `on-track`. A stalled task that gets a real update
+  becomes `on-track`. Never write `stalled` yourself.
 - `next`: one line, the single next action and its owner, from what was posted.
 - `gaps`: list of `{ "q": "<plain question naming the gap>?", "fix": "<polite concrete fix with an owner>" }`.
   A "Shout:" post adds one. Remove a gap once a post shows it's resolved. Respectful and factual, no blame or jokes.
