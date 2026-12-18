@@ -2372,13 +2372,22 @@
           "text": "HealthKit and Health Connect done; Yoska training module migration in progress, expected by 25 Dec (stand-up said 24 Dec).",
           "link": "5xqzm8kkjjg89bctezuk7br77o",
           "flag": "gap"
+        },
+        {
+          "date": "2026-12-18",
+          "who": "jithinksunil",
+          "text": "HealthKit + Health Connect is integrated into Athlete OS and handed to Rohit as part of the training module migration.",
+          "link": null
         }
       ],
       "keywords": [
         "migration",
         "yoska",
         "backend",
-        "rohit"
+        "rohit",
+        "healthkit",
+        "health connect",
+        "training module"
       ]
     },
     {
@@ -2835,146 +2844,6 @@
           "label": "Find Your Fit",
           "url": "https://www.findyourfit.club/"
         }
-      ]
-    },
-    {
-      "id": "PS-15",
-      "title": "Apple HealthKit + Google Health Connect integration (in-house; live with FTW for the weekend walkathon)",
-      "type": "feature",
-      "workstream": "platform",
-      "owners": [
-        "jithinksunil",
-        "shoumik",
-        "arth"
-      ],
-      "reviewers": [
-        "shravan"
-      ],
-      "stage": "Shipped",
-      "status": "shipped",
-      "requested": "2026-11-27",
-      "target": "2026-12-05",
-      "shipped": "2026-12-07",
-      "product_note": "https://claude.ai/artifact/RuJMPgmkL9TwCJK4C81knS",
-      "last_activity": "2026-12-08",
-      "next": "Jithin writes up the connector limitations; the in-house tracker app is tracked as PS-36.",
-      "links": [
-        {
-          "label": "Artifact",
-          "url": "https://claude.ai/artifact/RuJMPgmkL9TwCJK4C81knS"
-        },
-        {
-          "label": "Link",
-          "url": "https://testflight.apple.com/join/CYMwNS32"
-        }
-      ],
-      "gaps": [
-        {
-          "q": "Is there a product note for the health integration?",
-          "fix": "Jithin drafts one in the product-notes repo, covering consent and the data we read."
-        }
-      ],
-      "timeline": [
-        {
-          "date": "2026-11-27",
-          "who": "arth",
-          "text": "Jithin to share research with FTW; Arvind facilitating the architecture.",
-          "link": "qh74wtjhbt8t7bk4bsb8h87ajw"
-        },
-        {
-          "date": "2026-11-27",
-          "who": "arth",
-          "text": "Looped Jithin in with Harsha (FTW) on WhatsApp: FTW to build HealthKit + Health Connect on the peakst8 account; Jithin to brief them on…",
-          "link": null
-        },
-        {
-          "date": "2026-11-27",
-          "who": "jithinksunil",
-          "text": "Happy to sync with Harsha whenever it suits; Harsha to reach out after their day.",
-          "link": null
-        },
-        {
-          "date": "2026-12-02",
-          "who": "shravan",
-          "text": "Asked who the FTW person is; Jithin: here to collaborate on the commerce layer and HealthKit/Health Connect for Athlete OS.",
-          "link": "qaks83cc5fnhdjnzk815tawnuy",
-          "flag": null
-        },
-        {
-          "date": "2026-12-02",
-          "who": "shravan",
-          "text": "We should not outsource the vertical layer to FTW; we can help them with HealthKit instead.",
-          "link": "u8nendd1tbrk98uqipdfz7kegy",
-          "flag": null
-        },
-        {
-          "date": "2026-12-02",
-          "who": "jithinksunil",
-          "text": "Jithin and Shoumik have bandwidth: HealthKit/Health Connect to be built in-house (Rohit too).",
-          "link": "zgp1czxqntbizfdrb6sgsghqgc",
-          "flag": null
-        },
-        {
-          "date": "2026-12-03",
-          "who": "arth",
-          "text": "Today: testing Apple HealthKit and Google Health Connect; also Circle 5th-event pre-production check and Dec format planning.",
-          "link": "89m3wbmjaiypzya93tfhr1oago"
-        },
-        {
-          "date": "2026-12-07",
-          "who": "arth",
-          "text": "Step-athon challenge app built with an FTW dev and Jithin: built, launched for 20 users and approved in under 24 hours.",
-          "link": "4tdje3zpfins8gfqnppd33quoe",
-          "flag": "done",
-          "refs": [
-            {
-              "label": "Artifact",
-              "url": "https://claude.ai/artifact/RuJMPgmkL9TwCJK4C81knS"
-            },
-            {
-              "label": "Artifact",
-              "url": "https://claude.ai/artifact/AWMvLziPsUBFb6bFzPa72x"
-            },
-            {
-              "label": "Link",
-              "url": "https://challenge.peakst8.club/admin"
-            },
-            {
-              "label": "Link",
-              "url": "https://challenge.peakst8.club/admin"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-07",
-          "who": "shravan",
-          "text": "Asked Arvind for the TestFlight link for the walkathon app.",
-          "link": "jp16jkkcj3y4u8k3bn6dogw6ic"
-        },
-        {
-          "date": "2026-12-07",
-          "who": "arth",
-          "text": "Shared the TestFlight link with Shravan; admin app details are in the earlier post.",
-          "link": "crw55rtdc7fauegib4h3oqhmsy",
-          "refs": [
-            {
-              "label": "Link",
-              "url": "https://testflight.apple.com/join/CYMwNS32"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-08",
-          "who": "jithinksunil",
-          "text": "After POCs, HealthKit/Health Connect hit rate-limit, data-access and policy limits for leaderboards; in-house tracker app proposed.",
-          "link": "wjbiia9mjiy18jwjydbni8fg4w"
-        }
-      ],
-      "keywords": [
-        "healthkit",
-        "health connect",
-        "health",
-        "ftw"
       ]
     },
     {
@@ -5427,110 +5296,6 @@
       ]
     },
     {
-      "id": "PS-36",
-      "title": "In-house peakst8 Tracker app: activity tracking beyond HealthKit/Health Connect limits (later into Athlete OS)",
-      "type": "feature",
-      "workstream": "platform",
-      "owners": [
-        "jithinksunil",
-        "jijin_vj"
-      ],
-      "reviewers": [
-        "arth",
-        "shravan"
-      ],
-      "stage": "Building",
-      "status": "on-track",
-      "requested": "2026-12-08",
-      "target": null,
-      "shipped": null,
-      "product_note": null,
-      "last_activity": "2026-12-17",
-      "next": "Jithin posts where the HealthKit data layer runs (branch or staging) and writes the product note on the connector limits; Arvind and Shravan review.",
-      "keywords": [
-        "tracker",
-        "activity tracker",
-        "in-house tracker",
-        "athlete os",
-        "healthkit"
-      ],
-      "links": [],
-      "gaps": [
-        {
-          "q": "Is there a product note for this?",
-          "fix": "Jithin drafts one in the product-notes repo."
-        },
-        {
-          "q": "Which leaderboard and analytics requirements do HealthKit and Health Connect fail on, and would a tracker app need its own Apple and Google review?",
-          "fix": "Jithin lists the limits found in the POCs and the app-store implications in the product note before building."
-        }
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-08",
-          "who": "jithinksunil",
-          "text": "Proposed an in-house peakst8 Tracker app after HealthKit/Health Connect POCs hit rate, access and policy limits; could fold into Athlete OS.",
-          "link": "wjbiia9mjiy18jwjydbni8fg4w"
-        },
-        {
-          "date": "2026-12-10",
-          "who": "jithinksunil",
-          "text": "Tested how much required data HealthKit can fetch; today: integrate HealthKit with Athlete OS and build an activity data layer.",
-          "link": "ik6ucwu3hfgk8pip1eqwcxri6r"
-        },
-        {
-          "date": "2026-12-10",
-          "who": "arth",
-          "text": "Asked if Harsha's work in our Apple/Google dev accounts can be reused; also left feedback on the training module migration.",
-          "link": "rb94tqwwij8zjf33zjqt48i11y"
-        },
-        {
-          "date": "2026-12-10",
-          "who": "jithinksunil",
-          "text": "Harsha's changes are not enough: they cover steps, while we need much more activity data.",
-          "link": "o45kcdxej3ni8mh73q7ijfjoaw"
-        },
-        {
-          "date": "2026-12-10",
-          "who": "jithinksunil",
-          "text": "HealthKit part done; started implementing it in Athlete OS.",
-          "link": "7tdpjkfodtfxip68kgzk7eaqtw"
-        },
-        {
-          "date": "2026-12-11",
-          "who": "jithinksunil",
-          "text": "Focus today: complete the HealthKit / Health Connect integration.",
-          "link": "ayqfpofmwfboiyjpr1tzyze86y"
-        },
-        {
-          "date": "2026-12-14",
-          "who": "jithinksunil",
-          "text": "Completed the HealthKit / Health Connect integration (Athlete OS data layer).",
-          "link": "8ok1zh9amfgpigwd8gyoy77ema"
-        },
-        {
-          "date": "2026-12-16",
-          "who": "arth",
-          "text": "Stand-up: Jijin picks up the mobile app activity feature next.",
-          "link": "noex18psd38ppp37qh7btgfgwh",
-          "flag": null
-        },
-        {
-          "date": "2026-12-17",
-          "who": "dilip",
-          "text": "Shared a race tracker app post as a reference.",
-          "link": "ibzh8b7fs7dzubaaedtg4dii6c",
-          "flag": null,
-          "refs": [
-            {
-              "label": "LinkedIn post",
-              "url": "https://lnkd.in/p/d7B3FQ5Y"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "PS-37",
       "title": "Festival: coupon manage page not loading (scalability issue from many coupons)",
       "type": "bug",
@@ -6643,7 +6408,6 @@
     "d1qmk86mmffxpjij3ds1o6rrur": "PS-02",
     "cgksfhtihjd39czb663w6abtae": "PS-25",
     "ky8yr9tx4tbhxpc85srfx9k9ja": "PS-04",
-    "qaks83cc5fnhdjnzk815tawnuy": "PS-15",
     "pz4qts6c4j8sxy4xcx4zobwgyo": "PS-21",
     "xtfjd7tzptn6ze1ee7o1gp17yw": "PS-01",
     "fh8auu79ebbm3cxgapdx1swonh": "PS-29",
@@ -6675,7 +6439,6 @@
     "ub77nswxsbr7zc4gsinkayw37a": "PS-37",
     "j9bz9wgbmtnazmx3jgynowbu1y": "PS-01",
     "kdsq6emeqf8u8psnspmi1m6dja": "PS-07",
-    "1x44heoco3yg3dt6a48axu5wgy": "PS-36",
     "b41439boofbtdpk9q4taopa83w": "PS-13",
     "uaz7b3q5tjr55yqxu5q1eahfxy": "PS-38",
     "uwqawqq5ef87mfnu9sut9e9nyy": "PS-39",
