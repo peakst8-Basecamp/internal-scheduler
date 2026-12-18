@@ -4,7 +4,6 @@
 //   wrangler.toml              → watchlist-trigger     06:00 IST → watchlist.yml
 //   daily-update-team-platform.wrangler.toml → daily-update-trigger-team-platform  09:00 IST → daily-update-team-platform.yml
 //   daily-update-team-ems.wrangler.toml → daily-update-trigger-team-ems  09:00 IST → daily-update-team-ems.yml
-//   daily-update-passport.wrangler.toml → daily-update-trigger-passport  09:00 IST → daily-update-passport.yml
 
 const MAX_ATTEMPTS = 3;
 

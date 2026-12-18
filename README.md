@@ -17,12 +17,10 @@ Mattermost posts ──► crawler (06:00 IST, daily) ──► data/tasks.json 
 | **06:00 IST**, every day | `collect` (`watchlist.yml`) | Reads the previous day's posts from the work channels and updates `data/tasks.json`. The page redeploys. |
 | **09:00 IST**, Monday to Friday | `post` (`daily-update-team-platform.yml`) | Posts the "Daily Updates" thread in #team-platform through the `MM_TEAM_PLATFORM_WEBHOOK_URL` webhook, with a link to this watchlist. |
 | **09:00 IST**, Monday to Friday | `post` (`daily-update-team-ems.yml`) | Posts the same "Daily Updates" thread in the Team EMS channel through the `MM_TEAM_EMS_WEBHOOK_URL` webhook, without the watchlist link. |
-| **09:00 IST**, Monday to Friday | `post` (`daily-update-passport.yml`) | Posts the same "Daily Updates" thread in the peakst8-passport channel through the `MM_PASSPORT_WEBHOOK_URL` webhook, without the watchlist link. |
 
 All run on **GitHub Actions**, each started on time by its own **Cloudflare Worker** (`cloudflare/`, same code):
 `watchlist-trigger` (`wrangler.toml`, 06:00 IST), `daily-update-trigger-team-platform` (`daily-update-team-platform.wrangler.toml`, 09:00 IST Mon–Fri)
-`daily-update-trigger-team-ems` (`daily-update-team-ems.wrangler.toml`, 09:00 IST Mon–Fri)
-and `daily-update-trigger-passport` (`daily-update-passport.wrangler.toml`, 09:00 IST Mon–Fri). No server, no laptop.
+and `daily-update-trigger-team-ems` (`daily-update-team-ems.wrangler.toml`, 09:00 IST Mon–Fri). No server, no laptop.
 
 ---
 
@@ -32,10 +30,9 @@ and `daily-update-trigger-passport` (`daily-update-passport.wrangler.toml`, 09:0
 - It lives at `peakst8-Basecamp/internal-scheduler` (public). Move or rename it if you prefer.
 
 ### 2. Turn on the cron
-- The workflows are `.github/workflows/watchlist.yml`, `daily-update-team-platform.yml`, `daily-update-team-ems.yml` and `daily-update-passport.yml`. None has a GitHub cron: Cloudflare Workers start them.
+- The workflows are `.github/workflows/watchlist.yml`, `daily-update-team-platform.yml` and `daily-update-team-ems.yml`. None has a GitHub cron: Cloudflare Workers start them.
 - Repo secret `MM_TEAM_PLATFORM_WEBHOOK_URL`: the "Platform daily update" incoming webhook URL (used by `daily-update-team-platform.yml`).
 - Repo secret `MM_TEAM_EMS_WEBHOOK_URL`: an incoming webhook URL locked to the Team EMS channel (used by `daily-update-team-ems.yml`).
-- Repo secret `MM_PASSPORT_WEBHOOK_URL`: an incoming webhook URL locked to the peakst8-passport channel (used by `daily-update-passport.yml`).
   - Pushing a workflow file needs a token with the `workflow` scope (`gh auth refresh -s workflow`).
 - Create a fine-grained GitHub token: this repo only, permission **Actions: Read and write**.
 - Deploy the Workers (each calls GitHub's `workflow_dispatch` on its cron; the same token goes in each):
@@ -51,9 +48,6 @@ and `daily-update-trigger-passport` (`daily-update-passport.wrangler.toml`, 09:0
   # daily-update-trigger-team-ems: 03:30 UTC = 09:00 IST, Mon–Fri → daily-update-team-ems.yml
   npx wrangler deploy -c daily-update-team-ems.wrangler.toml
   npx wrangler secret put GH_TOKEN -c daily-update-team-ems.wrangler.toml # same token
-  # daily-update-trigger-passport: 03:30 UTC = 09:00 IST, Mon–Fri → daily-update-passport.yml
-  npx wrangler deploy -c daily-update-passport.wrangler.toml
-  npx wrangler secret put GH_TOKEN -c daily-update-passport.wrangler.toml # same token
   ```
 - Check: Cloudflare dashboard → Workers → each Worker → Settings → Triggers shows its cron.
 
@@ -146,7 +140,7 @@ claude/collect-prompt.md 06:00 job, step 2: Claude's instructions for updating t
 scripts/check.mjs        06:00 job, step 3: reject a bad edit, stamp `updated`
 scripts/lib.mjs          shared helpers (API, IST timestamp, redaction)
 .github/workflows/       GitHub Actions workflows (06:00 collect, 09:00 daily-update posts)
-cloudflare/              Workers (watchlist-trigger, daily-update-trigger-team-platform, daily-update-trigger-team-ems, daily-update-trigger-passport) whose crons start the workflows
+cloudflare/              Workers (watchlist-trigger, daily-update-trigger-team-platform, daily-update-trigger-team-ems) whose crons start the workflows
 claude/skill, scheduler  older versions of the jobs as Claude scheduled tasks
 ```
 
