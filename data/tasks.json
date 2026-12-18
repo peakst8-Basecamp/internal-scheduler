@@ -6629,53 +6629,6 @@
           "flag": "done"
         }
       ]
-    },
-    {
-      "id": "PS-53",
-      "title": "Team watchlist (watch.ps8.in): close out pending items",
-      "type": "improvement",
-      "workstream": "platform",
-      "owners": [
-        "jithinksunil"
-      ],
-      "reviewers": [
-        "shravan"
-      ],
-      "stage": "Building",
-      "status": "on-track",
-      "requested": "2026-12-18",
-      "target": null,
-      "shipped": null,
-      "product_note": null,
-      "last_activity": "2026-12-18",
-      "next": "Jithin closes the remaining open watchlist items (migration by 25 Dec, spam monitoring) and posts status in Daily Updates.",
-      "keywords": [
-        "watchlist",
-        "watch.ps8.in",
-        "watcher",
-        "pending items"
-      ],
-      "links": [],
-      "gaps": [
-        {
-          "q": "Is there a product note for this?",
-          "fix": "Jithin drafts one in the product-notes repo."
-        }
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-18",
-          "who": "jithinksunil",
-          "text": "Focus today: fix anything pending in watch.ps8.in.",
-          "link": "1pyzzayayfnezgnw3zzb5q4eho"
-        },
-        {
-          "date": "2026-12-18",
-          "who": "jithinksunil",
-          "text": "Posted status on 10 watchlist items: 7 shipped or done, event-level templates dropped, spam monitoring on, migration due 25 Dec.",
-          "link": "5xqzm8kkjjg89bctezuk7br77o"
-        }
-      ]
     }
   ],
   "threads": {
@@ -6742,7 +6695,6 @@
     "nqsh3gbsqi8xf88uoabdhe1uew": "PS-30",
     "8af57sriutgypypshk581gug5y": "PS-49",
     "pur7iaxmpfg7bbomqgdkxj56ky": "PS-10",
-    "j9xqadej4fg3mckbq7ow3whceo": "PS-16",
-    "ap5kkw3ns38ujk3f48x6ebq63a": "PS-53"
+    "j9xqadej4fg3mckbq7ow3whceo": "PS-16"
   }
 }
