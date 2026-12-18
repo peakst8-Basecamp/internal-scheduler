@@ -5425,65 +5425,13 @@
       ]
     },
     {
-      "id": "PS-39",
-      "title": "Founders Peak signup form/site: minor changes",
-      "type": "improvement",
-      "workstream": "fp",
-      "owners": [
-        "jithinksunil"
-      ],
-      "reviewers": [
-        "shravan"
-      ],
-      "stage": "Requested",
-      "status": "on-track",
-      "requested": "2026-12-10",
-      "target": null,
-      "shipped": null,
-      "product_note": null,
-      "last_activity": "2026-12-10",
-      "next": "Mahiyar lists the changes needed on the Founders Peak signup site; Jithin makes them.",
-      "keywords": [
-        "founders peak signup",
-        "signup form",
-        "signups",
-        "fp site"
-      ],
-      "links": [],
-      "gaps": [
-        {
-          "q": "Is there a product note for this?",
-          "fix": "Jithin drafts one in the product-notes repo."
-        },
-        {
-          "q": "Which changes are needed on the Founders Peak signup site?",
-          "fix": "Mahiyar kindly lists them in the thread so Jithin can make them."
-        }
-      ],
-      "timeline": [
-        {
-          "date": "2026-12-10",
-          "who": "mahiyar",
-          "text": "Needs some minor changes to the Founders Peak signup site; asked who owns it.",
-          "link": "oqysnydjabfwmd4bdmhgizy6hy"
-        },
-        {
-          "date": "2026-12-10",
-          "who": "jithinksunil",
-          "text": "Asked Mahiyar to share the changes required.",
-          "link": "afwagqoga3rjbdfgm6fckwt4uh"
-        }
-      ]
-    },
-    {
       "id": "PS-40",
       "title": "Passport: Ironman Amdavad packages — registration links, package PDFs, email campaign to the existing cohort",
       "type": "feature",
       "workstream": "passport",
       "owners": [
         "shravan",
-        "jijin_vj",
-        "jithinksunil"
+        "jijin_vj"
       ],
       "reviewers": [
         "shravan"
@@ -6441,7 +6389,6 @@
     "kdsq6emeqf8u8psnspmi1m6dja": "PS-07",
     "b41439boofbtdpk9q4taopa83w": "PS-13",
     "uaz7b3q5tjr55yqxu5q1eahfxy": "PS-38",
-    "uwqawqq5ef87mfnu9sut9e9nyy": "PS-39",
     "4qqonmpkrirw5phfyd4fjx4sbh": "PS-14",
     "an4tq7z1ajyh5dd6ngjc1xhzew": "PS-07",
     "ihu35w44b7b4in4dtkoq7drbpc": "PS-40",
