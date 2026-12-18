@@ -114,7 +114,7 @@
   .lead { color:var(--muted); font-size:12px; margin-bottom:6px; }
   table { width:100%; border-collapse:collapse; } th, td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--line); }
   th { font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); font-weight:600; }
-  tbody tr.t { cursor:pointer; } tbody tr.t:hover { background:var(--row); } tr.shipped { opacity:.6; }
+  tbody tr.t { cursor:pointer; } tbody tr.t:hover { background:var(--row); } tr.closed { opacity:.6; }
   .title { font-weight:600; } .sub { color:var(--muted); font-size:12px; margin-top:3px; }
   code { font-size:12px; color:var(--muted); white-space:nowrap; }
   .pill { display:inline-block; padding:2px 8px; border-radius:999px; font-size:12px; font-weight:600; white-space:nowrap; }
@@ -229,6 +229,7 @@
           <dt><span class="pill amber">At risk</span></dt><dd>Past its date, or a gap is open.</dd>
           <dt><span class="pill violet">Stalled</span></dt><dd>Quiet for 3+ working days.</dd>
           <dt><span class="pill blue">Shipped</span></dt><dd>Live, tested and announced.</dd>
+          <dt><span class="pill grey">No longer required</span></dt><dd>Request dropped. Not counted as open.</dd>
         </dl></div>
     </div>
     <p class="howfoot">Gaps are questions, not verdicts. The watchlist refreshes from Mattermost every day at 9 PM.</p>
@@ -258,12 +259,15 @@ const ago = (d) => { const n = days(d, D.updated); return n <= 0 ? 'today' : n =
 
 function status(t) {
   if (t.status === 'shipped') return 'shipped';
+  if (t.status === 'discarded') return 'discarded';
   if (t.status === 'blocked') return 'blocked';
   if (t.status === 'stalled' || wdays(t.last_activity, D.updated) >= 3) return 'stalled';
   if (t.status === 'at-risk' || (t.target && days(t.target, D.updated) > 0)) return 'at-risk';
   return 'on-track';
 }
-const PILL = { 'on-track': ['green', 'On track'], 'at-risk': ['amber', 'At risk'], stalled: ['violet', 'Stalled'], blocked: ['red', 'Blocked'], shipped: ['blue', 'Shipped'] };
+const PILL = { 'on-track': ['green', 'On track'], 'at-risk': ['amber', 'At risk'], stalled: ['violet', 'Stalled'], blocked: ['red', 'Blocked'], shipped: ['blue', 'Shipped'], discarded: ['grey', 'No longer required'] };
+// Shipped or discarded: out of the open counts and never flagged for attention.
+const closedTask = (t) => ['shipped', 'discarded'].includes(status(t));
 const TYPE = { feature: ['blue', 'Feature'], bug: ['red', 'Bug'], improvement: ['green', 'Improve'] };
 const pill = (s) => `<span class="pill ${PILL[s][0]}">${PILL[s][1]}</span>`;
 const attention = (t) => ['stalled', 'at-risk', 'blocked'].includes(status(t));
@@ -271,15 +275,15 @@ const attention = (t) => ['stalled', 'at-risk', 'blocked'].includes(status(t));
 function filtered() {
   const q = $('#q').value.trim().toLowerCase();
   return D.tasks.filter((t) => (!type || t.type === type)
-    && (!flt || (flt === 'open' ? status(t) !== 'shipped' : flt === 'attn' ? attention(t) : flt === 'nonote' ? !t.product_note && t.status !== 'shipped' : status(t) === flt))
+    && (!flt || (flt === 'open' ? !closedTask(t) : flt === 'attn' ? attention(t) : flt === 'nonote' ? !t.product_note && !closedTask(t) : status(t) === flt))
     && (!q || JSON.stringify(t).toLowerCase().includes(q) || t.owners.some((o) => who(o).toLowerCase().includes(q))));
 }
 
 function row(t) {
   const s = status(t), si = D.stages.indexOf(t.stage), ws = D.workstreams.find((w) => w.id === t.workstream);
-  const live = ['Building', 'Testing'].includes(t.stage) && s !== 'shipped';
-  return `<tr class="t ${s === 'shipped' ? 'shipped' : ''}" data-id="${t.id}">
-    <td><div class="title">${esc(t.title)}</div><div class="sub"><span class="pill ${TYPE[t.type][0]}">${TYPE[t.type][1]}</span> ${esc(ws ? ws.name : '')}${t.product_note ? '' : ' · <span style="color:#ff9a94">no product note yet</span>'}</div><div class="sub">Next step: ${esc(t.next)}</div></td>
+  const live = ['Building', 'Testing'].includes(t.stage) && !closedTask(t);
+  return `<tr class="t ${closedTask(t) ? 'closed' : ''}" data-id="${t.id}">
+    <td><div class="title">${esc(t.title)}</div><div class="sub"><span class="pill ${TYPE[t.type][0]}">${TYPE[t.type][1]}</span> ${esc(ws ? ws.name : '')}${t.product_note || s === 'discarded' ? '' : ' · <span style="color:#ff9a94">no product note yet</span>'}</div><div class="sub">Next step: ${esc(t.next)}</div></td>
     <td class="hide-sm">${t.owners.map(who).join(', ')}</td>
     <td class="hide-sm"><div class="${live ? 'live' : ''}" style="font-weight:600">${live ? '<span class="dot" style="color:var(--link)"></span>' : ''}${t.stage}</div><div class="steps">${D.stages.map((x, i) => `<i class="${i <= si ? 'd' : ''}" title="${x}"></i>`).join('')}</div></td>
     <td>${pill(s)}<div class="sub">${ago(t.last_activity)}</div></td>
@@ -293,7 +297,7 @@ function history(t) {
 }
 function more(t) {
   return `<tr class="more" data-for="${t.id}"><td colspan="4">
-    <div class="facts"><span>Requested ${fmt(t.requested)} · ${days(t.requested, t.shipped || D.updated)}d ${t.shipped ? 'to ship' : 'open'}</span><span>Target ${fmt(t.target)}</span><span>Shipped ${fmt(t.shipped)}</span><span>Stage ${t.stage}</span><span>Review: ${t.reviewers.map(who).join(', ')}</span>${t.product_note ? `<a href="${esc(t.product_note)}" target="_blank" rel="noopener">Product note</a>` : ''}${(t.links || []).map((r) => `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.label)}</a>`).join('')}</div>
+    <div class="facts"><span>Requested ${fmt(t.requested)} · ${days(t.requested, t.shipped || D.updated)}d ${t.shipped ? 'to ship' : t.status === 'discarded' ? 'since request' : 'open'}</span><span>Target ${fmt(t.target)}</span><span>Shipped ${fmt(t.shipped)}</span><span>Stage ${t.stage}</span><span>Review: ${t.reviewers.map(who).join(', ')}</span>${t.product_note ? `<a href="${esc(t.product_note)}" target="_blank" rel="noopener">Product note</a>` : ''}${(t.links || []).map((r) => `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.label)}</a>`).join('')}</div>
     ${t.gaps && t.gaps.length ? `<div class="gaps"><div class="k">Let’s close these together · ${t.gaps.length}</div><ol class="gq">${t.gaps.map((g) => typeof g === 'string' ? `<li><div class="q">${esc(g)}</div></li>` : `<li><div class="q">${esc(g.q)}</div>${g.fix ? `<div class="fix"><b>How we fix it:</b> ${esc(g.fix)}</div>` : ''}</li>`).join('')}</ol></div>` : ''}
     ${history(t)}
   </td></tr>`;
@@ -301,13 +305,13 @@ function more(t) {
 const table = (ts) => `<table><thead><tr><th>Task</th><th class="hide-sm">Owners</th><th class="hide-sm">Stage</th><th>Status</th></tr></thead><tbody>${ts.map(row).join('')}</tbody></table>`;
 
 function header() {
-  const all = D.tasks, open = all.filter((t) => status(t) !== 'shipped'), att = open.filter(attention);
+  const all = D.tasks, open = all.filter((t) => !closedTask(t)), att = open.filter(attention);
   $('#meta').textContent = `· last read ${new Date(D.updated).toLocaleString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}`;
   const worst = att.length ? att.reduce((a, b) => (wdays(a.last_activity, D.updated) >= wdays(b.last_activity, D.updated) ? a : b)) : null;
   $('#hero').innerHTML = att.length
     ? `<span class="pill amber">Could use a hand</span><div><div class="big">${att.length} of ${open.length} open tasks could use a hand</div><div class="why">Longest since an update: <a href="#${worst.id}">${esc(worst.title)}</a> (last update ${fmt(worst.last_activity)}). Let’s check in and see how we can help.</div></div>`
     : `<span class="pill green">All clear</span><div><div class="big">Every open task moved in the last 3 working days. Great momentum, team! 🙌</div><div class="why">${open.length} in flight.</div></div>`;
-  $('#crew').innerHTML = (D.team || []).map((m) => { const o = all.filter((t) => t.owners.includes(m.user) && status(t) !== 'shipped'), n = o.filter(attention).length;
+  $('#crew').innerHTML = (D.team || []).map((m) => { const o = all.filter((t) => t.owners.includes(m.user) && !closedTask(t)), n = o.filter(attention).length;
     return `<button class="mate" data-p="${m.user}" title="${esc(m.role)}" aria-pressed="${person === m.user}"><span class="e">${m.emoji || '👤'}</span>${esc(m.name)} <small class="${n ? 'hot' : ''}">${o.length}${n ? ` · ${n}⚠` : ''}</small></button>`; }).join('');
   document.querySelectorAll('.mate').forEach((b) => (b.onclick = () => { person = person === b.dataset.p ? '' : b.dataset.p; setView(person ? 'team' : view); }));
   const dot = (ts) => (ts.some((t) => status(t) === 'blocked' || status(t) === 'stalled') ? 'bad' : ts.some((t) => status(t) === 'at-risk') ? 'warn' : 'ok');
@@ -327,7 +331,7 @@ function render() {
     const team = D.team || [], tm = team.map((x) => x.user);
     const extra = [...new Set(L.flatMap((t) => t.owners))].filter((u) => !tm.includes(u));
     for (const p of [...tm, ...extra]) { if (person && p !== person) continue;
-      const ts = L.filter((t) => t.owners.includes(p)), open = ts.filter((t) => status(t) !== 'shipped'), n = open.filter(attention).length;
+      const ts = L.filter((t) => t.owners.includes(p)), open = ts.filter((t) => !closedTask(t)), n = open.filter(attention).length;
       const role = (team.find((x) => x.user === p) || {}).role || 'Outside the platform team';
       h += grp(`team:${p}`, `${emo(p)}${esc(who(p))}<span class="count">${open.length} open${n ? ` · <span style="color:#ff9a94">${n} could use a hand</span>` : ''}</span>`,
         `<div class="lead">${esc(role)}</div>` + (ts.length ? table(ts) : `<div class="empty" style="padding:16px">Nothing tracked yet. Share what you’re working on, with the project name, and it’ll show up here, so the team can cheer you on.</div>`));

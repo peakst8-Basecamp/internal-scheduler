@@ -35,7 +35,7 @@ for (const t of before.tasks) {
 
 // 3. Every task has the shape the page needs.
 const STAGES = new Set(d.stages), WS = new Set(d.workstreams.map((w) => w.id));
-const STATUS = new Set(['on-track', 'at-risk', 'stalled', 'blocked', 'shipped']), TYPES = new Set(['feature', 'improvement', 'bug']);
+const STATUS = new Set(['on-track', 'at-risk', 'stalled', 'blocked', 'shipped', 'discarded']), TYPES = new Set(['feature', 'improvement', 'bug']);
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const ids = new Set(), added = [], maskedEntries = [], fixes = [];
 const TEAM = new Set(d.team.map((m) => m.user)); // the only people a task can be owned by

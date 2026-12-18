@@ -106,6 +106,7 @@ and `daily-update-trigger-passport` (`daily-update-passport.wrangler.toml`, 09:0
 | New work | Say what it is and who's doing it, in plain words | `Passport: need multi-currency checkout, Jithin will take it` |
 | Daily update | Reply in the 🧠 thread: project, done, next, link | `Festival: slots live · next testing · PR: <link>` |
 | Stuck | Start with **Shout:** | `Shout: Passport, stuck on pricing, need Shravan` |
+| Drop a request | Say it's no longer required | `Passport: multi-currency checkout is no longer required` |
 | Move a stage | Add a stage tag | `#building` `#testing` `#shipped` |
 
 - **Plain words work:** Claude reads what you mean, so tags are optional. They just make it unambiguous.

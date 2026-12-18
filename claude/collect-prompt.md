@@ -63,7 +63,9 @@ plus `"refs": [...]` copied from the post's `refs` when it has any, and `"flag"`
   engineer named as owner) → Building (work started, PR, staging) → Testing (test results or a test sheet) → Shipped
   (live and announced; set `shipped` to the date). A stage tag in a post (`#building`, `#testing`, `#shipped`, …)
   is evidence.
-- `status`: `shipped` once shipped; `blocked` if waiting on something outside the team; `at-risk` when a post starts
+- `status`: `shipped` once shipped; `discarded` when a post clearly says the request is dropped, cancelled or no
+  longer required (keep `stage` as it is, set `next` to "Request no longer required." and clear `gaps`; a later post
+  that revives the work sets it back to `on-track`); `blocked` if waiting on something outside the team; `at-risk` when a post starts
   with "Shout:" or flags a gap today; otherwise `on-track`. A stalled task that gets a real update becomes `on-track`.
 - `next`: one line, the single next action and its owner, from what was posted.
 - `gaps`: list of `{ "q": "<plain question naming the gap>?", "fix": "<polite concrete fix with an owner>" }`.
