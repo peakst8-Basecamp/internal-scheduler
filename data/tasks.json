@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-18T21:10:00+05:30",
+  "updated": "2026-12-19T21:00:00+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -6392,6 +6392,49 @@
           "text": "Deployed the HYROX Bhutan website on Cloudflare and added analytics.",
           "link": "1pyzzayayfnezgnw3zzb5q4eho",
           "flag": "done"
+        }
+      ]
+    },
+    {
+      "id": "PS-54",
+      "title": "Keep sensitive data out of backend log groups",
+      "type": "bug",
+      "workstream": "platform",
+      "owners": [
+        "shoumik",
+        "jijin_vj"
+      ],
+      "reviewers": [
+        "jithinksunil"
+      ],
+      "stage": "Assigned",
+      "status": "on-track",
+      "requested": "2026-12-19",
+      "target": null,
+      "shipped": null,
+      "product_note": null,
+      "last_activity": "2026-12-19",
+      "next": "Shoumik and Jijin find which logs carry the sensitive fields, mask them, and confirm in the thread with Jithin.",
+      "keywords": [
+        "log groups",
+        "logs",
+        "sensitive data",
+        "logging"
+      ],
+      "links": [],
+      "gaps": [
+        {
+          "q": "Which log groups and fields are affected, and is there a fix date?",
+          "fix": "Shoumik and Jijin reply in the Team Platform thread with the affected logs and a date; Jithin reviews."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-19",
+          "who": "jithinksunil",
+          "text": "Flagged to Shoumik and Jijin: sensitive information should not leak into the log groups.",
+          "link": "6i6ytxspdjgctqk8msgqeut74o",
+          "flag": null
         }
       ]
     }
