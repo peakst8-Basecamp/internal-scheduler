@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-19T21:00:00+05:30",
+  "updated": "2026-12-21T06:00:27+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -4871,13 +4871,13 @@
         "shravan"
       ],
       "stage": "Building",
-      "status": "at-risk",
+      "status": "on-track",
       "requested": "2026-12-04",
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-18",
-      "next": "Arvind adds posts from the Founders Peak LinkedIn showcase page and links each mention to its source so Dilip can validate it.",
+      "last_activity": "2026-12-20",
+      "next": "Arvind reviews Dilip's 20 Dec version of the wall of love, adds LinkedIn showcase posts and links each mention to its source.",
       "keywords": [
         "wall of love",
         "founders peak",
@@ -4896,7 +4896,7 @@
         },
         {
           "label": "Artifact · wall of love draft",
-          "url": "https://claude.ai/artifact/Fhp2TEACetFNw1ycMnbAzA"
+          "url": "https://claude.ai/artifact/Wwnbbqg11RYrsJFZr5rr7L"
         },
         {
           "label": "Link",
@@ -4984,6 +4984,18 @@
             {
               "label": "Link",
               "url": "https://www.linkedin.com/showcase/founders-peak/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "who": "dilip",
+          "text": "Shared a new version of the Founders Peak wall of love (artifact).",
+          "link": "q3r6yio9mibb8p74u1etirzuwo",
+          "refs": [
+            {
+              "label": "Artifact",
+              "url": "https://claude.ai/artifact/Wwnbbqg11RYrsJFZr5rr7L"
             }
           ]
         }
@@ -6500,6 +6512,7 @@
     "nqsh3gbsqi8xf88uoabdhe1uew": "PS-30",
     "8af57sriutgypypshk581gug5y": "PS-49",
     "pur7iaxmpfg7bbomqgdkxj56ky": "PS-10",
-    "j9xqadej4fg3mckbq7ow3whceo": "PS-16"
+    "j9xqadej4fg3mckbq7ow3whceo": "PS-16",
+    "q3r6yio9mibb8p74u1etirzuwo": "PS-33"
   }
 }
