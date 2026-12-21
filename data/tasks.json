@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-21T06:00:27+05:30",
+  "updated": "2026-12-21T11:06:21+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -2007,8 +2007,8 @@
       "target": "2026-12-24",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/yoska-training-migration/",
-      "last_activity": "2026-12-18",
-      "next": "Rohit takes V1 and V2 of the coach portal live by 24 Dec, fully tested (Jithin now reviewing; Jithin's update says 25 Dec, so Rohit and Jithin confirm one date).",
+      "last_activity": "2026-12-21",
+      "next": "Rohit tests the new screens end to end with a real coach login and connects workout pairing on the calendar, then takes V1 and V2 live by 24 Dec (Jithin's update said 25 Dec; confirm one date).",
       "links": [
         {
           "label": "Artifact",
@@ -2029,7 +2029,7 @@
           "fix": "Rohit posts the remaining items with a date each in the Daily Updates thread, and flags the day anything slips."
         },
         {
-          "q": "On 18 Dec, Organizations, Calendar and Workouts still ran on placeholder data, and there is no screen yet to create challenges. Can this be live and tested by 24 Dec?",
+          "q": "On 18 Dec, Organizations, Calendar and Workouts ran on placeholder data. On 21 Dec the new screens still needed an end-to-end test with a real coach login, workout pairing was not connected, and a screen to create challenges was not mentioned. Can this be live and tested by 24 Dec?",
           "fix": "Rohit and Jithin confirm, or name what moves to January."
         },
         {
@@ -2378,6 +2378,13 @@
           "who": "jithinksunil",
           "text": "HealthKit + Health Connect is integrated into Athlete OS and handed to Rohit as part of the training module migration.",
           "link": null
+        },
+        {
+          "date": "2026-12-21",
+          "who": "rohitsharma",
+          "text": "Calendar redesigned (monthly + agenda), coaches can enrol athletes in challenges, partner coaches and admin athlete registration added.",
+          "link": "e3ndmcauabnjxns4tpu93w8fwa",
+          "flag": null
         }
       ],
       "keywords": [
@@ -6455,6 +6462,44 @@
           "flag": null
         }
       ]
+    },
+    {
+      "id": "PS-55",
+      "title": "Cut CloudWatch log noise and fix the real issues behind it",
+      "type": "improvement",
+      "workstream": "platform",
+      "owners": [
+        "rohitsharma",
+        "jijin_vj",
+        "shoumik"
+      ],
+      "reviewers": [
+        "jithinksunil"
+      ],
+      "stage": "Assigned",
+      "status": "on-track",
+      "requested": "2026-12-21",
+      "target": null,
+      "shipped": null,
+      "product_note": null,
+      "last_activity": "2026-12-21",
+      "next": "Rohit checks the Yoska backend logs; Jijin and Shoumik clean up the logs they own and fix any real issues found.",
+      "keywords": [
+        "cloudwatch",
+        "log noise",
+        "unnecessary logs"
+      ],
+      "links": [],
+      "gaps": [],
+      "timeline": [
+        {
+          "date": "2026-12-21",
+          "who": "jithinksunil",
+          "text": "Too much noise in CloudWatch: asked Rohit, Jijin and Shoumik to fix real issues and remove unnecessary logs. Marked important.",
+          "link": "yo55t183ab8omed3xm18k8wd1a",
+          "flag": null
+        }
+      ]
     }
   ],
   "threads": {
@@ -6519,6 +6564,7 @@
     "8af57sriutgypypshk581gug5y": "PS-49",
     "pur7iaxmpfg7bbomqgdkxj56ky": "PS-10",
     "j9xqadej4fg3mckbq7ow3whceo": "PS-16",
-    "q3r6yio9mibb8p74u1etirzuwo": "PS-33"
+    "q3r6yio9mibb8p74u1etirzuwo": "PS-33",
+    "yo55t183ab8omed3xm18k8wd1a": "PS-55"
   }
 }
