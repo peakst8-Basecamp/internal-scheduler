@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-21T11:06:21+05:30",
+  "updated": "2026-12-21T21:16:35+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -3946,7 +3946,7 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-18",
+      "last_activity": "2026-12-21",
       "next": "Mahiyar shares what the waitlist email campaign will send, after the 4:30 PM meeting; FITTR and one8 campaigns are on hold (Arvind).",
       "keywords": [
         "festival comms",
@@ -4127,6 +4127,13 @@
           "who": "arth",
           "text": "The 4:30 meeting is more of a plan discussion.",
           "link": "twwj7ncehtd9prgt3rsjcc87ae"
+        },
+        {
+          "date": "2026-12-21",
+          "who": "sagar",
+          "text": "Festival line-up is out on Instagram; asked the team to repost, share and tag friends.",
+          "link": "188ejyb4cinm8cohwgjocuju8o",
+          "flag": null
         }
       ]
     },
@@ -5662,12 +5669,24 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-17",
-      "next": "Arvind and Hansel review Options A and B and pick one; Jijin finishes the chosen page.",
+      "last_activity": "2026-12-21",
+      "next": "Shreyans shares the remaining activity images and answers the category-filter question; Jijin finishes the V1 changes and confirms in the festival channel what is live.",
       "gaps": [
         {
           "q": "Is there a product note for this?",
           "fix": "Arvind drafts one in the product-notes repo."
+        },
+        {
+          "q": "Does the festival page need a category-based filter for experiences?",
+          "fix": "Shreyans replies to Jijin in the festival website thread."
+        },
+        {
+          "q": "Is \"filling fast\" set at 40% of capacity or 40 bookings, and is the full label \"Sold out\" or \"Filled\"?",
+          "fix": "Arvind confirms both in the thread so Jijin can build the labels."
+        },
+        {
+          "q": "Has the revised \"3 Ways In\" copy been shared?",
+          "fix": "Shreyans posts it in the festival website thread, or confirms where it is."
         }
       ],
       "keywords": [
@@ -5680,8 +5699,20 @@
           "url": "https://peakst8.club/festival/"
         },
         {
-          "label": "Artifact · landing page options A/B",
+          "label": "Artifact · landing page",
           "url": "https://claude.ai/artifact/Q9FRxqu6hdi75YDECdgW3B"
+        },
+        {
+          "label": "Festival 2027 page",
+          "url": "https://peakst8.club/festival2027/"
+        },
+        {
+          "label": "Doc · FAQs",
+          "url": "https://docs.google.com/document/d/1feag8wIWqm8eLeKkYmP9EjchO9lysDBfYlLzxgrhELY/edit?usp=sharing"
+        },
+        {
+          "label": "Drive · logo unit",
+          "url": "https://drive.google.com/drive/folders/1KuqnaeUQMaYzBcyr1vWlC210zC3nwopi"
         }
       ],
       "timeline": [
@@ -5741,6 +5772,153 @@
             {
               "label": "Artifact · landing page options A/B",
               "url": "https://claude.ai/artifact/Q9FRxqu6hdi75YDECdgW3B"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "who": "arth",
+          "text": "Set an 11:30 call with Jijin and Shreyans to get his suggestions and wrap up the landing page.",
+          "link": "1n7jno65xigo9dyy6s4xr8dmho",
+          "flag": null
+        },
+        {
+          "date": "2026-12-21",
+          "who": "arth",
+          "text": "Shared the new festival logo unit.",
+          "link": "8gcsuki497y7prh6xx8yz38m1r",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Drive · logo unit",
+              "url": "https://drive.google.com/drive/folders/1KuqnaeUQMaYzBcyr1vWlC210zC3nwopi"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "who": "shreyans",
+          "text": "Shared the experience list with one-liners; Aqua Slacklining and Training Grounds to be removed.",
+          "link": "hh1qfouni7rgmfejpys1zaej4w",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Doc · experiences",
+              "url": "https://docs.google.com/document/d/1xs-Y63CIATQNOAinHCxk_mEl3kBG88yrLsXr3N5RUMA/edit?usp=sharing"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "who": "shreyans",
+          "text": "Asked for a Hosts section with the host logos in alphabetical order.",
+          "link": "ckjf6df6e3ftd8huggiqazapzy",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Drive · host logos",
+              "url": "https://drive.google.com/drive/folders/1K_vSINsI1sxMRCPw1zvvIxi-2wDT4Px1?usp=drive_link"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "who": "jijin_vj",
+          "text": "Updated the logo on the page and asked for a check.",
+          "link": "binq4tud1pf8zmnnz8yk8s9iuw",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Artifact · landing page",
+              "url": "https://claude.ai/artifact/Q9FRxqu6hdi75YDECdgW3B"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "who": "jijin_vj",
+          "text": "Meeting minutes: Option A design with Option B content; new experiences section, Hosts, countdown in navbar. Owners listed.",
+          "link": "j1gabsctsjd7fptsk3s6wnxxmo",
+          "flag": null
+        },
+        {
+          "date": "2026-12-21",
+          "who": "aishasayed",
+          "text": "Shared three hero-image options.",
+          "link": "37f5arwucpni3j147j8redutrw",
+          "flag": null
+        },
+        {
+          "date": "2026-12-21",
+          "who": "arth",
+          "text": "Chose the hero image; availability labels: sold out at 100% of capacity, filling fast once more than 40 is booked.",
+          "link": "eq4uckxerfrcu8bcu5o4k665wa",
+          "flag": null
+        },
+        {
+          "date": "2026-12-21",
+          "who": "shreyans",
+          "text": "For the FAQs: tickets are not transferable and not refundable (Arvind also confirmed non-transferable).",
+          "link": "eotqemiz4ig8fr8j4e3cnpk1ge",
+          "flag": null
+        },
+        {
+          "date": "2026-12-21",
+          "who": "shreyans",
+          "text": "Shared the FAQs; \"Good to Know\" header becomes \"FAQs\".",
+          "link": "9b4q7g8zpif8mxy15zet8rysgy",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Doc · FAQs",
+              "url": "https://docs.google.com/document/d/1feag8wIWqm8eLeKkYmP9EjchO9lysDBfYlLzxgrhELY/edit?usp=sharing"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "who": "shreyans",
+          "text": "Confirmed option 2, the one Arvind suggested, after checking with the team.",
+          "link": "k79xoetta7r8zrg3hrifpjxrbw",
+          "flag": null
+        },
+        {
+          "date": "2026-12-21",
+          "who": "shreyans",
+          "text": "Shared images for each activity; a few more are being added.",
+          "link": "b3yan9456infdxcsnnppiwn4ce",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Drive · activity images",
+              "url": "https://drive.google.com/drive/folders/1KMrZjpbvsILwVvsv2Ump8zmRSf1qqAsr?usp=sharing"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "who": "jijin_vj",
+          "text": "Asked whether the page needs a category-based filter.",
+          "link": "87gf3ddno78sdpnfpignzxdb9r",
+          "flag": null
+        },
+        {
+          "date": "2026-12-21",
+          "who": "anushka",
+          "text": "Fixed the mislabelled Barre / Rope Flow images.",
+          "link": "c7m36gth9fntiqid9yzt5xm18y",
+          "flag": "done"
+        },
+        {
+          "date": "2026-12-21",
+          "who": "jijin_vj",
+          "text": "Posted the festival 2027 page link; can go with one ticket category for now, timing for the rest being discussed with Arvind.",
+          "link": "bmkn3xinotgq8eyd1ce8ko6kia",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Festival 2027 page",
+              "url": "https://peakst8.club/festival2027/"
             }
           ]
         }
@@ -6433,13 +6611,13 @@
         "jithinksunil"
       ],
       "stage": "Assigned",
-      "status": "on-track",
+      "status": "at-risk",
       "requested": "2026-12-19",
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-19",
-      "next": "Shoumik and Jijin find which logs carry the sensitive fields, mask them, and confirm in the thread with Jithin.",
+      "last_activity": "2026-12-21",
+      "next": "Shoumik and Jijin reply to Arvind in the thread: which logs carry the sensitive fields, whether they are masked, and a fix date.",
       "keywords": [
         "log groups",
         "logs",
@@ -6460,6 +6638,13 @@
           "text": "Flagged to Shoumik and Jijin: sensitive information should not leak into the log groups.",
           "link": "6i6ytxspdjgctqk8msgqeut74o",
           "flag": null
+        },
+        {
+          "date": "2026-12-21",
+          "who": "arth",
+          "text": "Asked if this is fixed; no reply in the thread since it was flagged on 19 Dec.",
+          "link": "ht8i5sstqpnqz8uyb58zapjz6r",
+          "flag": "gap"
         }
       ]
     },
@@ -6497,6 +6682,128 @@
           "who": "jithinksunil",
           "text": "Too much noise in CloudWatch: asked Rohit, Jijin and Shoumik to fix real issues and remove unnecessary logs. Marked important.",
           "link": "yo55t183ab8omed3xm18k8wd1a",
+          "flag": null
+        }
+      ]
+    },
+    {
+      "id": "PS-56",
+      "title": "Festival tickets: experience limit per ticket category (1, 2, 3 or more)",
+      "type": "feature",
+      "workstream": "festival",
+      "owners": [
+        "jithinksunil",
+        "jijin_vj"
+      ],
+      "reviewers": [
+        "arth"
+      ],
+      "stage": "Building",
+      "target": null,
+      "shipped": null,
+      "product_note": null,
+      "requested": "2026-12-21",
+      "last_activity": "2026-12-21",
+      "status": "on-track",
+      "next": "Jithin reviews both PRs, runs the migration, deploys backend then frontend with Jijin, and posts the test results.",
+      "keywords": [
+        "experience limit",
+        "ticket categories",
+        "manage experience",
+        "festival tickets"
+      ],
+      "links": [
+        {
+          "label": "PR · backend #175",
+          "url": "https://github.com/peakst8-Basecamp/peakst8-backend/pull/175"
+        },
+        {
+          "label": "PR · frontend #221",
+          "url": "https://github.com/peakst8-Basecamp/peakst8-frontend/pull/221"
+        }
+      ],
+      "gaps": [
+        {
+          "q": "Is there a product note for this?",
+          "fix": "Arvind drafts one in the product-notes repo."
+        },
+        {
+          "q": "When will the ticket categories go live?",
+          "fix": "Jijin and Arvind post a date for Anand in the festival channel once Jithin has reviewed the PRs."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-21",
+          "who": "anand.bhat",
+          "text": "Asked Jijin how long the ticket categories need to go live.",
+          "link": "yfcudmy9nbn15bhzpsb933hw4c",
+          "flag": null
+        },
+        {
+          "date": "2026-12-21",
+          "who": "arth",
+          "text": "Two PRs up for per-ticket experience limits; asked Jithin to check and deploy, with migration steps and a test list.",
+          "link": "gjjfknbpgtg1pq5ekr1aqszmky",
+          "flag": null,
+          "refs": [
+            {
+              "label": "PR · backend #175",
+              "url": "https://github.com/peakst8-Basecamp/peakst8-backend/pull/175"
+            },
+            {
+              "label": "PR · frontend #221",
+              "url": "https://github.com/peakst8-Basecamp/peakst8-frontend/pull/221"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "who": "arth",
+          "text": "Asked Jijin to coordinate with Jithin and get it live; Jijin agreed.",
+          "link": "kte76ds5s3niu8axo47fjsw85o",
+          "flag": null
+        }
+      ]
+    },
+    {
+      "id": "PS-57",
+      "title": "Festival: peakst8 warm-up at TWC on 17 Jan",
+      "type": "improvement",
+      "workstream": "festival",
+      "owners": [
+        "arth"
+      ],
+      "reviewers": [
+        "aishasayed",
+        "shreyans"
+      ],
+      "stage": "Requested",
+      "target": "2027-01-17",
+      "shipped": null,
+      "product_note": null,
+      "requested": "2026-12-21",
+      "last_activity": "2026-12-21",
+      "status": "on-track",
+      "next": "Arvind, Aisha and Shreyans decide whether to run the warm-up and confirm with TWC before its line-up goes out.",
+      "keywords": [
+        "twc",
+        "warmup",
+        "warm-up"
+      ],
+      "links": [],
+      "gaps": [
+        {
+          "q": "Are we running the warm-up, and can it make TWC's line-up announcement (due 21–22 Dec)?",
+          "fix": "Aisha and Shreyans reply to Arvind in the festival channel with a yes or no and an owner."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-21",
+          "who": "arth",
+          "text": "Suggested a peakst8 warm-up at TWC on the 17th to bring people in; TWC announces its line-up today or tomorrow.",
+          "link": "dfggopff97rhtbaxnp84ma97ey",
           "flag": null
         }
       ]
@@ -6565,6 +6872,11 @@
     "pur7iaxmpfg7bbomqgdkxj56ky": "PS-10",
     "j9xqadej4fg3mckbq7ow3whceo": "PS-16",
     "q3r6yio9mibb8p74u1etirzuwo": "PS-33",
-    "yo55t183ab8omed3xm18k8wd1a": "PS-55"
+    "yo55t183ab8omed3xm18k8wd1a": "PS-55",
+    "6i6ytxspdjgctqk8msgqeut74o": "PS-54",
+    "j1gabsctsjd7fptsk3s6wnxxmo": "PS-42",
+    "j48gquxuefn6tkbr4hjhnfptor": "PS-42",
+    "gjjfknbpgtg1pq5ekr1aqszmky": "PS-56",
+    "dfggopff97rhtbaxnp84ma97ey": "PS-57"
   }
 }
