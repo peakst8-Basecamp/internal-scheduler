@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-22T06:00:23+05:30",
+  "updated": "2026-12-23T00:41:14+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -280,7 +280,7 @@
       "target": "2026-11-26",
       "shipped": "2026-12-18",
       "product_note": "https://docs.google.com/document/d/1qnzkGiLLcJpk15_hM-SJD9obiMcwn9zdTLtc2aWQL_M/edit",
-      "last_activity": "2026-12-18",
+      "last_activity": "2026-12-22",
       "next": "V1 is complete; Shravan posts the Noida packages sold count and converts the Bali, Italy, Hyderabad and Ahmedabad leads.",
       "gaps": [
         {
@@ -548,6 +548,20 @@
           "text": "Watchlist update: Peakst8 Passport V1 (landing page, packages, booking flow) is complete.",
           "link": "5xqzm8kkjjg89bctezuk7br77o",
           "flag": "done"
+        },
+        {
+          "date": "2026-12-22",
+          "who": "arth",
+          "text": "New passport lead for HYROX Noida, from the One8 shakeout house; asked the passport team to reach out with a good offer.",
+          "link": "3f5cpoh1m7gd7gym87fkchyosh",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "shravan",
+          "text": "Will speak with the lead, including on whether they know this is paid.",
+          "link": "pcyk5xwmo3yyfbyhcyrzybsqzh",
+          "flag": null
         }
       ],
       "keywords": [
@@ -1690,16 +1704,16 @@
       "target": "2026-12-28",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/onboarding-clubs/",
-      "last_activity": "2026-12-18",
-      "next": "Every day in the Daily Updates thread, Mahiyar posts three numbers: clubs reached out to, calls scheduled, clubs onboarded. Start with the 10 HTCs that replied to Meghna. Shoumik and Hansel make the app ready to show (V1 checklist).",
+      "last_activity": "2026-12-22",
+      "next": "Mahiyar posts the three numbers (clubs reached, calls scheduled, clubs onboarded) in the Daily Updates thread and replies on how the pitch can be stronger.",
       "gaps": [
         {
           "q": "Club onboarding has been raised 15 times since 9 Nov (in stand-ups, retros and threads), and the pitch deck, WhatsApp note and master lead file are all posted. We still have no numbers: how many clubs were reached, how many calls are booked, how many joined?",
-          "fix": "Mahiyar posts the three numbers every day in the Daily Updates thread, starting 18 Dec."
+          "fix": "Mahiyar posts the three numbers every day in the Daily Updates thread; asked again on 22 Dec."
         },
         {
-          "q": "Which pitch are we using? Changes are being made in chats, so nobody knows what is working.",
-          "fix": "Mahiyar keeps one master pitch doc, versioned V1, V2, and links it here before using a new version."
+          "q": "Which pitch are we using, and how do we make it more exciting for clubs? Arvind found the current one too generic (22 Dec).",
+          "fix": "Mahiyar reworks it from the shared pitch deck and keeps one versioned master (V1, V2), linked here before a new version is used."
         },
         {
           "q": "Is the app ready to show clubs? Discovery is nearly live, but the membership module was built before it was designed.",
@@ -1951,6 +1965,33 @@
           "text": "Stand-up: Shoumik walks Hansel through membership and writes the V1 checklist; the app must be ready before it goes to clubs.",
           "link": "w4zronddqffh7e1d3ktsc9r5hy",
           "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "arth",
+          "text": "The three club onboarding metrics seem deprioritised; asked Mahiyar to bring them back to the forefront and join evening community calls.",
+          "link": "9u3nbr3xa7ytzpgacokbsawcfy",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-22",
+          "who": "arth",
+          "text": "Feedback to Mahiyar: the pitch feels cookie-cutter and not exciting for clubs; asked what can be done better.",
+          "link": "q9g6qysbh3ybmgkxbobktkxuch",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-22",
+          "who": "arth",
+          "text": "Re-shared the clubs pitch deck as the reference.",
+          "link": "cdhpox6ejffubjuot9ezg4n4co",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Pitch deck (artifact)",
+              "url": "https://claude.ai/artifact/XdN7ynQB7jre1v5rUjjZm4"
+            }
+          ]
         }
       ],
       "keywords": [
@@ -2007,8 +2048,8 @@
       "target": "2026-12-24",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/yoska-training-migration/",
-      "last_activity": "2026-12-21",
-      "next": "Rohit tests the new screens end to end with a real coach login and connects workout pairing on the calendar, then takes V1 and V2 live by 24 Dec (Jithin's update said 25 Dec; confirm one date).",
+      "last_activity": "2026-12-22",
+      "next": "Jithin shares test data and reviews the migration changes; Rohit tests end to end with a real coach login, then confirms the 24 Dec go-live or a new date.",
       "links": [
         {
           "label": "Artifact",
@@ -2047,6 +2088,10 @@
         {
           "q": "EJS/legacy, Strava and auth/sync were dropped from the migration scope. Has product signed off on what Yoska users lose?",
           "fix": "Shravan or Arvind confirm the reduced scope in the migration thread, or list what comes back in a later phase."
+        },
+        {
+          "q": "The cross-partner leaderboard/league system and scheduled challenge evaluation are still to be built. Are they part of the 24 Dec go-live?",
+          "fix": "Rohit and Jithin confirm in the Daily Updates thread what goes live on 24 Dec and what moves to a later phase."
         }
       ],
       "timeline": [
@@ -2384,6 +2429,20 @@
           "who": "rohitsharma",
           "text": "Calendar redesigned (monthly + agenda), coaches can enrol athletes in challenges, partner coaches and admin athlete registration added.",
           "link": "e3ndmcauabnjxns4tpu93w8fwa",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "jithinksunil",
+          "text": "Focus today: provide test data for Rohit; review and test the migration changes.",
+          "link": "413b7gpat3rdj8bqcaxw5wxdoa",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "rohitsharma",
+          "text": "Weekly challenges now run on real data; per-challenge standings page and public athlete sign-up built. Evaluation is still manual.",
+          "link": "dpfagj7u63beueoqh67omyb81a",
           "flag": null
         }
       ],
@@ -2723,8 +2782,8 @@
       "target": null,
       "shipped": null,
       "product_note": "https://github.com/peakst8-Basecamp/product-notes/blob/main/embedded-ticketing/USER-EXPERIENCE.md",
-      "last_activity": "2026-12-18",
-      "next": "Go live with Find Your Fit and Cubbon Classic (Nithin): Arvind books the calls; Jithin verifies the analytics script beyond GA4 and GTM, then posts status against the spec.",
+      "last_activity": "2026-12-22",
+      "next": "Jithin finishes the remaining tests on the AI design layer and the SDK update; Arvind takes the Find Your Fit integration forward.",
       "gaps": [
         {
           "q": "The Cubbon embedded ticketing UX was flagged on 10 Dec and is still not fixed. What is the status against the spec?",
@@ -2830,6 +2889,20 @@
           "text": "Done: JS script based analytics for the embedded ticketing module.",
           "link": "1pyzzayayfnezgnw3zzb5q4eho",
           "flag": "done"
+        },
+        {
+          "date": "2026-12-22",
+          "who": "jithinksunil",
+          "text": "Added an AI layer to the embedded ticketing drawer: paste a URL and AI updates the drawer design. A few tests and the SDK update remain.",
+          "link": "413b7gpat3rdj8bqcaxw5wxdoa",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "arth",
+          "text": "Find Your Fit: working on the integration on the app.",
+          "link": "9u3nbr3xa7ytzpgacokbsawcfy",
+          "flag": null
         }
       ],
       "keywords": [
@@ -2872,12 +2945,16 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-16",
-      "next": "Hansel shares the points-and-rewards UX research this week; Arvind closes the Agilitas inventory scope and confirms in-house vs FTW with Jithin.",
+      "last_activity": "2026-12-22",
+      "next": "Arvind posts the outcome of the 22 Dec Agilitas meeting (app onboarding, Cava hour conflict); Hansel shares the points-and-rewards UX research.",
       "gaps": [
         {
           "q": "After the 2 Dec discussion, who builds the commerce layer: FTW, or in-house on the existing one8 layer?",
           "fix": "Arvind confirms the decision with Jithin and Harsha and posts it in the thread."
+        },
+        {
+          "q": "What came out of the 22 Dec Agilitas meeting, and does the Cava hour conflict with it?",
+          "fix": "Arvind posts a short outcome in the Daily Updates thread."
         }
       ],
       "timeline": [
@@ -2959,6 +3036,13 @@
           "who": "arth",
           "text": "Stand-up: Hansel does the points-and-rewards research this week; Arvind takes Agilitas as the first commerce brand.",
           "link": "noex18psd38ppp37qh7btgfgwh",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "arth",
+          "text": "Meeting Agilitas at 12 PM on onboarding in our app, and to check for any conflict with the Cava hour.",
+          "link": "9u3nbr3xa7ytzpgacokbsawcfy",
           "flag": null
         }
       ],
@@ -5206,7 +5290,7 @@
       "target": null,
       "shipped": "2026-12-07",
       "product_note": null,
-      "last_activity": "2026-12-18",
+      "last_activity": "2026-12-22",
       "next": "Mahiyar closes out the remaining overbooked athletes case by case and updates Metabase; Shoumik confirms when all are rescheduled.",
       "keywords": [
         "overbooked",
@@ -5358,6 +5442,20 @@
           "text": "Shoumik has already spoken to most of the athletes from the overbooked slots.",
           "link": "cgcjhwtosfyo8j9twhet97nb3e",
           "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "mahiyar",
+          "text": "Asked Jijin to move one athlete from Freediving Introduction to Joint Control Training (8:00 AM, 30 Jan).",
+          "link": "x3jtmg87u3ya7mjy8epa33gjjh",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "jijin_vj",
+          "text": "Moved the athlete to Joint Control Training; Mahiyar acknowledged.",
+          "link": "kxx4t3g4w7yjbroeu6f91yqg4a",
+          "flag": "done"
         }
       ]
     },
@@ -5669,7 +5767,7 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-21",
+      "last_activity": "2026-12-22",
       "next": "Shreyans shares the remaining activity images and answers the category-filter question; Jijin finishes the V1 changes and confirms in the festival channel what is live.",
       "gaps": [
         {
@@ -5921,6 +6019,13 @@
               "url": "https://peakst8.club/festival2027/"
             }
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "who": "arth",
+          "text": "The festival line-up launch has happened.",
+          "link": "9u3nbr3xa7ytzpgacokbsawcfy",
+          "flag": null
         }
       ]
     },
@@ -6205,14 +6310,14 @@
       "reviewers": [
         "arth"
       ],
-      "stage": "Product review",
+      "stage": "Building",
       "status": "on-track",
       "requested": "2026-12-15",
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-16",
-      "next": "Hansel designs the personalised share card (by experience picked) and sets up share tracking in PostHog; Shoumik builds it into the post-purchase screen.",
+      "last_activity": "2026-12-22",
+      "next": "Hansel posts the PostHog share dashboard link and a dated gameplan, and keeps the interactive GIF card ready.",
       "links": [
         {
           "label": "Reference",
@@ -6223,6 +6328,10 @@
         {
           "q": "Is there a product note for this?",
           "fix": "Hansel drafts one in the product-notes repo."
+        },
+        {
+          "q": "When will the PostHog share dashboard and the shares gameplan (email and WhatsApp nudges) be ready?",
+          "fix": "Hansel posts a date for each in the Daily Updates thread, and what share rate would trigger the new card."
         }
       ],
       "keywords": [
@@ -6272,6 +6381,48 @@
           "who": "arth",
           "text": "Stand-up: Hansel owns festival shares: personalise the share card and track shares in PostHog.",
           "link": "noex18psd38ppp37qh7btgfgwh",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "arth",
+          "text": "Asked for a gameplan to raise festival shares, and for share cards personalised to the experiences picked.",
+          "link": "9u3nbr3xa7ytzpgacokbsawcfy",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "hansel",
+          "text": "Said the personalised share card is already live.",
+          "link": "6rk7fiw8bfgbify45j9b611omr",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "arth",
+          "text": "Card is live with experience names; asked for dates on a per-experience visual, a PostHog share dashboard link and a shares gameplan.",
+          "link": "5195jy1z3bgm5gdg3esoz94u1e",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "arth",
+          "text": "Suggested using the line-up images, e.g. a GIF card (front and back) with both experiences; left the call to Hansel.",
+          "link": "nxrqzdyx3igfjncdoxysi1ffuo",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "hansel",
+          "text": "Last 24 hours: 16 people got tickets, 5 shared (31%). Suggests waiting a bit before changing anything.",
+          "link": "gk7c11o81td78cq6mjthkkj8ph",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "hansel",
+          "text": "Will keep an interactive GIF ready in case shares drop further.",
+          "link": "mt3a91tostggfkwkidjs9nfz5y",
           "flag": null
         }
       ]
@@ -6345,7 +6496,8 @@
       "workstream": "festival",
       "owners": [
         "shoumik",
-        "mahiyar"
+        "mahiyar",
+        "jijin_vj"
       ],
       "reviewers": [
         "arth",
@@ -6357,18 +6509,30 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-18",
-      "next": "Mahiyar moves the overbooked athletes and updates Metabase, updates the event page for Surf and Balance, and readies comms for aqua slacklining bookers to send from next week.",
+      "last_activity": "2026-12-22",
+      "next": "Arvind decides on the blocked 10:30 AM–12:30 PM slots; Anushka updates the slotting sheet; Jijin adds Surf and Balance and Kalaripayattu to the app and removes Military Bootcamp.",
       "links": [
         {
           "label": "Sheet",
           "url": "https://docs.google.com/spreadsheets/d/1QLxyq_ZSas21uhuj6Q52qvNnb-A1rBfr6epWnfAEoZ0/edit?gid=1176692843#gid=1176692843"
+        },
+        {
+          "label": "Sheet · slotting",
+          "url": "https://docs.google.com/spreadsheets/d/1_KgM68mVge_oMopDZRi9GxOZry5Sc3qI8D3ik-nPEeo/edit"
         }
       ],
       "gaps": [
         {
           "q": "What should the per-brand slot tracker show, and is it a sheet export or a page brands can open?",
           "fix": "Anushka and Arvind agree the format in the thread; Shoumik builds it."
+        },
+        {
+          "q": "Should the blocked slots between 10:30 AM and 12:30 PM open for Kalaripayattu (11:00) and Surf and Balance (11:30)?",
+          "fix": "Arvind replies to Anushka and Jijin in the festival channel."
+        },
+        {
+          "q": "Surf and Balance is a different event from aqua slacklining. What happens to the 10 existing aqua slacklining bookings?",
+          "fix": "Anushka and Mahiyar confirm whether those athletes are moved or asked to choose again, before Jijin changes the activity."
         }
       ],
       "keywords": [
@@ -6411,6 +6575,40 @@
               "url": "https://docs.google.com/spreadsheets/d/1QLxyq_ZSas21uhuj6Q52qvNnb-A1rBfr6epWnfAEoZ0/edit?gid=1176692843#gid=1176692843"
             }
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "who": "jijin_vj",
+          "text": "Military Bootcamp, Surf and Balance and Kalaripayattu are on the website but not in the app; asked how to handle each.",
+          "link": "kuofgps7tbgm98fdh7fbis8y8c",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "anushka",
+          "text": "Military Bootcamp is not closed, so remove it; Surf and Balance and Kalari are slotted experiences; Quickset is being closed today.",
+          "link": "oqi71oqkmbbs78kiry7wct3crc",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Sheet · slotting",
+              "url": "https://docs.google.com/spreadsheets/d/1_KgM68mVge_oMopDZRi9GxOZry5Sc3qI8D3ik-nPEeo/edit"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "who": "jijin_vj",
+          "text": "Asked for the Kalaripayattu description, image and venue, slot timings, and if Surf and Balance is aqua slacklining renamed.",
+          "link": "5agqjxxfpbypmef3d9eu85c57h",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "anushka",
+          "text": "Surf and Balance is a new event by the same brand; Kalari is at the beach volleyball court. Asked Arvind about the blocked slots.",
+          "link": "iuf6o4e663fc78mr3i8fgorb9y",
+          "flag": null
         }
       ]
     },
@@ -6693,7 +6891,8 @@
       "workstream": "festival",
       "owners": [
         "jithinksunil",
-        "jijin_vj"
+        "jijin_vj",
+        "shoumik"
       ],
       "reviewers": [
         "arth"
@@ -6703,9 +6902,9 @@
       "shipped": null,
       "product_note": null,
       "requested": "2026-12-21",
-      "last_activity": "2026-12-21",
+      "last_activity": "2026-12-22",
       "status": "on-track",
-      "next": "Jithin and Jijin trim the change to the UI plus an endpoint for the max activity count (no new categories column), deploy and post test results.",
+      "next": "Jijin updates the APIs to validate the new min/max limits, Jithin reviews and deploys; then they post test results for the 1 and 2 experience tickets.",
       "keywords": [
         "experience limit",
         "ticket categories",
@@ -6730,6 +6929,10 @@
         {
           "q": "When will the ticket categories go live?",
           "fix": "Jijin and Arvind post a date for Anand in the festival channel once Jithin has reviewed the PRs."
+        },
+        {
+          "q": "Do PRs #175 and #221 still ship, now that the limits sit in category_activity_form?",
+          "fix": "Jithin and Jijin confirm in the thread which PRs go live, and whether the UI config Arvind asked for is included."
         }
       ],
       "timeline": [
@@ -6775,6 +6978,48 @@
           "who": "jithinksunil",
           "text": "Only a UI change and an endpoint to set the max activity count are needed; no separate column in the categories table.",
           "link": "oydgjxfndtfk3e5xhqrji95ohr"
+        },
+        {
+          "date": "2026-12-22",
+          "who": "jijin_vj",
+          "text": "Asked how to give the two ticket categories different limits (one and two activities), as changing the limit affects both.",
+          "link": "xeed9iqqmtfzfnps9hosp4iafr",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "arth",
+          "text": "Has not added a column; wants this built to scale, with a config on the UI.",
+          "link": "dydejxrj6trwxd6ffpu1bkf1do",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "shoumik",
+          "text": "Advised against duplicate activities, as slot inventory would go out of sync between the two ticket categories.",
+          "link": "nkhmyqc6o38wic8yo1khpf4ccc",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "shoumik",
+          "text": "Suggested adding min/max to the category-activity table and updating the APIs to validate it.",
+          "link": "z4m6o5drdjg338f8gjc6a8pubc",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "jijin_vj",
+          "text": "Added min/max to category_activity_form so each ticket category has its own limit on shared slots; Shoumik agreed.",
+          "link": "qfhpufw1nfrf9jkkufbjnraqfh",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "arth",
+          "text": "Asked Jithin to publish the 1-experience ticket for the festival.",
+          "link": "9u3nbr3xa7ytzpgacokbsawcfy",
+          "flag": null
         }
       ]
     },
@@ -6795,9 +7040,9 @@
       "shipped": null,
       "product_note": null,
       "requested": "2026-12-21",
-      "last_activity": "2026-12-21",
-      "status": "on-track",
-      "next": "Arvind, Aisha and Shreyans decide whether to run the warm-up and confirm with TWC before its line-up goes out.",
+      "last_activity": "2026-12-22",
+      "status": "at-risk",
+      "next": "Arvind posts a short plan for the 17 Jan warm-up (format, owner, TWC confirmation) in the festival channel.",
       "keywords": [
         "twc",
         "warmup",
@@ -6806,8 +7051,8 @@
       "links": [],
       "gaps": [
         {
-          "q": "Are we running the warm-up, and can it make TWC's line-up announcement (due 21–22 Dec)?",
-          "fix": "Aisha and Shreyans reply to Arvind in the festival channel with a yes or no and an owner."
+          "q": "Who is planning the warm-up, and did it make TWC's line-up announcement (due 21–22 Dec)?",
+          "fix": "Arvind confirms in the festival channel whether he takes the plan, and checks the line-up timing with TWC."
         }
       ],
       "timeline": [
@@ -6817,6 +7062,129 @@
           "text": "Suggested a peakst8 warm-up at TWC on the 17th to bring people in; TWC announces its line-up today or tomorrow.",
           "link": "dfggopff97rhtbaxnp84ma97ey",
           "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "sagar",
+          "text": "Asked what the plan is for the 17 Jan warm-up.",
+          "link": "kj16cxbf7jdwzdzfyxgz69goqy",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "shreyans",
+          "text": "Has not had the bandwidth to plan this yet.",
+          "link": "etyewso6n38etg7p6uh34f5gta",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-22",
+          "who": "shreyans",
+          "text": "Asked Arvind to plan it and find a way to execute.",
+          "link": "iob95up45t8pujzsatubod1ome",
+          "flag": null
+        },
+        {
+          "date": "2026-12-22",
+          "who": "arth",
+          "text": "Creating something for the festival on 17 Jan, noted alongside Find Your Fit.",
+          "link": "9u3nbr3xa7ytzpgacokbsawcfy",
+          "flag": null
+        }
+      ]
+    },
+    {
+      "id": "PS-58",
+      "title": "Cubbon Classic: AI-first email + push notification blasts to help organisers engage their users",
+      "type": "feature",
+      "workstream": "clubs",
+      "owners": [
+        "jithinksunil",
+        "rohitsharma"
+      ],
+      "reviewers": [
+        "arth"
+      ],
+      "stage": "Requested",
+      "target": null,
+      "shipped": null,
+      "product_note": null,
+      "requested": "2026-12-22",
+      "last_activity": "2026-12-22",
+      "status": "on-track",
+      "next": "Jithin and Rohit reply with an approach and a date for the email and push blast tool.",
+      "keywords": [
+        "cubbon blast",
+        "push notification",
+        "notification blast",
+        "engage users"
+      ],
+      "links": [],
+      "gaps": [
+        {
+          "q": "Is there a product note for this?",
+          "fix": "Jithin drafts one in the product-notes repo."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "who": "arth",
+          "text": "Cubbon Classic onboarding call done; they need a lot of hand-holding to engage users. Asked for email + push blasts, AI first.",
+          "link": "9u3nbr3xa7ytzpgacokbsawcfy",
+          "flag": null
+        }
+      ]
+    },
+    {
+      "id": "PS-59",
+      "title": "Festival short links (ps8.club/festival/…) not working: check every link with a script",
+      "type": "bug",
+      "workstream": "festival",
+      "owners": [
+        "jijin_vj"
+      ],
+      "reviewers": [
+        "arth"
+      ],
+      "stage": "Requested",
+      "target": null,
+      "shipped": null,
+      "product_note": null,
+      "requested": "2026-12-22",
+      "last_activity": "2026-12-22",
+      "status": "on-track",
+      "next": "Jijin runs a script over all the links in the sheet, posts which ones fail, and fixes them.",
+      "keywords": [
+        "short links",
+        "ps8.club/festival",
+        "broken links"
+      ],
+      "links": [
+        {
+          "label": "Sheet · short links",
+          "url": "https://docs.google.com/spreadsheets/d/1qZi-6NOTyrnVCftuGZI7yYPKCoRwuXkY-p9qlfDOt-0/edit?gid=584674306#gid=584674306"
+        }
+      ],
+      "gaps": [
+        {
+          "q": "How many of the festival short links are broken, and what is the cause?",
+          "fix": "Jijin replies in the thread with the working and failing links."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "who": "arth",
+          "text": "Two festival short links are not working; asked Jijin to check all links in the sheet with a script and list which fail.",
+          "link": "qcy8jii9r3f6u894cmdzxrtayo",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Sheet · short links",
+              "url": "https://docs.google.com/spreadsheets/d/1qZi-6NOTyrnVCftuGZI7yYPKCoRwuXkY-p9qlfDOt-0/edit?gid=584674306#gid=584674306"
+            }
+          ]
         }
       ]
     }
@@ -6889,6 +7257,10 @@
     "j1gabsctsjd7fptsk3s6wnxxmo": "PS-42",
     "j48gquxuefn6tkbr4hjhnfptor": "PS-42",
     "gjjfknbpgtg1pq5ekr1aqszmky": "PS-56",
-    "dfggopff97rhtbaxnp84ma97ey": "PS-57"
+    "dfggopff97rhtbaxnp84ma97ey": "PS-57",
+    "kuofgps7tbgm98fdh7fbis8y8c": "PS-49",
+    "x3jtmg87u3ya7mjy8epa33gjjh": "PS-35",
+    "qcy8jii9r3f6u894cmdzxrtayo": "PS-59",
+    "3f5cpoh1m7gd7gym87fkchyosh": "PS-01"
   }
 }
