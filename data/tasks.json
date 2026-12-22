@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-21T21:16:35+05:30",
+  "updated": "2026-12-22T06:00:23+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -6705,7 +6705,7 @@
       "requested": "2026-12-21",
       "last_activity": "2026-12-21",
       "status": "on-track",
-      "next": "Jithin reviews both PRs, runs the migration, deploys backend then frontend with Jijin, and posts the test results.",
+      "next": "Jithin and Jijin trim the change to the UI plus an endpoint for the max activity count (no new categories column), deploy and post test results.",
       "keywords": [
         "experience limit",
         "ticket categories",
@@ -6763,6 +6763,18 @@
           "text": "Asked Jijin to coordinate with Jithin and get it live; Jijin agreed.",
           "link": "kte76ds5s3niu8axo47fjsw85o",
           "flag": null
+        },
+        {
+          "date": "2026-12-21",
+          "who": "jithinksunil",
+          "text": "Review: the per-ticket limit is already handled from the database.",
+          "link": "7cyq6kj85ir3d8ec6ayen8wpkc"
+        },
+        {
+          "date": "2026-12-21",
+          "who": "jithinksunil",
+          "text": "Only a UI change and an endpoint to set the max activity count are needed; no separate column in the categories table.",
+          "link": "oydgjxfndtfk3e5xhqrji95ohr"
         }
       ]
     },
