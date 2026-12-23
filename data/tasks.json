@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-23T00:41:14+05:30",
+  "updated": "2026-12-23T06:00:26+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -7152,9 +7152,9 @@
       "shipped": null,
       "product_note": null,
       "requested": "2026-12-22",
-      "last_activity": "2026-12-22",
-      "status": "on-track",
-      "next": "Jijin runs a script over all the links in the sheet, posts which ones fail, and fixes them.",
+      "last_activity": "2026-12-23",
+      "status": "at-risk",
+      "next": "Jijin replies to Arvind's follow-up: runs a script over all the links in the sheet, posts which ones fail, and fixes them.",
       "keywords": [
         "short links",
         "ps8.club/festival",
@@ -7185,6 +7185,13 @@
               "url": "https://docs.google.com/spreadsheets/d/1qZi-6NOTyrnVCftuGZI7yYPKCoRwuXkY-p9qlfDOt-0/edit?gid=584674306#gid=584674306"
             }
           ]
+        },
+        {
+          "date": "2026-12-23",
+          "who": "arth",
+          "text": "Followed up with Jijin: no reply yet on the link check.",
+          "link": "hqdbazy1a3ff9yksfmh1drd7br",
+          "flag": "gap"
         }
       ]
     }
