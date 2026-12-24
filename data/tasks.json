@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-23T06:00:26+05:30",
+  "updated": "2026-12-24T06:00:24+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -2042,14 +2042,14 @@
         "shravan",
         "arth"
       ],
-      "stage": "Building",
-      "status": "at-risk",
+      "stage": "Testing",
+      "status": "on-track",
       "requested": "2026-11-09",
       "target": "2026-12-24",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/yoska-training-migration/",
-      "last_activity": "2026-12-22",
-      "next": "Jithin shares test data and reviews the migration changes; Rohit tests end to end with a real coach login, then confirms the 24 Dec go-live or a new date.",
+      "last_activity": "2026-12-23",
+      "next": "Rohit tests the chat feature, then confirms the 24 Dec go-live or a new date with Jithin.",
       "links": [
         {
           "label": "Artifact",
@@ -2070,7 +2070,7 @@
           "fix": "Rohit posts the remaining items with a date each in the Daily Updates thread, and flags the day anything slips."
         },
         {
-          "q": "On 18 Dec, Organizations, Calendar and Workouts ran on placeholder data. On 21 Dec the new screens still needed an end-to-end test with a real coach login, workout pairing was not connected, and a screen to create challenges was not mentioned. Can this be live and tested by 24 Dec?",
+          "q": "End-to-end testing of the user flow is done and workout matching is merged (23 Dec), but chat is untested and a screen to create challenges was not mentioned. Can this be live by 24 Dec?",
           "fix": "Rohit and Jithin confirm, or name what moves to January."
         },
         {
@@ -2444,6 +2444,12 @@
           "text": "Weekly challenges now run on real data; per-challenge standings page and public athlete sign-up built. Evaluation is still manual.",
           "link": "dpfagj7u63beueoqh67omyb81a",
           "flag": null
+        },
+        {
+          "date": "2026-12-23",
+          "who": "rohitsharma",
+          "text": "End-to-end test of the full platform user flow done; HealthKit/Health Connect sync merged with planned-workout matching. Chat to test next.",
+          "link": "btdoa1k59jft9fpwsw3hc7ie6c"
         }
       ],
       "keywords": [
@@ -5767,9 +5773,13 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-22",
-      "next": "Shreyans shares the remaining activity images and answers the category-filter question; Jijin finishes the V1 changes and confirms in the festival channel what is live.",
+      "last_activity": "2026-12-23",
+      "next": "Arvind and Jijin make Book Tickets go straight to the booking flow and remove the duplicate pages; Hansel moves shareable cards to the festival fonts.",
       "gaps": [
+        {
+          "q": "Book Tickets leads to another info page, then Register, then the event page again. When will it go straight to booking?",
+          "fix": "Arvind and Jijin streamline the flow (points 2 and 3) and confirm in the festival channel when it is live."
+        },
         {
           "q": "Is there a product note for this?",
           "fix": "Arvind drafts one in the product-notes repo."
@@ -6026,6 +6036,44 @@
           "text": "The festival line-up launch has happened.",
           "link": "9u3nbr3xa7ytzpgacokbsawcfy",
           "flag": null
+        },
+        {
+          "date": "2026-12-23",
+          "who": "hansel",
+          "text": "Festival page UX feedback: fonts differ from Outfit/Bricolage, duplicate info across pages, Book Tickets vs Register CTA flow is confusing.",
+          "link": "ezshnk4p63nkzn9wrnuzqn1asr",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "arth",
+          "text": "Asked Shreyans to look at points 1, 2 and 5, and Jijin to fix points 3 and 4.",
+          "link": "ui97tnqp93yx5fjomsuie4xsuh"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "jijin_vj",
+          "text": "Points 3 and 4 of the UX feedback fixed.",
+          "link": "rzeesw6yk3fk3xjtanpa7tzkso",
+          "flag": "done"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "shreyans",
+          "text": "Festival follows its own branding, deck available; open to a single-page proposal; CTA colours to follow festival branding (Arvind).",
+          "link": "81ttwb5ojffttyduxcc546ddwr"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "hansel",
+          "text": "Will switch shareable card fonts to Anton and Boldonse; Book Tickets from the marketing page should go straight to booking.",
+          "link": "wzs9tkys63bxxn16fh9xrexq8e"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "shreyans",
+          "text": "Arvind and Jijin to fix points 2 and 3; Hansel to go ahead with the font change.",
+          "link": "xb6tb8ur4fd75bw74orxtz99me"
         }
       ]
     },
@@ -6504,13 +6552,13 @@
         "anushka"
       ],
       "stage": "Building",
-      "status": "on-track",
+      "status": "at-risk",
       "requested": "2026-12-16",
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-22",
-      "next": "Arvind decides on the blocked 10:30 AM–12:30 PM slots; Anushka updates the slotting sheet; Jijin adds Surf and Balance and Kalaripayattu to the app and removes Military Bootcamp.",
+      "last_activity": "2026-12-23",
+      "next": "Anushka adds Quickset's slot timings to the sheet and Arvind decides on the blocked slots; Jijin then adds them to the app.",
       "links": [
         {
           "label": "Sheet",
@@ -6529,6 +6577,10 @@
         {
           "q": "Should the blocked slots between 10:30 AM and 12:30 PM open for Kalaripayattu (11:00) and Surf and Balance (11:30)?",
           "fix": "Arvind replies to Anushka and Jijin in the festival channel."
+        },
+        {
+          "q": "Quickset's slot timings and details are still missing from the slotting sheet. When will they be added?",
+          "fix": "Anushka updates the sheet so Jijin can add Quickset to the app."
         },
         {
           "q": "Surf and Balance is a different event from aqua slacklining. What happens to the 10 existing aqua slacklining bookings?",
@@ -6609,6 +6661,19 @@
           "text": "Surf and Balance is a new event by the same brand; Kalari is at the beach volleyball court. Asked Arvind about the blocked slots.",
           "link": "iuf6o4e663fc78mr3i8fgorb9y",
           "flag": null
+        },
+        {
+          "date": "2026-12-23",
+          "who": "jijin_vj",
+          "text": "Sheet not updated yet: Quickset slot timings missing. Followed up with Arvind on opening the blocked 10:30 AM–12:30 PM slots.",
+          "link": "x38nescjh7yrxcwxwa4m1zzr9r",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "anushka",
+          "text": "Told Jijin they had already discussed this directly.",
+          "link": "fd9ifwqjcjbi7kw6xpe3rzd3mr"
         }
       ]
     },
@@ -6670,13 +6735,13 @@
         "arth"
       ],
       "stage": "Requested",
-      "status": "at-risk",
+      "status": "on-track",
       "requested": "2026-12-16",
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-18",
-      "next": "Jithin finds why the app review is blocked and gets it live on the App Store; Hansel and Jijin start the single Project 3 feedback log.",
+      "last_activity": "2026-12-23",
+      "next": "Hansel finishes the Discover screen UI for a phased release to Project 3 athletes and adds persona entry points per Shravan's feedback.",
       "gaps": [
         {
           "q": "Project 3 discussion is spread across the PUMA P3 channel, Daily Updates and DMs. Where is the single record of what is being built and why?",
@@ -6736,6 +6801,36 @@
           "who": "jithinksunil",
           "text": "Focus today: understand why the app review is blocked and take the needed actions to go live on the App Store.",
           "link": "1pyzzayayfnezgnw3zzb5q4eho"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "shravan",
+          "text": "Prototype covers the happy flow; design entry points for 3 personas (never raced, getting started, repeat racer), AI training, no jargon.",
+          "link": "jei3y6gbutnt7qzx9pxwrtejke"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "shravan",
+          "text": "Make today's goal the highlight instead of book a call.",
+          "link": "goywbidq67yc7mzqxow8ra9rfo"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "hansel",
+          "text": "Shared another page of the Project 3 athlete prototype.",
+          "link": "mbds8hrgpfdyxn17d7ngii37ec",
+          "refs": [
+            {
+              "label": "Artifact",
+              "url": "https://claude.ai/artifact/T5FJet2RfLRKMWRZ6QryXJ#page-93bae87ef281"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "who": "hansel",
+          "text": "Proposed releasing in phases to test with Project 3 athletes; working on the final Discover screen UI to ship and get feedback.",
+          "link": "tjmqgdkh6jyn8ezik57hrmxx6c"
         }
       ],
       "keywords": [
@@ -6751,6 +6846,10 @@
         {
           "label": "Prototype (Hansel)",
           "url": "https://claude.ai/artifact/T5FJet2RfLRKMWRZ6QryXJ"
+        },
+        {
+          "label": "Artifact",
+          "url": "https://claude.ai/artifact/T5FJet2RfLRKMWRZ6QryXJ#page-93bae87ef281"
         }
       ]
     },
@@ -7147,14 +7246,14 @@
       "reviewers": [
         "arth"
       ],
-      "stage": "Requested",
+      "stage": "Building",
       "target": null,
       "shipped": null,
       "product_note": null,
       "requested": "2026-12-22",
       "last_activity": "2026-12-23",
-      "status": "at-risk",
-      "next": "Jijin replies to Arvind's follow-up: runs a script over all the links in the sheet, posts which ones fail, and fixes them.",
+      "status": "on-track",
+      "next": "Arvind checks the six fixed links; Jijin posts why the missing coupons were never flagged and whether coupon lead IDs should map per event.",
       "keywords": [
         "short links",
         "ps8.club/festival",
@@ -7168,8 +7267,8 @@
       ],
       "gaps": [
         {
-          "q": "How many of the festival short links are broken, and what is the cause?",
-          "fix": "Jijin replies in the thread with the working and failing links."
+          "q": "Why were six festival coupons missing without any error being flagged when they were created and added to the sheet?",
+          "fix": "Jijin and Shoumik post the cause in the thread and agree with Arvind whether coupon lead IDs should be mapped per event."
         }
       ],
       "timeline": [
@@ -7192,6 +7291,221 @@
           "text": "Followed up with Jijin: no reply yet on the link check.",
           "link": "hqdbazy1a3ff9yksfmh1drd7br",
           "flag": "gap"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "jijin_vj",
+          "text": "Checked the sheet codes against the DB: six festival coupon codes (incl. Anushka's and Arvind's) are missing.",
+          "link": "wfw9gpisttnpigckum8jeguumc"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "jijin_vj",
+          "text": "Asked Arvind whether to create the six missing coupons in the event now.",
+          "link": "pcy3q6wmzbdcd8njtn8uyq8n4c"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "arth",
+          "text": "Asked why the coupons were missing.",
+          "link": "ywxfyz6hfbgd3mf1gnb7ggw74e"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "jijin_vj",
+          "text": "These emails were already used as coupon lead IDs in the peakst8 festival event.",
+          "link": "doddyen6hbgdmysgegbamzrkrh"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "arth",
+          "text": "Asked why the error did not get flagged.",
+          "link": "7aakw5rp7bg3i8akih9mf3neqy"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "arth",
+          "text": "Codes were created and added to the sheet, yet the error was never flagged: asked why.",
+          "link": "y4ffckgi43fq3yikfn3juco5mh",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "jijin_vj",
+          "text": "Not sure why Shoumik created the coupons initially.",
+          "link": "hfzu8jnk8ibrbmxtixoswuabgy"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "arth",
+          "text": "Coupons should ideally show up under the Manage Experiences tab.",
+          "link": "yrieff4qrbf33gsmzdzkrg355e"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "jijin_vj",
+          "text": "Manage Experiences already shows the coupons.",
+          "link": "tpfqybga8jfgzyuznbteuzuexr"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "jijin_vj",
+          "text": "Checking individual coupons showed these emails were already used as lead IDs.",
+          "link": "1b18w4b4w3gsxcjsqe58ftrj3a"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "arth",
+          "text": "The mapping spans multiple events; asked whether it should be at the event level.",
+          "link": "9ajxhr5quj8axpmkip6tx1saec"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "jijin_vj",
+          "text": "These are Jithin's festival event coupons.",
+          "link": "11r7q85r6irhucjghpwxq6o7dy"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "jijin_vj",
+          "text": "All 6 festival links are available now.",
+          "link": "jq3j9zc843fi3gorngxfjqd1sa",
+          "flag": "done"
+        }
+      ]
+    },
+    {
+      "id": "PS-60",
+      "title": "Festival: facilitator + FITTR discount codes, Metabase tracker links and social short links",
+      "type": "feature",
+      "workstream": "festival",
+      "owners": [
+        "jijin_vj"
+      ],
+      "reviewers": [
+        "shravan"
+      ],
+      "stage": "Building",
+      "status": "at-risk",
+      "requested": "2026-12-23",
+      "target": null,
+      "shipped": null,
+      "product_note": null,
+      "last_activity": "2026-12-23",
+      "next": "Anushka verifies the facilitator list; Jijin then creates the codes and Metabase tracker links and fills the one sheet, testing each link logged out.",
+      "keywords": [
+        "discount codes",
+        "facilitator codes",
+        "tracker links",
+        "metabase tracker",
+        "fittr coach codes",
+        "social short links"
+      ],
+      "links": [
+        {
+          "label": "Sheet",
+          "url": "https://docs.google.com/spreadsheets/d/1A7C039xU9cX7GZkfGNdR73HPAhAvD7sfALaVxYff3iY/edit?gid=0#gid=0"
+        },
+        {
+          "label": "Artifact",
+          "url": "https://claude.ai/artifact/Tj3FhmcEtCmqKMYtQu4wnT#fittr"
+        },
+        {
+          "label": "Link",
+          "url": "https://ps8.in/festival_twitter"
+        }
+      ],
+      "gaps": [
+        {
+          "q": "Is there a product note for this?",
+          "fix": "Jijin drafts one in the product-notes repo."
+        },
+        {
+          "q": "The codes, tracker links and sheet were asked for by Wed 23 Dec. When will they be ready?",
+          "fix": "Jijin posts a ready date in the thread once Anushka confirms the facilitator list."
+        },
+        {
+          "q": "Does Book Tickets from the Instagram short link still count as Instagram in Insights, and is the Instagram link name correct?",
+          "fix": "Jijin checks the attribution and the link spelling, and points it straight to the event page if attribution fails."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-23",
+          "who": "arth",
+          "text": "Asked Jijin for 30% facilitator codes, FITTR buyer + coach codes (expire 27 Jan), Metabase tracker links per facilitator, all in one sheet.",
+          "link": "pjsjjopy8brimr4ormk5j43n1a",
+          "refs": [
+            {
+              "label": "Sheet",
+              "url": "https://docs.google.com/spreadsheets/d/1_KgM68mVge_oMopDZRi9GxOZry5Sc3qI8D3ik-nPEeo/edit"
+            },
+            {
+              "label": "Artifact",
+              "url": "https://claude.ai/artifact/Tj3FhmcEtCmqKMYtQu4wnT#fittr"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "who": "arth",
+          "text": "Also asked for Instagram, LinkedIn and Twitter bio short links to the festival page with UTMs; check Insights attribution.",
+          "link": "szxmk6c9hfgctdxfi1nd1shzta",
+          "refs": [
+            {
+              "label": "Link",
+              "url": "https://peakst8.club/festival2027/"
+            },
+            {
+              "label": "Link",
+              "url": "https://app.peakst8.club/event/peakst8-festival"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "who": "jijin_vj",
+          "text": "Asked whether to create the short links in Dub.co or in our app.",
+          "link": "xokfdg8c93dezeopw7ug35jbje"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "arth",
+          "text": "Decision: create the short links in our app.",
+          "link": "u3r9i5e7sbbb8xngzzfockzhzo"
+        },
+        {
+          "date": "2026-12-23",
+          "who": "jijin_vj",
+          "text": "Created the Instagram, LinkedIn and Twitter short links.",
+          "link": "rkggw3nga78p7fmzzah5sbubea",
+          "flag": "done",
+          "refs": [
+            {
+              "label": "Link",
+              "url": "https://ps8.in/festiva_linstagram"
+            },
+            {
+              "label": "Link",
+              "url": "https://ps8.in/festival_linkedin"
+            },
+            {
+              "label": "Link",
+              "url": "https://ps8.in/festival_twitter"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "who": "jijin_vj",
+          "text": "Shared the facilitator list sheet and asked Anushka to verify it.",
+          "link": "xaqc4i159tdd3x196qmkyh54ro",
+          "refs": [
+            {
+              "label": "Sheet",
+              "url": "https://docs.google.com/spreadsheets/d/1A7C039xU9cX7GZkfGNdR73HPAhAvD7sfALaVxYff3iY/edit?gid=0#gid=0"
+            }
+          ]
         }
       ]
     }
@@ -7268,6 +7582,10 @@
     "kuofgps7tbgm98fdh7fbis8y8c": "PS-49",
     "x3jtmg87u3ya7mjy8epa33gjjh": "PS-35",
     "qcy8jii9r3f6u894cmdzxrtayo": "PS-59",
-    "3f5cpoh1m7gd7gym87fkchyosh": "PS-01"
+    "3f5cpoh1m7gd7gym87fkchyosh": "PS-01",
+    "43pdz7pjx38ojg6negkgiri34y": "PS-11",
+    "ezshnk4p63nkzn9wrnuzqn1asr": "PS-42",
+    "s1h7k6a367dhzn7smqg7ufym8r": "PS-51",
+    "pjsjjopy8brimr4ormk5j43n1a": "PS-60"
   }
 }
