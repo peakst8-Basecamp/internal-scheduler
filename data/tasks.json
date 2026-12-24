@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-24T06:00:24+05:30",
+  "updated": "2026-12-24T21:05:00+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -1704,12 +1704,12 @@
       "target": "2026-12-28",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/onboarding-clubs/",
-      "last_activity": "2026-12-22",
-      "next": "Mahiyar posts the three numbers (clubs reached, calls scheduled, clubs onboarded) in the Daily Updates thread and replies on how the pitch can be stronger.",
+      "last_activity": "2026-12-24",
+      "next": "Mahiyar books calls with the 10 HTCs that replied and posts the three daily numbers in the Daily Updates thread.",
       "gaps": [
         {
-          "q": "Club onboarding has been raised 15 times since 9 Nov (in stand-ups, retros and threads), and the pitch deck, WhatsApp note and master lead file are all posted. We still have no numbers: how many clubs were reached, how many calls are booked, how many joined?",
-          "fix": "Mahiyar posts the three numbers every day in the Daily Updates thread; asked again on 22 Dec."
+          "q": "We still have no numbers for club onboarding: how many clubs were reached, how many calls are booked, how many joined?",
+          "fix": "Mahiyar posts the three numbers every day in the Daily Updates thread, starting with the 10 HTCs that replied; asked again on 24 Dec."
         },
         {
           "q": "Which pitch are we using, and how do we make it more exciting for clubs? Arvind found the current one too generic (22 Dec).",
@@ -1718,6 +1718,10 @@
         {
           "q": "Is the app ready to show clubs? Discovery is nearly live, but the membership module was built before it was designed.",
           "fix": "Shoumik walks Hansel through membership and posts the V1 checklist (discovery, club profiles, events, member management); V2 is the social layer and memberships."
+        },
+        {
+          "q": "What can we offer clubs as a reason to join, such as visibility on the HYROX India and peakst8 India pages?",
+          "fix": "Mahiyar and Meghna agree the offer and how a club gets featured, and post it in Team Platform."
         }
       ],
       "timeline": [
@@ -1992,6 +1996,13 @@
               "url": "https://claude.ai/artifact/XdN7ynQB7jre1v5rUjjZm4"
             }
           ]
+        },
+        {
+          "date": "2026-12-24",
+          "who": "arth",
+          "text": "Asked Mahiyar for three numbers daily, evening community calls with minutes, and calls with the 10 HTCs that already replied.",
+          "link": "xp9ftpzou3gpfcz6y9eu15dcxy",
+          "flag": null
         }
       ],
       "keywords": [
@@ -2043,13 +2054,13 @@
         "arth"
       ],
       "stage": "Testing",
-      "status": "on-track",
+      "status": "at-risk",
       "requested": "2026-11-09",
       "target": "2026-12-24",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/yoska-training-migration/",
-      "last_activity": "2026-12-23",
-      "next": "Rohit tests the chat feature, then confirms the 24 Dec go-live or a new date with Jithin.",
+      "last_activity": "2026-12-24",
+      "next": "Rohit tests end to end with real accounts and posts a demo date; Jithin confirms whether 1 Jan holds for Cubbon.",
       "links": [
         {
           "label": "Artifact",
@@ -2070,16 +2081,16 @@
           "fix": "Rohit posts the remaining items with a date each in the Daily Updates thread, and flags the day anything slips."
         },
         {
-          "q": "End-to-end testing of the user flow is done and workout matching is merged (23 Dec), but chat is untested and a screen to create challenges was not mentioned. Can this be live by 24 Dec?",
-          "fix": "Rohit and Jithin confirm, or name what moves to January."
+          "q": "Chat is now built, but testing with real accounts is still ahead and no go-live was posted for 24 Dec. What is the new date?",
+          "fix": "Rohit posts the go-live date in the Daily Updates thread once the real-account tests are planned."
         },
         {
           "q": "Existing Yoska users stay on Yoska (16 Dec). Rohit is still importing coaches, programmes and workouts so plans don't have to be rebuilt. Templates only, with no athlete data?",
           "fix": "Arvind and Shravan confirm in the Daily Updates thread."
         },
         {
-          "q": "Is there one end-to-end plan for Cubbon on the peakst8 backend (registration, Health sync, challenges, leaderboards, organiser admin), with owners and dates?",
-          "fix": "Jithin posts it as a GitHub link."
+          "q": "Cubbon needs the training module and leaderboard live on 1 Jan. Does the migration put that date at risk?",
+          "fix": "Jithin and Rohit reply in the Daily Updates thread with a dated plan for Cubbon."
         },
         {
           "q": "Is the Yoska Coach Deck migration in the current scope, and does it move to the peakst8 design system or keep its structure?",
@@ -2092,6 +2103,10 @@
         {
           "q": "The cross-partner leaderboard/league system and scheduled challenge evaluation are still to be built. Are they part of the 24 Dec go-live?",
           "fix": "Rohit and Jithin confirm in the Daily Updates thread what goes live on 24 Dec and what moves to a later phase."
+        },
+        {
+          "q": "Can a non-technical coach like Nithin set up a training block, leaderboard and gamification alone?",
+          "fix": "Rohit adds ready-made templates and shares a dated demo of a coach going from zero to a live block."
         }
       ],
       "timeline": [
@@ -2450,6 +2465,20 @@
           "who": "rohitsharma",
           "text": "End-to-end test of the full platform user flow done; HealthKit/Health Connect sync merged with planned-workout matching. Chat to test next.",
           "link": "btdoa1k59jft9fpwsw3hc7ie6c"
+        },
+        {
+          "date": "2026-12-24",
+          "who": "rohitsharma",
+          "text": "Built athlete login and screens, chat, calendar progress, leaderboard, AI coach assistant and push notifications. No blockers.",
+          "link": "79xqkpeewpfnzyu3mjdtd3n3yr",
+          "flag": null
+        },
+        {
+          "date": "2026-12-24",
+          "who": "arth",
+          "text": "Cubbon must be live on 1 Jan with training and leaderboard; asked Jithin to say today if the migration puts that at risk.",
+          "link": "xp9ftpzou3gpfcz6y9eu15dcxy",
+          "flag": null
         }
       ],
       "keywords": [
@@ -3309,8 +3338,8 @@
       "target": "2026-12-18",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/onboarding-clubs/",
-      "last_activity": "2026-12-18",
-      "next": "Jijin finishes Hansel's remaining Discover changes; Shoumik posts the production link (target 18 Dec).",
+      "last_activity": "2026-12-24",
+      "next": "Jithin and Hansel release the web Discover page from staging and post the production link or a firm date.",
       "keywords": [
         "training discovery",
         "training sessions",
@@ -3341,7 +3370,7 @@
       ],
       "gaps": [
         {
-          "q": "Is Discover built in the app, or mobile web first? And can clubs create their own training plans?",
+          "q": "Can clubs create their own training plans?",
           "fix": "Arvind answers Hansel in the Discover thread so the design effort is scoped."
         },
         {
@@ -3349,8 +3378,8 @@
           "fix": "Hansel and Shoumik agree the v1 scope with Arvind in the Discover thread."
         },
         {
-          "q": "Discover was due to ship on 15 Dec evening. Is it live, and where is the link?",
-          "fix": "Shoumik posts the production link or a new date in the Daily Updates thread."
+          "q": "The web Discover revamp is complete on staging. When does it go to production?",
+          "fix": "Jithin and Hansel post the production link or a firm date in the Daily Updates thread."
         }
       ],
       "timeline": [
@@ -3681,6 +3710,20 @@
               "url": "https://claude.ai/artifact/BSAoejJwuh536gp2WezsR9#7a03ea79-b5dc"
             }
           ]
+        },
+        {
+          "date": "2026-12-24",
+          "who": "arth",
+          "text": "Discover missed 15 and 18 Dec. Phase 1 is the new page only; asked for a production link or firm date, then a 50-athlete test.",
+          "link": "xp9ftpzou3gpfcz6y9eu15dcxy",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-24",
+          "who": "hansel",
+          "text": "The web Discover revamp, including Venues, is complete on staging and awaits production release. The app work is separate.",
+          "link": "941jtzxyq7f5jymetpyi3pxpho",
+          "flag": null
         }
       ]
     },
@@ -5129,8 +5172,8 @@
       "target": "2026-12-18",
       "shipped": null,
       "product_note": "https://claude.ai/artifact/Wc2tXuPEyDZJDzaibDiWnS",
-      "last_activity": "2026-12-17",
-      "next": "Team reviews the note and locks the format by Fri 18 Dec; Mahiyar gets Uprun's deck and references; Meghna and Raghav check sponsor contributions.",
+      "last_activity": "2026-12-24",
+      "next": "Arvind prepares the Noida pitch deck; the team confirms the date, format and lead recovery partner.",
       "keywords": [
         "recovery ip",
         "after party",
@@ -5276,6 +5319,13 @@
           "text": "Confirmed they have; asked them to share videos and reels from past events.",
           "link": "u89it9r7d3bq5f4kkjuro77fpa",
           "flag": null
+        },
+        {
+          "date": "2026-12-24",
+          "who": "arth",
+          "text": "Listed the pitch deck for the Noida event among his next pieces of work.",
+          "link": "xp9ftpzou3gpfcz6y9eu15dcxy",
+          "flag": null
         }
       ]
     },
@@ -5296,8 +5346,8 @@
       "target": null,
       "shipped": "2026-12-07",
       "product_note": null,
-      "last_activity": "2026-12-22",
-      "next": "Mahiyar closes out the remaining overbooked athletes case by case and updates Metabase; Shoumik confirms when all are rescheduled.",
+      "last_activity": "2026-12-24",
+      "next": "Jithin or Shoumik moves the athlete to Sculpt Pilates (3:30 PM) while Jijin is on leave, then confirms to Mahiyar.",
       "keywords": [
         "overbooked",
         "overbooking",
@@ -5319,6 +5369,10 @@
         {
           "q": "Have all affected athletes been moved to another activity or slot?",
           "fix": "Shoumik confirms in the festival channel once each affected athlete is rescheduled."
+        },
+        {
+          "q": "Who moves the athlete Mahiyar asked about on 24 Dec while Jijin is on leave?",
+          "fix": "Jithin or Shoumik makes the change, or Jijin picks it up when back, and confirms in the thread."
         }
       ],
       "timeline": [
@@ -5462,6 +5516,20 @@
           "text": "Moved the athlete to Joint Control Training; Mahiyar acknowledged.",
           "link": "kxx4t3g4w7yjbroeu6f91yqg4a",
           "flag": "done"
+        },
+        {
+          "date": "2026-12-24",
+          "who": "mahiyar",
+          "text": "Asked Jijin to move one athlete from Freediving Introduction to Sculpt Pilates at 3:30 PM.",
+          "link": "1osb7hmn4fbppgaaz9aqctqe4y",
+          "flag": null
+        },
+        {
+          "date": "2026-12-24",
+          "who": "jijin_vj",
+          "text": "On leave today, so the move is still open.",
+          "link": "mocue3sop7817dr3g4zhn4waxc",
+          "flag": "gap"
         }
       ]
     },
@@ -5773,8 +5841,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-23",
-      "next": "Arvind and Jijin make Book Tickets go straight to the booking flow and remove the duplicate pages; Hansel moves shareable cards to the festival fonts.",
+      "last_activity": "2026-12-24",
+      "next": "Jithin and Jijin make Book Tickets go straight to booking and match the CTA colours; Hansel updates the shareable card fonts.",
       "gaps": [
         {
           "q": "Book Tickets leads to another info page, then Register, then the event page again. When will it go straight to booking?",
@@ -6074,6 +6142,13 @@
           "who": "shreyans",
           "text": "Arvind and Jijin to fix points 2 and 3; Hansel to go ahead with the font change.",
           "link": "xb6tb8ur4fd75bw74orxtz99me"
+        },
+        {
+          "date": "2026-12-24",
+          "who": "arth",
+          "text": "Asked Jithin and Jijin to take Book Tickets straight to booking and match CTA colours to the festival branding.",
+          "link": "xp9ftpzou3gpfcz6y9eu15dcxy",
+          "flag": null
         }
       ]
     },
@@ -6557,8 +6632,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-23",
-      "next": "Anushka adds Quickset's slot timings to the sheet and Arvind decides on the blocked slots; Jijin then adds them to the app.",
+      "last_activity": "2026-12-24",
+      "next": "Jijin (or Shoumik while Jijin is on leave) adds Quickset and the five slot increases; Aisha confirms the Immersive Run.",
       "links": [
         {
           "label": "Sheet",
@@ -6579,12 +6654,20 @@
           "fix": "Arvind replies to Anushka and Jijin in the festival channel."
         },
         {
-          "q": "Quickset's slot timings and details are still missing from the slotting sheet. When will they be added?",
-          "fix": "Anushka updates the sheet so Jijin can add Quickset to the app."
+          "q": "Does the curation sheet now have everything needed to list Quickset (slot times, venue, description, image)?",
+          "fix": "Anushka confirms the Quickset row is complete, then Jijin adds it to the app and website together."
         },
         {
           "q": "Surf and Balance is a different event from aqua slacklining. What happens to the 10 existing aqua slacklining bookings?",
           "fix": "Anushka and Mahiyar confirm whether those athletes are moved or asked to choose again, before Jijin changes the activity."
+        },
+        {
+          "q": "Is the Immersive Run confirmed with its partners?",
+          "fix": "Aisha confirms the partners, then Anushka fills in the slot times, venue, description and image."
+        },
+        {
+          "q": "Are the five slot increases from 24 Dec live in the app?",
+          "fix": "Jijin updates the capacities when back from leave, or Shoumik covers, and confirms in the thread."
         }
       ],
       "keywords": [
@@ -6674,6 +6757,34 @@
           "who": "anushka",
           "text": "Told Jijin they had already discussed this directly.",
           "link": "fd9ifwqjcjbi7kw6xpe3rzd3mr"
+        },
+        {
+          "date": "2026-12-24",
+          "who": "arth",
+          "text": "Checked the tracker: 21 experiences live on app and website. Quickset, Immersive Run, Training Grounds and Bootcamp are not listed.",
+          "link": "or59wk8ygib9dkc6eghfi959xe",
+          "flag": null
+        },
+        {
+          "date": "2026-12-24",
+          "who": "anushka",
+          "text": "Quickset details due by 6 PM; Immersive Run awaits Aisha. Training Grounds and Military Bootcamp stay off the site for now.",
+          "link": "odtfhx1f3bfndj4zi57t4zyx4c",
+          "flag": null
+        },
+        {
+          "date": "2026-12-24",
+          "who": "anushka",
+          "text": "The curation sheet has the updated details for the newly added activities.",
+          "link": "49tzaohkqidk7dq7f1udgcg6ha",
+          "flag": null
+        },
+        {
+          "date": "2026-12-24",
+          "who": "anushka",
+          "text": "Slots up: MMA 15 to 20; Steel Mace and Rope Flow 20 to 25; Animal Flow and JCT 30 to 40.",
+          "link": "3fzoyawdmiymfb7bj9nro1f1xy",
+          "flag": null
         }
       ]
     },
@@ -6740,7 +6851,7 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-23",
+      "last_activity": "2026-12-24",
       "next": "Hansel finishes the Discover screen UI for a phased release to Project 3 athletes and adds persona entry points per Shravan's feedback.",
       "gaps": [
         {
@@ -6831,6 +6942,20 @@
           "who": "hansel",
           "text": "Proposed releasing in phases to test with Project 3 athletes; working on the final Discover screen UI to ship and get feedback.",
           "link": "tjmqgdkh6jyn8ezik57hrmxx6c"
+        },
+        {
+          "date": "2026-12-24",
+          "who": "hansel",
+          "text": "Clarified that the Athlete OS app Discover work is separate from the web Discover page, with its own scope agreed with Shravan.",
+          "link": "941jtzxyq7f5jymetpyi3pxpho",
+          "flag": null
+        },
+        {
+          "date": "2026-12-24",
+          "who": "arth",
+          "text": "Asked to bring the Athlete OS discussion into one place to streamline efforts.",
+          "link": "farcmd7fobd358s8z81qmijnhe",
+          "flag": null
         }
       ],
       "keywords": [
@@ -7001,9 +7126,9 @@
       "shipped": null,
       "product_note": null,
       "requested": "2026-12-21",
-      "last_activity": "2026-12-22",
+      "last_activity": "2026-12-24",
       "status": "on-track",
-      "next": "Jijin updates the APIs to validate the new min/max limits, Jithin reviews and deploys; then they post test results for the 1 and 2 experience tickets.",
+      "next": "Jithin deploys the 1 vs 2 experience limit and posts test results in the Daily Updates thread.",
       "keywords": [
         "experience limit",
         "ticket categories",
@@ -7118,6 +7243,13 @@
           "who": "arth",
           "text": "Asked Jithin to publish the 1-experience ticket for the festival.",
           "link": "9u3nbr3xa7ytzpgacokbsawcfy",
+          "flag": null
+        },
+        {
+          "date": "2026-12-24",
+          "who": "arth",
+          "text": "Asked Jithin to deploy the 1 vs 2 experience ticket limit and post test results.",
+          "link": "xp9ftpzou3gpfcz6y9eu15dcxy",
           "flag": null
         }
       ]
@@ -7241,7 +7373,8 @@
       "type": "bug",
       "workstream": "festival",
       "owners": [
-        "jijin_vj"
+        "jijin_vj",
+        "jithinksunil"
       ],
       "reviewers": [
         "arth"
@@ -7251,9 +7384,9 @@
       "shipped": null,
       "product_note": null,
       "requested": "2026-12-22",
-      "last_activity": "2026-12-23",
+      "last_activity": "2026-12-24",
       "status": "on-track",
-      "next": "Arvind checks the six fixed links; Jijin posts why the missing coupons were never flagged and whether coupon lead IDs should map per event.",
+      "next": "Jithin reviews and deploys backend #178, then frontend #223, and confirms Cubbon can create a coupon.",
       "keywords": [
         "short links",
         "ps8.club/festival",
@@ -7263,12 +7396,20 @@
         {
           "label": "Sheet · short links",
           "url": "https://docs.google.com/spreadsheets/d/1qZi-6NOTyrnVCftuGZI7yYPKCoRwuXkY-p9qlfDOt-0/edit?gid=584674306#gid=584674306"
+        },
+        {
+          "label": "PR · backend #178",
+          "url": "https://github.com/peakst8-Basecamp/peakst8-backend/pull/178"
+        },
+        {
+          "label": "PR · frontend #223",
+          "url": "https://github.com/peakst8-Basecamp/peakst8-frontend/pull/223"
         }
       ],
       "gaps": [
         {
-          "q": "Why were six festival coupons missing without any error being flagged when they were created and added to the sheet?",
-          "fix": "Jijin and Shoumik post the cause in the thread and agree with Arvind whether coupon lead IDs should be mapped per event."
+          "q": "Lead IDs will now work per event. Are both coupon PRs deployed, and does the fix explain the six missing festival coupons?",
+          "fix": "Jithin deploys the backend PR, then the frontend, runs the checks listed in the PR and posts the result in the thread."
         }
       ],
       "timeline": [
@@ -7371,6 +7512,37 @@
           "text": "All 6 festival links are available now.",
           "link": "jq3j9zc843fi3gorngxfjqd1sa",
           "flag": "done"
+        },
+        {
+          "date": "2026-12-24",
+          "who": "arth",
+          "text": "Two PRs up for coupon creation: lead IDs work per event, with a clear message on duplicates. Asked Jithin to review and deploy.",
+          "link": "b5jc816kxibcpewzjit4nwxijh",
+          "flag": null,
+          "refs": [
+            {
+              "label": "PR · backend #178",
+              "url": "https://github.com/peakst8-Basecamp/peakst8-backend/pull/178"
+            },
+            {
+              "label": "PR · frontend #223",
+              "url": "https://github.com/peakst8-Basecamp/peakst8-frontend/pull/223"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "who": "arth",
+          "text": "Same lead ID will be allowed across events, and blocked with a clear message within one event.",
+          "link": "ff4e677kcifzbmsbq75crjet8h",
+          "flag": null
+        },
+        {
+          "date": "2026-12-24",
+          "who": "jithinksunil",
+          "text": "Fixing the Cubbon Classic unknown error on coupon creation now.",
+          "link": "b1bdyfw7gfy178uxmhypxgsz5y",
+          "flag": null
         }
       ]
     },
@@ -7380,19 +7552,20 @@
       "type": "feature",
       "workstream": "festival",
       "owners": [
-        "jijin_vj"
+        "jijin_vj",
+        "jithinksunil"
       ],
       "reviewers": [
         "shravan"
       ],
       "stage": "Building",
-      "status": "at-risk",
+      "status": "on-track",
       "requested": "2026-12-23",
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-23",
-      "next": "Anushka verifies the facilitator list; Jijin then creates the codes and Metabase tracker links and fills the one sheet, testing each link logged out.",
+      "last_activity": "2026-12-24",
+      "next": "Jithin records the Loom video for event admins, then he or Jijin confirms each link works logged out.",
       "keywords": [
         "discount codes",
         "facilitator codes",
@@ -7421,8 +7594,8 @@
           "fix": "Jijin drafts one in the product-notes repo."
         },
         {
-          "q": "The codes, tracker links and sheet were asked for by Wed 23 Dec. When will they be ready?",
-          "fix": "Jijin posts a ready date in the thread once Anushka confirms the facilitator list."
+          "q": "Have the 13 codes, links and trackers been tested logged out and added to the one sheet?",
+          "fix": "Jithin or Jijin tests each link and confirms in the thread; Anushka checks the list against the facilitators."
         },
         {
           "q": "Does Book Tickets from the Instagram short link still count as Instagram in Insights, and is the Instagram link name correct?",
@@ -7506,6 +7679,215 @@
               "url": "https://docs.google.com/spreadsheets/d/1A7C039xU9cX7GZkfGNdR73HPAhAvD7sfALaVxYff3iY/edit?gid=0#gid=0"
             }
           ]
+        },
+        {
+          "date": "2026-12-24",
+          "who": "jithinksunil",
+          "text": "Created 13 facilitator and FITTR codes, each with a public link and a community link that applies the discount.",
+          "link": "cjy4uqpzrb8s8qkbr4syeg3yic",
+          "flag": "done"
+        },
+        {
+          "date": "2026-12-24",
+          "who": "arth",
+          "text": "Asked for a Loom video showing event admins how to use UTMs, codes, short links and QR codes.",
+          "link": "w6hfdahw13yk9pm1snsxbxeaec",
+          "flag": null
+        },
+        {
+          "date": "2026-12-24",
+          "who": "arth",
+          "text": "Asked for a Metabase tracker covering slots and coupon usage, and how to reach the QR code.",
+          "link": "35pd5e4hhi8ixcpwjm5bayyzoy",
+          "flag": null
+        },
+        {
+          "date": "2026-12-24",
+          "who": "jithinksunil",
+          "text": "QR codes can be opened from the manage experience tab.",
+          "link": "7jx79c5e93nz3qaw9nj9x6pt3a",
+          "flag": null
+        },
+        {
+          "date": "2026-12-24",
+          "who": "jithinksunil",
+          "text": "Will record the Loom video after the Cubbon coupon fix.",
+          "link": "b1bdyfw7gfy178uxmhypxgsz5y",
+          "flag": null
+        },
+        {
+          "date": "2026-12-24",
+          "who": "jithinksunil",
+          "text": "Shared Metabase tracker links for all 13 partners.",
+          "link": "8k6h459su3d9ubsgb731ngtskw",
+          "flag": "done"
+        }
+      ]
+    },
+    {
+      "id": "PS-61",
+      "title": "Club onboarding invite codes: 15 new codes now, then an admin screen to create and track them",
+      "type": "feature",
+      "workstream": "clubs",
+      "owners": [
+        "jithinksunil"
+      ],
+      "reviewers": [
+        "arth"
+      ],
+      "stage": "Requested",
+      "status": "on-track",
+      "requested": "2026-12-24",
+      "target": null,
+      "shipped": null,
+      "product_note": null,
+      "last_activity": "2026-12-24",
+      "next": "Jithin adds and tests the 15 codes, then shares them with Arvind and Mahiyar.",
+      "keywords": [
+        "invite code",
+        "invite codes",
+        "club invite"
+      ],
+      "links": [],
+      "gaps": [
+        {
+          "q": "Is there a product note for this?",
+          "fix": "Jithin drafts one in the product-notes repo."
+        },
+        {
+          "q": "Clubs cannot open the onboarding form without an invite code. When will the 15 codes be ready?",
+          "fix": "Jithin confirms in Team Platform once one code is tested end to end."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-24",
+          "who": "arth",
+          "text": "Clubs need an invite code to onboard and none are at hand. Asked Jithin for 15 codes today, then a small admin screen.",
+          "link": "c5jfd5o3btfezqempe8gytjqgr",
+          "flag": null
+        }
+      ]
+    },
+    {
+      "id": "PS-62",
+      "title": "Embedded ticketing growth engine: help organisers get found and track bookings (Cubbon Classic, Find Your Fit)",
+      "type": "feature",
+      "workstream": "platform",
+      "owners": [
+        "jithinksunil"
+      ],
+      "reviewers": [
+        "arth"
+      ],
+      "stage": "Product note",
+      "status": "on-track",
+      "requested": "2026-12-24",
+      "target": null,
+      "shipped": null,
+      "product_note": "https://github.com/peakst8-Basecamp/product-notes/blob/main/embedded-ticketing/GROWTH-ENGINE.md",
+      "last_activity": "2026-12-24",
+      "next": "Jithin reads the note, says what is missing and how fast it can be done, and takes the Cubbon baseline by 31 Dec.",
+      "keywords": [
+        "growth engine",
+        "growth playbook",
+        "aeo",
+        "baseline"
+      ],
+      "links": [
+        {
+          "label": "Product note",
+          "url": "https://github.com/peakst8-Basecamp/product-notes/blob/main/embedded-ticketing/GROWTH-ENGINE.md"
+        },
+        {
+          "label": "Playbook",
+          "url": "https://github.com/peakst8-Basecamp/product-notes/blob/main/embedded-ticketing/GROWTH-PLAYBOOK.md"
+        }
+      ],
+      "gaps": [
+        {
+          "q": "How soon can this be live for Cubbon Classic and Find Your Fit?",
+          "fix": "Jithin replies in the thread with an estimate; baseline by 31 Dec, research list by 9 Jan."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-24",
+          "who": "arth",
+          "text": "Shared the growth engine note and playbook; asked Jithin for a Cubbon baseline by 31 Dec and the research list by 9 Jan.",
+          "link": "x46dq841z3br3m4joadj8x5dwr",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Product note",
+              "url": "https://github.com/peakst8-Basecamp/product-notes/blob/main/embedded-ticketing/GROWTH-ENGINE.md"
+            },
+            {
+              "label": "Playbook",
+              "url": "https://github.com/peakst8-Basecamp/product-notes/blob/main/embedded-ticketing/GROWTH-PLAYBOOK.md"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "who": "arth",
+          "text": "Asked Jithin how fast this can be done for Cubbon and Find Your Fit.",
+          "link": "xp9ftpzou3gpfcz6y9eu15dcxy",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Product note",
+              "url": "https://github.com/peakst8-Basecamp/product-notes/blob/main/embedded-ticketing/GROWTH-ENGINE.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PS-63",
+      "title": "Cross-promote the festival on the Agilitas, One8, Lotto and Hoka sites (ticket offer after a purchase)",
+      "type": "feature",
+      "workstream": "festival",
+      "owners": [
+        "hansel",
+        "arth"
+      ],
+      "reviewers": [
+        "arth"
+      ],
+      "stage": "Requested",
+      "status": "on-track",
+      "requested": "2026-12-24",
+      "target": null,
+      "shipped": null,
+      "product_note": null,
+      "last_activity": "2026-12-24",
+      "next": "Hansel shares the placement options in Team Platform; Arvind sets up a call with the Agilitas team.",
+      "keywords": [
+        "cross-promotion",
+        "agilitas",
+        "one8",
+        "lotto",
+        "hoka"
+      ],
+      "links": [],
+      "gaps": [
+        {
+          "q": "Is there a product note for this?",
+          "fix": "Hansel drafts one in the product-notes repo."
+        },
+        {
+          "q": "Which placements will the Agilitas team agree to, without disrupting their purchase flow?",
+          "fix": "Arvind sets up the call and posts the outcome in the festival channel."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-24",
+          "who": "arth",
+          "text": "Asked for festival offers on product, cart and checkout pages without disrupting purchases, then a call with their team.",
+          "link": "xp9ftpzou3gpfcz6y9eu15dcxy",
+          "flag": null
         }
       ]
     }
@@ -7586,6 +7968,8 @@
     "43pdz7pjx38ojg6negkgiri34y": "PS-11",
     "ezshnk4p63nkzn9wrnuzqn1asr": "PS-42",
     "s1h7k6a367dhzn7smqg7ufym8r": "PS-51",
-    "pjsjjopy8brimr4ormk5j43n1a": "PS-60"
+    "pjsjjopy8brimr4ormk5j43n1a": "PS-60",
+    "c5jfd5o3btfezqempe8gytjqgr": "PS-61",
+    "x46dq841z3br3m4joadj8x5dwr": "PS-62"
   }
 }
