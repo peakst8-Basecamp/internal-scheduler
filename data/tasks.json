@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-24T21:05:00+05:30",
+  "updated": "2026-12-25T21:16:01+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -1704,8 +1704,8 @@
       "target": "2026-12-28",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/onboarding-clubs/",
-      "last_activity": "2026-12-24",
-      "next": "Mahiyar books calls with the 10 HTCs that replied and posts the three daily numbers in the Daily Updates thread.",
+      "last_activity": "2026-12-25",
+      "next": "Mahiyar creates invite codes and starts onboarding FRC and the 10 HTCs that replied, then posts the three daily numbers.",
       "gaps": [
         {
           "q": "We still have no numbers for club onboarding: how many clubs were reached, how many calls are booked, how many joined?",
@@ -2002,6 +2002,13 @@
           "who": "arth",
           "text": "Asked Mahiyar for three numbers daily, evening community calls with minutes, and calls with the 10 HTCs that already replied.",
           "link": "xp9ftpzou3gpfcz6y9eu15dcxy",
+          "flag": null
+        },
+        {
+          "date": "2026-12-25",
+          "who": "arth",
+          "text": "Asked Mahiyar to start onboarding clubs with the new invite codes, beginning with FRC and the HTCs.",
+          "link": "xbxbekrzwpba9kookgjwak7ubc",
           "flag": null
         }
       ],
@@ -7735,14 +7742,14 @@
       "reviewers": [
         "arth"
       ],
-      "stage": "Requested",
+      "stage": "Building",
       "status": "on-track",
       "requested": "2026-12-24",
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-24",
-      "next": "Jithin adds and tests the 15 codes, then shares them with Arvind and Mahiyar.",
+      "last_activity": "2026-12-25",
+      "next": "Mahiyar creates the first codes in the admin panel and tests one end to end on the club onboarding form.",
       "keywords": [
         "invite code",
         "invite codes",
@@ -7755,8 +7762,8 @@
           "fix": "Jithin drafts one in the product-notes repo."
         },
         {
-          "q": "Clubs cannot open the onboarding form without an invite code. When will the 15 codes be ready?",
-          "fix": "Jithin confirms in Team Platform once one code is tested end to end."
+          "q": "Has one invite code been tested end to end, and does the admin panel show who has used each code?",
+          "fix": "Mahiyar tests one code on the onboarding form; Jithin confirms the usage view in the thread."
         }
       ],
       "timeline": [
@@ -7765,6 +7772,20 @@
           "who": "arth",
           "text": "Clubs need an invite code to onboard and none are at hand. Asked Jithin for 15 codes today, then a small admin screen.",
           "link": "c5jfd5o3btfezqempe8gytjqgr",
+          "flag": null
+        },
+        {
+          "date": "2026-12-25",
+          "who": "jithinksunil",
+          "text": "Added club invite code creation to the admin panel.",
+          "link": "5wqb4q67mignxekwsueerg4hjc",
+          "flag": null
+        },
+        {
+          "date": "2026-12-25",
+          "who": "jithinksunil",
+          "text": "Shared the admin logins for Arvind, Shravan and Mahiyar to create codes.",
+          "link": "cns3g4ebcpfatgd8yx76w8d1sh",
           "flag": null
         }
       ]
@@ -7781,13 +7802,13 @@
         "arth"
       ],
       "stage": "Product note",
-      "status": "on-track",
+      "status": "at-risk",
       "requested": "2026-12-24",
       "target": null,
       "shipped": null,
       "product_note": "https://github.com/peakst8-Basecamp/product-notes/blob/main/embedded-ticketing/GROWTH-ENGINE.md",
-      "last_activity": "2026-12-24",
-      "next": "Jithin reads the note, says what is missing and how fast it can be done, and takes the Cubbon baseline by 31 Dec.",
+      "last_activity": "2026-12-25",
+      "next": "Jithin replies in the thread with what is missing and an estimate, and takes the Cubbon baseline by 31 Dec.",
       "keywords": [
         "growth engine",
         "growth playbook",
@@ -7840,6 +7861,13 @@
               "url": "https://github.com/peakst8-Basecamp/product-notes/blob/main/embedded-ticketing/GROWTH-ENGINE.md"
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "who": "arth",
+          "text": "Followed up with Jithin on the growth engine note; no reply in the thread yet.",
+          "link": "9ee4wigfdjgmjg7mhfyi5e7rno",
+          "flag": "gap"
         }
       ]
     },
