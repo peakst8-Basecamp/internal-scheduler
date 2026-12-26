@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-25T21:16:01+05:30",
+  "updated": "2026-12-26T21:06:53+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -7391,9 +7391,9 @@
       "shipped": null,
       "product_note": null,
       "requested": "2026-12-22",
-      "last_activity": "2026-12-24",
-      "status": "on-track",
-      "next": "Jithin reviews and deploys backend #178, then frontend #223, and confirms Cubbon can create a coupon.",
+      "last_activity": "2026-12-26",
+      "status": "at-risk",
+      "next": "Arvind confirms 30% and any usage limit; Jithin updates the six coupons and checks the price drops on both tickets.",
       "keywords": [
         "short links",
         "ps8.club/festival",
@@ -7415,8 +7415,16 @@
       ],
       "gaps": [
         {
-          "q": "Lead IDs will now work per event. Are both coupon PRs deployed, and does the fix explain the six missing festival coupons?",
+          "q": "Do all six team links now take the right discount off both General Access tickets?",
+          "fix": "Arvind confirms the percentage, usage limit and 27 Jan expiry; Jithin opens each link, checks the price and posts the result in the thread."
+        },
+        {
+          "q": "Are both coupon PRs (backend #178, frontend #223) deployed?",
           "fix": "Jithin deploys the backend PR, then the frontend, runs the checks listed in the PR and posts the result in the thread."
+        },
+        {
+          "q": "How do we catch coupons that stop working when ticket categories are changed or hidden?",
+          "fix": "Jithin and Jijin agree a quick coupon check to run whenever an event's ticket categories change."
         }
       ],
       "timeline": [
@@ -7549,6 +7557,34 @@
           "who": "jithinksunil",
           "text": "Fixing the Cubbon Classic unknown error on coupon creation now.",
           "link": "b1bdyfw7gfy178uxmhypxgsz5y",
+          "flag": null
+        },
+        {
+          "date": "2026-12-26",
+          "who": "arth",
+          "text": "All six team festival links open but give no discount on General Access. Asked Jithin and Jijin to recreate them at 30% today.",
+          "link": "j73gqn47jbrmfe8gsde137ztfo",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-26",
+          "who": "jithinksunil",
+          "text": "Cause: the coupons were set up for older ticket categories that are now hidden, so they did not apply to the current ones.",
+          "link": "1tygb4ef8prn581ni3egaepsse",
+          "flag": null
+        },
+        {
+          "date": "2026-12-26",
+          "who": "jithinksunil",
+          "text": "The coupons now apply to all festival categories. Usage limit removed; asked to be told if one is needed.",
+          "link": "49qoh3hzzjneixbn9zifa4mmfo",
+          "flag": null
+        },
+        {
+          "date": "2026-12-26",
+          "who": "jithinksunil",
+          "text": "Asked Arvind whether the discount should change to 30%.",
+          "link": "1u3obyrtp7brzcq5mpsoa95xca",
           "flag": null
         }
       ]
