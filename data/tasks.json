@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-26T21:06:53+05:30",
+  "updated": "2026-12-27T22:25:33+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -1182,8 +1182,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-16",
-      "next": "Hansel and Arvind post a date for the plan per ask; Jayanti and Arvind fix pricing and format for the Invictus cohort.",
+      "last_activity": "2026-12-27",
+      "next": "Jayanti speaks to Varun about a stronger Invictus programme; Arvind and Raghav reply on the commission idea; Hansel posts dates for the six asks.",
       "links": [
         {
           "label": "Link",
@@ -1206,6 +1206,10 @@
         {
           "q": "Pricing, format and the application flow for the 100-founder Invictus cohort are still open. Who decides them and by when?",
           "fix": "Varun drafts the format; Jayanti and Arvind agree pricing; Hansel notes what the platform needs for applications and curation in the Founders Peak thread."
+        },
+        {
+          "q": "Should Founders Peak earn a commission on Invictus programme sign-ups through peakst8?",
+          "fix": "Arvind and Raghav reply to Jayanti in the Founders Peak channel; Jayanti shares what Varun says about improving the proposal."
         }
       ],
       "timeline": [
@@ -1574,6 +1578,13 @@
           "text": "Spoke to Sai on the Stoga and 150 Fit contracts: 6 events for now, pitching them other IPs too.",
           "link": "bbx1ngys33rafca8n1hrdqqwao",
           "flag": "done"
+        },
+        {
+          "date": "2026-12-27",
+          "who": "jayanti",
+          "text": "Invictus wants a 6-week founders programme; she finds the proposal generic. Suggested commission on peakst8 sign-ups.",
+          "link": "3buhh9e85jbndnn69zn94x145w",
+          "flag": null
         }
       ],
       "keywords": [
@@ -2066,8 +2077,8 @@
       "target": "2026-12-24",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/yoska-training-migration/",
-      "last_activity": "2026-12-24",
-      "next": "Rohit tests end to end with real accounts and posts a demo date; Jithin confirms whether 1 Jan holds for Cubbon.",
+      "last_activity": "2026-12-27",
+      "next": "Jithin confirms in the thread when the training module is live; Rohit then checks PUMA is unaffected and closes the open fixes.",
       "links": [
         {
           "label": "Artifact",
@@ -2084,12 +2095,20 @@
       ],
       "gaps": [
         {
-          "q": "Open since 9 Nov (40 days). The deadline has moved from end of December, to ~25 Dec, to 24 Dec. What is the dated checklist from here to go-live?",
-          "fix": "Rohit posts the remaining items with a date each in the Daily Updates thread, and flags the day anything slips."
+          "q": "Production push started on 27 Dec but was not live by 8:46 PM. When does the training module go live?",
+          "fix": "Jithin posts in the training module thread once it is live; Rohit then checks the PUMA side and posts the result."
         },
         {
-          "q": "Chat is now built, but testing with real accounts is still ahead and no go-live was posted for 24 Dec. What is the new date?",
-          "fix": "Rohit posts the go-live date in the Daily Updates thread once the real-account tests are planned."
+          "q": "Which of the 5 PR 177 bugs are fixed, especially the two that block the mobile app (lost workout sync, wrong units)?",
+          "fix": "Rohit marks each bug fixed or open in the training module thread, with the check Jithin listed for each."
+        },
+        {
+          "q": "Are the pace zone data and the week/day limits in place for production?",
+          "fix": "Rohit adds the seed script and the shared limits helper; Jithin confirms the pace zones are filled in production."
+        },
+        {
+          "q": "Open since 9 Nov (40 days). The deadline has moved from end of December, to ~25 Dec, to 24 Dec. What is the dated checklist from here to go-live?",
+          "fix": "Rohit posts the remaining items with a date each in the Daily Updates thread, and flags the day anything slips."
         },
         {
           "q": "Existing Yoska users stay on Yoska (16 Dec). Rohit is still importing coaches, programmes and workouts so plans don't have to be rebuilt. Templates only, with no athlete data?",
@@ -2485,6 +2504,97 @@
           "who": "arth",
           "text": "Cubbon must be live on 1 Jan with training and leaderboard; asked Jithin to say today if the migration puts that at risk.",
           "link": "xp9ftpzou3gpfcz6y9eu15dcxy",
+          "flag": null
+        },
+        {
+          "date": "2026-12-27",
+          "who": "jithinksunil",
+          "text": "Opened a thread on integrating the new training module into the mobile app.",
+          "link": "m86ogrsd6fgzmdre81zemqkfxe",
+          "flag": null
+        },
+        {
+          "date": "2026-12-27",
+          "who": "jithinksunil",
+          "text": "Mobile app endpoints still resolve from Yoska; asked Rohit for v2 versions served by peakst8 with the same responses.",
+          "link": "7ci4xer453fjteohtyo9iqbq8c",
+          "flag": null
+        },
+        {
+          "date": "2026-12-27",
+          "who": "jithinksunil",
+          "text": "5 bugs still in PR 177, found by code review. The first two (lost workout sync, wrong units) block the mobile app.",
+          "link": "5dkx5eoeiifadxyfsw5jdyojgy",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-27",
+          "who": "rohitsharma",
+          "text": "Pushed the new v2 endpoints, keeping Yoska's response format and scoping.",
+          "link": "pdfrgn6catf5byo1pcauztizqo",
+          "flag": null
+        },
+        {
+          "date": "2026-12-27",
+          "who": "jithinksunil",
+          "text": "Some v2 endpoints are still missing; asked Rohit to take a look.",
+          "link": "h7mfp81f4p8r3khm75ge1ieyye",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-27",
+          "who": "jithinksunil",
+          "text": "The bugs raised in the morning are not fixed yet.",
+          "link": "9jkpfe5yd3b378qjfz19dgo34r",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-27",
+          "who": "rohitsharma",
+          "text": "Pushed the remaining endpoints after clearing a conflict with Jithin's changes.",
+          "link": "31oydbe693bez86soy8ymsoema",
+          "flag": null
+        },
+        {
+          "date": "2026-12-27",
+          "who": "jithinksunil",
+          "text": "Merged 48 training migrations into one. Pace zone data and 4 validity checks are not in it; to be solved before production.",
+          "link": "yf85qy1fqff88bq5s5dmtzsbih",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-27",
+          "who": "rohitsharma",
+          "text": "Approach: a seed script for the pace zones, and one shared helper in code for the week and day limits.",
+          "link": "u6bafi6imtgnufi188xkg36jhr",
+          "flag": null
+        },
+        {
+          "date": "2026-12-27",
+          "who": "jithinksunil",
+          "text": "Some fixes are still open, but starting the push to production; asked Rohit for anything to flag before go-live.",
+          "link": "3mf7duebdfnpimztnprm86nfac",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-27",
+          "who": "rohitsharma",
+          "text": "Agreed to the production push.",
+          "link": "iciqsq8m57gh7rycxr6aazw6oc",
+          "flag": null
+        },
+        {
+          "date": "2026-12-27",
+          "who": "jithinksunil",
+          "text": "Not live yet as of 8:46 PM.",
+          "link": "gntzet6esbbppezmkp8b7yprse",
+          "flag": null
+        },
+        {
+          "date": "2026-12-27",
+          "who": "rohitsharma",
+          "text": "Will check that PUMA is not affected once the training module is live.",
+          "link": "4ysx7hh6ufgcudsfmixdta77yh",
           "flag": null
         }
       ],
@@ -5036,8 +5146,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-20",
-      "next": "Arvind reviews Dilip's 20 Dec version of the wall of love, adds LinkedIn showcase posts and links each mention to its source.",
+      "last_activity": "2026-12-27",
+      "next": "Arvind answers Jayanti on using LinkedIn posts; Jayanti posts the Founders Peak links for the wall of love.",
       "keywords": [
         "wall of love",
         "founders peak",
@@ -5158,6 +5268,27 @@
               "url": "https://claude.ai/artifact/Wwnbbqg11RYrsJFZr5rr7L"
             }
           ]
+        },
+        {
+          "date": "2026-12-26",
+          "who": "jayanti",
+          "text": "Shared a reference and asked Arvind to create something similar, and who she can work with on it.",
+          "link": "83h8jdgb1pyw3nuqfpqxywgkia",
+          "flag": null
+        },
+        {
+          "date": "2026-12-27",
+          "who": "arth",
+          "text": "Pointed to the wall of love draft; a Founders Peak version is wanted. Jayanti can post links and they fill in automatically.",
+          "link": "4qw6pgh3pfnd7j45qshf95xeuc",
+          "flag": null
+        },
+        {
+          "date": "2026-12-27",
+          "who": "jayanti",
+          "text": "Asked whether also using LinkedIn posts would make the page too heavy.",
+          "link": "7jmypjnhejn17yi6qxgs899auw",
+          "flag": null
         }
       ]
     },
@@ -8034,6 +8165,10 @@
     "s1h7k6a367dhzn7smqg7ufym8r": "PS-51",
     "pjsjjopy8brimr4ormk5j43n1a": "PS-60",
     "c5jfd5o3btfezqempe8gytjqgr": "PS-61",
-    "x46dq841z3br3m4joadj8x5dwr": "PS-62"
+    "x46dq841z3br3m4joadj8x5dwr": "PS-62",
+    "m86ogrsd6fgzmdre81zemqkfxe": "PS-11",
+    "pdfrgn6catf5byo1pcauztizqo": "PS-11",
+    "83h8jdgb1pyw3nuqfpqxywgkia": "PS-33",
+    "3buhh9e85jbndnn69zn94x145w": "PS-07"
   }
 }
