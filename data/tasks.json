@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2026-12-27T22:25:33+05:30",
+  "updated": "2026-12-28T21:19:53+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -1715,8 +1715,8 @@
       "target": "2026-12-28",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/onboarding-clubs/",
-      "last_activity": "2026-12-25",
-      "next": "Mahiyar creates invite codes and starts onboarding FRC and the 10 HTCs that replied, then posts the three daily numbers.",
+      "last_activity": "2026-12-28",
+      "next": "Arvind replies on the 6262 Fitness proposal; Mahiyar starts onboarding FRC and the 10 HTCs, then posts the three daily numbers.",
       "gaps": [
         {
           "q": "We still have no numbers for club onboarding: how many clubs were reached, how many calls are booked, how many joined?",
@@ -2021,6 +2021,19 @@
           "text": "Asked Mahiyar to start onboarding clubs with the new invite codes, beginning with FRC and the HTCs.",
           "link": "xbxbekrzwpba9kookgjwak7ubc",
           "flag": null
+        },
+        {
+          "date": "2026-12-28",
+          "who": "mahiyar",
+          "text": "Drafted a proposal for 6262 Fitness and asked Arvind for thoughts.",
+          "link": "ewbxacg3qbf3fdmd9zp5r8m3ga",
+          "flag": null,
+          "refs": [
+            {
+              "label": "6262 proposal (artifact)",
+              "url": "https://claude.ai/artifact/Wiy4Q8QLdVLSs7Mzy5C3RR"
+            }
+          ]
         }
       ],
       "keywords": [
@@ -2053,6 +2066,10 @@
         {
           "label": "Sheet · master lead file",
           "url": "https://docs.google.com/spreadsheets/d/1b6LT911uSwRZJ_-7CG49w70V2l-mmMVu9R5Ealp5rgA/edit?gid=1910121382#gid=1910121382"
+        },
+        {
+          "label": "6262 proposal (artifact)",
+          "url": "https://claude.ai/artifact/Wiy4Q8QLdVLSs7Mzy5C3RR"
         }
       ]
     },
@@ -2077,8 +2094,8 @@
       "target": "2026-12-24",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/yoska-training-migration/",
-      "last_activity": "2026-12-27",
-      "next": "Jithin confirms in the thread when the training module is live; Rohit then checks PUMA is unaffected and closes the open fixes.",
+      "last_activity": "2026-12-28",
+      "next": "Rohit closes the open PR 177 comments and shares test results, then confirms PUMA is unaffected.",
       "links": [
         {
           "label": "Artifact",
@@ -2091,24 +2108,28 @@
         {
           "label": "Product note",
           "url": "https://peakst8-basecamp.github.io/product-notes/yoska-training-migration/"
+        },
+        {
+          "label": "Training admin panel",
+          "url": "https://training.peakst8.club"
         }
       ],
       "gaps": [
         {
-          "q": "Production push started on 27 Dec but was not live by 8:46 PM. When does the training module go live?",
-          "fix": "Jithin posts in the training module thread once it is live; Rohit then checks the PUMA side and posts the result."
+          "q": "The module is live with PR 177 comments still open. Which are left, and what are the test results?",
+          "fix": "Rohit marks each comment fixed or open and shares his test cases; Jithin adds results to the mobile test sheet."
         },
         {
-          "q": "Which of the 5 PR 177 bugs are fixed, especially the two that block the mobile app (lost workout sync, wrong units)?",
-          "fix": "Rohit marks each bug fixed or open in the training module thread, with the check Jithin listed for each."
+          "q": "Is PUMA unaffected now that the training module is live?",
+          "fix": "Rohit posts the result of the PUMA check in the training module thread."
         },
         {
-          "q": "Are the pace zone data and the week/day limits in place for production?",
-          "fix": "Rohit adds the seed script and the shared limits helper; Jithin confirms the pace zones are filled in production."
+          "q": "Where do Jithin and Rohit track who is working on what, so the same bug is not fixed twice?",
+          "fix": "Jithin and Rohit agree one shared list (for example GitHub issues) and link it in the training module thread."
         },
         {
-          "q": "Open since 9 Nov (40 days). The deadline has moved from end of December, to ~25 Dec, to 24 Dec. What is the dated checklist from here to go-live?",
-          "fix": "Rohit posts the remaining items with a date each in the Daily Updates thread, and flags the day anything slips."
+          "q": "Are the pace zones filled in production now that the seed script exists?",
+          "fix": "Jithin runs the seed script on production, or confirms it has run, in the training module thread."
         },
         {
           "q": "Existing Yoska users stay on Yoska (16 Dec). Rohit is still importing coaches, programmes and workouts so plans don't have to be rebuilt. Templates only, with no athlete data?",
@@ -2596,6 +2617,89 @@
           "text": "Will check that PUMA is not affected once the training module is live.",
           "link": "4ysx7hh6ufgcudsfmixdta77yh",
           "flag": null
+        },
+        {
+          "date": "2026-12-28",
+          "who": "jithinksunil",
+          "text": "The training module is live in production.",
+          "link": "1h5y6zri97fjf8br3ugzq4jn7a",
+          "flag": "done"
+        },
+        {
+          "date": "2026-12-28",
+          "who": "jithinksunil",
+          "text": "Shared the coach admin panel link for the live training module.",
+          "link": "4dawynk4jjbg9ex183kroybh8r",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Training admin panel",
+              "url": "https://training.peakst8.club"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "who": "jithinksunil",
+          "text": "Migrated and deployed the module; mobile app integration done. Today: pending fixes and improvements in the training module.",
+          "link": "7di9c8crmtniux46xa199tagqy",
+          "flag": null
+        },
+        {
+          "date": "2026-12-28",
+          "who": "rohitsharma",
+          "text": "PR 177: 5 bugs reported fixed, ~20 v2 athlete endpoints built, pace zone seed script added, scoring matches Yoska.",
+          "link": "g8r91j7xdtf4fqj3iuk7sixnae",
+          "flag": "done"
+        },
+        {
+          "date": "2026-12-28",
+          "who": "jithinksunil",
+          "text": "Shared the latest PR 177 open comments file; all of these still need fixes from Rohit.",
+          "link": "w1tnzbr9uifcjpnmttw3nmd6de",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-28",
+          "who": "rohitsharma",
+          "text": "Both fixed the same sync bug, causing conflicts; asked for one place to track who is working on what.",
+          "link": "odwywaszjpfx9ye5s8hwj6cg5c",
+          "flag": "gap"
+        },
+        {
+          "date": "2026-12-28",
+          "who": "arth",
+          "text": "Asked if the migration is all set and tested, and for the test case sheet.",
+          "link": "qpye9mjsq3nkfjp6o1fu8udyha",
+          "flag": null
+        },
+        {
+          "date": "2026-12-28",
+          "who": "rohitsharma",
+          "text": "A few bugs and edge cases are left; will share the file with test cases once done.",
+          "link": "htiatyaeibba5kp4bqro3c3k5h",
+          "flag": null
+        },
+        {
+          "date": "2026-12-28",
+          "who": "jithinksunil",
+          "text": "Shared the mobile test cases sheet (CSV) in reply to Arvind.",
+          "link": "4y3jcn7qc3fk5dt3ck1i7i7zgc",
+          "flag": null
+        },
+        {
+          "date": "2026-12-28",
+          "who": "rohitsharma",
+          "text": "Added a training programme to the test user in production.",
+          "link": "b4u8rwx1gjb73psarog63obqqh",
+          "flag": null
+        },
+        {
+          "date": "2026-12-28",
+          "who": "rohitsharma",
+          "text": "Assigned a coach to the test user after it first showed none; asked Jithin to try again.",
+          "link": "gq3exdkdrigkp8dbdimwpxmb8h",
+          "flag": null
         }
       ],
       "keywords": [
@@ -2934,8 +3038,8 @@
       "target": null,
       "shipped": null,
       "product_note": "https://github.com/peakst8-Basecamp/product-notes/blob/main/embedded-ticketing/USER-EXPERIENCE.md",
-      "last_activity": "2026-12-22",
-      "next": "Jithin finishes the remaining tests on the AI design layer and the SDK update; Arvind takes the Find Your Fit integration forward.",
+      "last_activity": "2026-12-28",
+      "next": "Jithin onboards Find Your Fit and posts the result, then finishes the AI design layer tests and the SDK update.",
       "gaps": [
         {
           "q": "The Cubbon embedded ticketing UX was flagged on 10 Dec and is still not fixed. What is the status against the spec?",
@@ -3054,6 +3158,13 @@
           "who": "arth",
           "text": "Find Your Fit: working on the integration on the app.",
           "link": "9u3nbr3xa7ytzpgacokbsawcfy",
+          "flag": null
+        },
+        {
+          "date": "2026-12-28",
+          "who": "jithinksunil",
+          "text": "Focus for the day: onboard Find Your Fit.",
+          "link": "7di9c8crmtniux46xa199tagqy",
           "flag": null
         }
       ],
@@ -3449,14 +3560,14 @@
       "reviewers": [
         "arth"
       ],
-      "stage": "Building",
+      "stage": "Testing",
       "status": "at-risk",
       "requested": "2026-11-30",
       "target": "2026-12-18",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/onboarding-clubs/",
-      "last_activity": "2026-12-24",
-      "next": "Jithin and Hansel release the web Discover page from staging and post the production link or a firm date.",
+      "last_activity": "2026-12-28",
+      "next": "Shoumik works through Mahiyar's feedback; Arvind reviews and gives the go-live approval.",
       "keywords": [
         "training discovery",
         "training sessions",
@@ -3483,9 +3594,17 @@
         {
           "label": "Artifact",
           "url": "https://claude.ai/artifact/BSAoejJwuh536gp2WezsR9#7a03ea79-b5dc"
+        },
+        {
+          "label": "Staging · Discover",
+          "url": "https://run.peakst8.club/events"
         }
       ],
       "gaps": [
+        {
+          "q": "What is left from Mahiyar's feedback before the Discover page goes to production?",
+          "fix": "Shoumik replies in the thread with what is fixed or parked; Arvind then gives the go-live approval and a date."
+        },
         {
           "q": "Can clubs create their own training plans?",
           "fix": "Arvind answers Hansel in the Discover thread so the design effort is scoped."
@@ -3493,10 +3612,6 @@
         {
           "q": "Will venue onboarding collect the Venue Finder details (timings, needs, tags), or is v1 sport and location only?",
           "fix": "Hansel and Shoumik agree the v1 scope with Arvind in the Discover thread."
-        },
-        {
-          "q": "The web Discover revamp is complete on staging. When does it go to production?",
-          "fix": "Jithin and Hansel post the production link or a firm date in the Daily Updates thread."
         }
       ],
       "timeline": [
@@ -3840,6 +3955,26 @@
           "who": "hansel",
           "text": "The web Discover revamp, including Venues, is complete on staging and awaits production release. The app work is separate.",
           "link": "941jtzxyq7f5jymetpyi3pxpho",
+          "flag": null
+        },
+        {
+          "date": "2026-12-28",
+          "who": "shoumik",
+          "text": "Asked Arvind and Mahiyar for final feedback or go-live approval on the discovery and venue section (staging).",
+          "link": "m8pnt5nzhpbnjmx9gynn73szxe",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Staging · Discover",
+              "url": "https://run.peakst8.club/events"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "who": "mahiyar",
+          "text": "Tested the page and shared a feedback PDF in the thread.",
+          "link": "psjgzrdn3jfmxrauw1yprs4uaa",
           "flag": null
         }
       ]
@@ -5146,8 +5281,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-27",
-      "next": "Arvind answers Jayanti on using LinkedIn posts; Jayanti posts the Founders Peak links for the wall of love.",
+      "last_activity": "2026-12-28",
+      "next": "Jayanti shares the LinkedIn and other post links; Arvind adds them to the Founders Peak wall of love.",
       "keywords": [
         "wall of love",
         "founders peak",
@@ -5288,6 +5423,13 @@
           "who": "jayanti",
           "text": "Asked whether also using LinkedIn posts would make the page too heavy.",
           "link": "7jmypjnhejn17yi6qxgs899auw",
+          "flag": null
+        },
+        {
+          "date": "2026-12-28",
+          "who": "arth",
+          "text": "LinkedIn posts are fine to use; Jayanti can share the links and Arvind will add them.",
+          "link": "rbt5cjbn8ifp8phqqmwat1mg3h",
           "flag": null
         }
       ]
@@ -5484,7 +5626,7 @@
       "target": null,
       "shipped": "2026-12-07",
       "product_note": null,
-      "last_activity": "2026-12-24",
+      "last_activity": "2026-12-28",
       "next": "Jithin or Shoumik moves the athlete to Sculpt Pilates (3:30 PM) while Jijin is on leave, then confirms to Mahiyar.",
       "keywords": [
         "overbooked",
@@ -5668,6 +5810,13 @@
           "text": "On leave today, so the move is still open.",
           "link": "mocue3sop7817dr3g4zhn4waxc",
           "flag": "gap"
+        },
+        {
+          "date": "2026-12-28",
+          "who": "jijin_vj",
+          "text": "Moved one more attendee's paddleboarding slot to Sculpt Pilates, as Mahiyar asked.",
+          "link": "qagwsbmpatd1ijm8iorrw4hp1h",
+          "flag": "done"
         }
       ]
     },
@@ -6445,15 +6594,23 @@
       "target": "2026-12-19",
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-18",
-      "next": "Jijin finishes the membership frontend with admin-defined perks and posts a staging link for a 56 Run Club demo before January.",
+      "last_activity": "2026-12-28",
+      "next": "Mahiyar confirms host access and tests creating a membership on staging; Shoumik fixes what comes up.",
       "links": [
         {
           "label": "Artifact",
           "url": "https://claude.ai/artifact/BSAoejJwuh536gp2WezsR9#7a03ea79-b5dc"
+        },
+        {
+          "label": "Staging · memberships",
+          "url": "https://run.peakst8.club/club/9437c6bd-87b2-41c1-9d7f-a57499c3ba38/manage"
         }
       ],
       "gaps": [
+        {
+          "q": "Target was 19 Dec. When will the membership module be ready for the 56 Run Club demo?",
+          "fix": "Shoumik posts a date in the thread once Mahiyar has tested it on staging."
+        },
         {
           "q": "Is the membership module specced in the club-onboarding product note?",
           "fix": "Shoumik links the section, or adds one in the product-notes repo."
@@ -6512,6 +6669,33 @@
               "url": "https://claude.ai/artifact/BSAoejJwuh536gp2WezsR9#7a03ea79-b5dc"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "who": "mahiyar",
+          "text": "Asked for the link to test the membership piece.",
+          "link": "psjgzrdn3jfmxrauw1yprs4uaa",
+          "flag": null
+        },
+        {
+          "date": "2026-12-28",
+          "who": "shoumik",
+          "text": "Shared the staging page for creating memberships.",
+          "link": "ns5p8minn38f7k3axydscrskbo",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Staging · memberships",
+              "url": "https://run.peakst8.club/club/9437c6bd-87b2-41c1-9d7f-a57499c3ba38/manage"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "who": "shoumik",
+          "text": "Made Mahiyar a host on staging; asked them to log in again and check they can open the page.",
+          "link": "psgbhit5cpyxtx8495nxrcswjw",
+          "flag": null
         }
       ]
     },
@@ -6989,8 +7173,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-24",
-      "next": "Hansel finishes the Discover screen UI for a phased release to Project 3 athletes and adds persona entry points per Shravan's feedback.",
+      "last_activity": "2026-12-28",
+      "next": "Jithin submits the new build for Apple review and posts the status; Hansel finishes the Discover screen UI for Project 3 athletes.",
       "gaps": [
         {
           "q": "Project 3 discussion is spread across the PUMA P3 channel, Daily Updates and DMs. Where is the single record of what is being built and why?",
@@ -7006,7 +7190,7 @@
         },
         {
           "q": "Version 0.7.2 was rejected by Apple and nobody flagged it in the channel. Who watches app review?",
-          "fix": "Shravan and Hansel post every review status in Team Platform; resubmit with build 0.7.10."
+          "fix": "Jithin posts the Apple review status of the new build in Team Platform; Shravan and Hansel keep watching it."
         }
       ],
       "timeline": [
@@ -7094,6 +7278,20 @@
           "text": "Asked to bring the Athlete OS discussion into one place to streamline efforts.",
           "link": "farcmd7fobd358s8z81qmijnhe",
           "flag": null
+        },
+        {
+          "date": "2026-12-28",
+          "who": "jithinksunil",
+          "text": "Athlete OS build 0.8.0 is on TestFlight with the training module; submitting a new build for Apple review today.",
+          "link": "7di9c8crmtniux46xa199tagqy",
+          "flag": null
+        },
+        {
+          "date": "2026-12-28",
+          "who": "jithinksunil",
+          "text": "Asked the team to install the 0.8.0 iOS build and test.",
+          "link": "xgsyd3yaqtdyzgswjd4bbkssrc",
+          "flag": null
         }
       ],
       "keywords": [
@@ -7170,14 +7368,14 @@
       "reviewers": [
         "jithinksunil"
       ],
-      "stage": "Assigned",
-      "status": "at-risk",
+      "stage": "Shipped",
+      "status": "shipped",
       "requested": "2026-12-19",
       "target": null,
-      "shipped": null,
+      "shipped": "2026-12-28",
       "product_note": null,
-      "last_activity": "2026-12-21",
-      "next": "Shoumik and Jijin reply to Arvind in the thread: which logs carry the sensitive fields, whether they are masked, and a fix date.",
+      "last_activity": "2026-12-28",
+      "next": "Nothing left here; the unnecessary logs are tracked in PS-55.",
       "keywords": [
         "log groups",
         "logs",
@@ -7185,12 +7383,7 @@
         "logging"
       ],
       "links": [],
-      "gaps": [
-        {
-          "q": "Which log groups and fields are affected, and is there a fix date?",
-          "fix": "Shoumik and Jijin reply in the Team Platform thread with the affected logs and a date; Jithin reviews."
-        }
-      ],
+      "gaps": [],
       "timeline": [
         {
           "date": "2026-12-19",
@@ -7205,6 +7398,13 @@
           "text": "Asked if this is fixed; no reply in the thread since it was flagged on 19 Dec.",
           "link": "ht8i5sstqpnqz8uyb58zapjz6r",
           "flag": "gap"
+        },
+        {
+          "date": "2026-12-28",
+          "who": "jithinksunil",
+          "text": "Confirmed: the leak of critical information into the logs is fixed.",
+          "link": "fcquttitiigodfezw6o4o9q74c",
+          "flag": "done"
         }
       ]
     },
@@ -7222,20 +7422,25 @@
         "jithinksunil"
       ],
       "stage": "Assigned",
-      "status": "on-track",
+      "status": "at-risk",
       "requested": "2026-12-21",
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-21",
-      "next": "Rohit checks the Yoska backend logs; Jijin and Shoumik clean up the logs they own and fix any real issues found.",
+      "last_activity": "2026-12-28",
+      "next": "Shoumik and Jijin remove the remaining unnecessary logs and post an update; Rohit checks the Yoska backend logs.",
       "keywords": [
         "cloudwatch",
         "log noise",
         "unnecessary logs"
       ],
       "links": [],
-      "gaps": [],
+      "gaps": [
+        {
+          "q": "Which unnecessary logs are still being written, and when will they be removed?",
+          "fix": "Shoumik and Jijin remove what is not needed and post an update in the log thread."
+        }
+      ],
       "timeline": [
         {
           "date": "2026-12-21",
@@ -7243,6 +7448,13 @@
           "text": "Too much noise in CloudWatch: asked Rohit, Jijin and Shoumik to fix real issues and remove unnecessary logs. Marked important.",
           "link": "yo55t183ab8omed3xm18k8wd1a",
           "flag": null
+        },
+        {
+          "date": "2026-12-28",
+          "who": "jithinksunil",
+          "text": "Unnecessary logs are still there; asked Shoumik and Jijin to remove what is not needed and post an update.",
+          "link": "93j999tmktbwdytqgz5ber4oqe",
+          "flag": "gap"
         }
       ]
     },
@@ -8169,6 +8381,8 @@
     "m86ogrsd6fgzmdre81zemqkfxe": "PS-11",
     "pdfrgn6catf5byo1pcauztizqo": "PS-11",
     "83h8jdgb1pyw3nuqfpqxywgkia": "PS-33",
-    "3buhh9e85jbndnn69zn94x145w": "PS-07"
+    "3buhh9e85jbndnn69zn94x145w": "PS-07",
+    "m8pnt5nzhpbnjmx9gynn73szxe": "PS-21",
+    "ewbxacg3qbf3fdmd9zp5r8m3ga": "PS-10"
   }
 }
