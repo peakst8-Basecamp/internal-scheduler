@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2027-01-01T06:00:19+05:30",
+  "updated": "2027-01-01T21:10:19+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -2166,13 +2166,13 @@
         "arth"
       ],
       "stage": "Testing",
-      "status": "on-track",
+      "status": "at-risk",
       "requested": "2026-11-09",
       "target": "2027-01-11",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/yoska-training-migration/",
-      "last_activity": "2026-12-31",
-      "next": "Rohit tests the sync-fix PR on imported real data and settles enum-based activity matching (HealthKit/Connect only) with Jithin.",
+      "last_activity": "2027-01-01",
+      "next": "Rohit fixes the 5 must-fix items on PR 185 (missing database migration first); Jithin re-checks, merges and deploys the training module.",
       "links": [
         {
           "label": "Artifact",
@@ -2193,6 +2193,18 @@
       ],
       "gaps": [
         {
+          "q": "Cubbon Classic was due live with training on 1 Jan, but the latest builds are not in production. What is the new date?",
+          "fix": "Jithin and Rohit post a go-live date in the Cubbon training module thread once PR 185 is ready to merge."
+        },
+        {
+          "q": "Which of the 5 must-fix items and 9 pending sync issues on PR 185 are still open?",
+          "fix": "Rohit marks each item fixed or open in Jithin's two threads; Jithin re-checks before merging."
+        },
+        {
+          "q": "Should leaderboards and challenges score on distance only, so a coach's done tick counts everywhere?",
+          "fix": "Jithin and Rohit get the coach's view (Cubbon first) and confirm the rule in the training module thread."
+        },
+        {
           "q": "The plan has dates, but who owns each phase, and where is the tech spec?",
           "fix": "Jithin adds an owner per phase and links the tech spec in the plan thread."
         },
@@ -2207,14 +2219,6 @@
         {
           "q": "Where do Jithin and Rohit track who is working on what, so the same bug is not fixed twice?",
           "fix": "Jithin and Rohit agree one shared list (for example GitHub issues) and link it in the training module thread."
-        },
-        {
-          "q": "The training module sync has critical issues (sport matching, wrong links, scoring). Which are fixed so far?",
-          "fix": "Rohit works through the critical items first and marks each fixed or open in Jithin's thread."
-        },
-        {
-          "q": "Planned activities match on synonyms (long_run, short_run) but the workout table only has a type enum like RUN. How will they match reliably?",
-          "fix": "Rohit and Jithin agree an enum-based mapping from HealthKit/Connect types and confirm it in the training module thread."
         },
         {
           "q": "When will the rule that counts the run closest to the coach's assigned distance be in the migration?",
@@ -3030,6 +3034,97 @@
           "text": "Will remove them after importing all users' Strava data, to complete the transition.",
           "link": "ptio3fazb78z5c3ktyg6rk71kw",
           "flag": null
+        },
+        {
+          "date": "2027-01-01",
+          "who": "rohitsharma",
+          "text": "Workout completion rules built: one shared rule, coach approval for manual workouts, past weeks locked. Yoska data import done.",
+          "link": "iyxmufgchi8hpgpz7dzbgpdoty",
+          "flag": null
+        },
+        {
+          "date": "2027-01-01",
+          "who": "jithinksunil",
+          "text": "Opened a thread to close the Cubbon Classic training module onboarding.",
+          "link": "dx9u4jtjn7bnufuoaagdy7ub8o",
+          "flag": null
+        },
+        {
+          "date": "2027-01-01",
+          "who": "jithinksunil",
+          "text": "Asked Rohit to be ready with the coach UI requirements for the 1 PM training module call.",
+          "link": "93gx5je14pyd9xhbx5wzetj66o",
+          "flag": null
+        },
+        {
+          "date": "2027-01-01",
+          "who": "rohitsharma",
+          "text": "Latest frontend and backend builds are not deployed to production yet; still local.",
+          "link": "tg498ztrrjygzn1mpx5eo4dktw",
+          "flag": "gap"
+        },
+        {
+          "date": "2027-01-01",
+          "who": "jithinksunil",
+          "text": "The PRs have merge conflicts; asked Rohit to fix them.",
+          "link": "stmsy57tp3drujfscqh9qjyuia",
+          "flag": null
+        },
+        {
+          "date": "2027-01-01",
+          "who": "jithinksunil",
+          "text": "Asked that merge conflicts be fixed before requesting PR approval.",
+          "link": "obnwam6fo7yyxbd6ghyi7r8kzo",
+          "flag": null
+        },
+        {
+          "date": "2027-01-01",
+          "who": "jithinksunil",
+          "text": "Opened a thread on the payments setup in the training module.",
+          "link": "sc39a1ti9pgaie6rr8aa6n9mro",
+          "flag": null
+        },
+        {
+          "date": "2027-01-01",
+          "who": "jithinksunil",
+          "text": "Payments and subscriptions move from phase 4 to phase 2, at Krishna's request.",
+          "link": "81xxyieb6tgqb8k335wxqr1wyy",
+          "flag": null
+        },
+        {
+          "date": "2027-01-01",
+          "who": "jithinksunil",
+          "text": "Payments work is already in progress and will be covered in phase 2.",
+          "link": "ebddd4x4fpgnxqe1xc1kfei7ac",
+          "flag": null
+        },
+        {
+          "date": "2027-01-01",
+          "who": "rohitsharma",
+          "text": "Payments: says it is all sorted with respect to main.",
+          "link": "xu9a4zx7xpbpmqky9fnnxcmc1r",
+          "flag": null
+        },
+        {
+          "date": "2027-01-01",
+          "who": "jithinksunil",
+          "text": "Checked PR 185: 22 of 31 sync issues fixed, including all matching ones; 9 pending. Code check only, not tested on real data.",
+          "link": "bazgaja8iprmxczc1q58fkozga",
+          "flag": "done"
+        },
+        {
+          "date": "2027-01-01",
+          "who": "jithinksunil",
+          "text": "PR 185 has no conflicts now, but 5 fixes are needed before merge, including a missing database migration; 4 more before athletes use it.",
+          "link": "1n4c8hbyfpy9t87jgihh38d9by",
+          "flag": "gap"
+        },
+        {
+          "date": "2027-01-01",
+          "who": "rohitsharma",
+          "text": "Most pending items sorted, except #15 (coach's done tick vs leaderboard): distance-only or pace scoring is a coach's call.",
+          "link": "w4zx7pksypnhznkn9kzywxm3go",
+          "flag": null
         }
       ],
       "keywords": [
@@ -3369,8 +3464,8 @@
       "target": null,
       "shipped": null,
       "product_note": "https://github.com/peakst8-Basecamp/product-notes/blob/main/embedded-ticketing/USER-EXPERIENCE.md",
-      "last_activity": "2026-12-31",
-      "next": "Jithin merges PRs 227/183 (single buffer setting) and confirms Find Your Fit is live after the call.",
+      "last_activity": "2027-01-01",
+      "next": "Jithin posts the outcome of the 1 Jan Find Your Fit tech call and whether PRs 227/183 are merged and live.",
       "gaps": [
         {
           "q": "The Cubbon embedded ticketing UX was flagged on 10 Dec and is still not fixed. What is the status against the spec?",
@@ -3576,6 +3671,13 @@
           "who": "shoumik",
           "text": "Approved merging the PRs.",
           "link": "tcyof5954pbdmej178y1r845pr",
+          "flag": null
+        },
+        {
+          "date": "2027-01-01",
+          "who": "jithinksunil",
+          "text": "Call with the Find Your Fit tech team at 12:15 PM.",
+          "link": "fciboq6njtbszchdaht3g68xjh",
           "flag": null
         }
       ],
@@ -9684,6 +9786,13 @@
               "url": "https://docs.google.com/document/d/1xnzI6xvwKi01CY3jeFRJWigFb17utiXHLU_CpaC6l38/edit?tab=t.0#heading=h.e6it873b2wp8"
             }
           ]
+        },
+        {
+          "date": "2026-12-31",
+          "who": "sagar",
+          "text": "Reviewed the social plan with a few changes; the rest is good.",
+          "link": "xi6u3fyz1b8cfjeuafjsajrmbo",
+          "flag": null
         }
       ]
     },
@@ -9802,6 +9911,61 @@
           "flag": null
         }
       ]
+    },
+    {
+      "id": "PS-69",
+      "title": "HYROX Bhutan website: add PostHog analytics",
+      "type": "feature",
+      "workstream": "platform",
+      "owners": [
+        "jijin_vj",
+        "jithinksunil"
+      ],
+      "reviewers": [
+        "shravan"
+      ],
+      "stage": "Assigned",
+      "status": "on-track",
+      "requested": "2027-01-01",
+      "target": null,
+      "shipped": null,
+      "product_note": null,
+      "last_activity": "2027-01-01",
+      "next": "Jijin adds PostHog to the HYROX Bhutan marketing website and confirms in the thread.",
+      "keywords": [
+        "posthog bhutan",
+        "hyrox bhutan analytics"
+      ],
+      "links": [],
+      "gaps": [
+        {
+          "q": "Is there a product note for this?",
+          "fix": "Jijin drafts one in the product-notes repo."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2027-01-01",
+          "who": "jithinksunil",
+          "text": "Opened a thread for PostHog analytics on the HYROX Bhutan marketing website.",
+          "link": "gi18fuy793fr8da17dy7k35brh",
+          "flag": null
+        },
+        {
+          "date": "2027-01-01",
+          "who": "jithinksunil",
+          "text": "Asked Jijin to add PostHog analytics to the HYROX Bhutan marketing website.",
+          "link": "ztyfkayytiyomrky7739oym94r",
+          "flag": null
+        },
+        {
+          "date": "2027-01-01",
+          "who": "jithinksunil",
+          "text": "Added Jijin as a collaborator.",
+          "link": "cjrtcdqzojrk9m4eoejp6ncbde",
+          "flag": null
+        }
+      ]
     }
   ],
   "threads": {
@@ -9908,6 +10072,9 @@
     "bb46r86d5pnxjmm1jbhn6judic": "PS-62",
     "aut9deyeg3ru3gduujdykaidcy": "PS-64",
     "treitzmciigd7khg65j9yredfc": "PS-67",
-    "nemt58xo6pd1dkd6oego6razaa": "PS-68"
+    "nemt58xo6pd1dkd6oego6razaa": "PS-68",
+    "dx9u4jtjn7bnufuoaagdy7ub8o": "PS-11",
+    "sc39a1ti9pgaie6rr8aa6n9mro": "PS-11",
+    "gi18fuy793fr8da17dy7k35brh": "PS-69"
   }
 }
