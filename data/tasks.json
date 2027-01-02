@@ -108,7 +108,7 @@
     },
     "watchlist_url": "https://watch.ps8.in"
   },
-  "updated": "2027-01-01T21:10:19+05:30",
+  "updated": "2027-01-02T23:10:01+05:30",
   "mm": "https://mattermost.ps8.in/peakst8/pl/",
   "stages": [
     "Requested",
@@ -1183,7 +1183,7 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-27",
+      "last_activity": "2027-01-02",
       "next": "Jayanti speaks to Varun about a stronger Invictus programme; Arvind and Raghav reply on the commission idea; Hansel posts dates for the six asks.",
       "links": [
         {
@@ -1211,6 +1211,10 @@
         {
           "q": "Should Founders Peak earn a commission on Invictus programme sign-ups through peakst8?",
           "fix": "Arvind and Raghav reply to Jayanti in the Founders Peak channel; Jayanti shares what Varun says about improving the proposal."
+        },
+        {
+          "q": "Have the broken Founders Peak images been re-uploaded?",
+          "fix": "Jayanti re-uploads them and confirms in the Founders Peak channel; Jijin helps if they break again."
         }
       ],
       "timeline": [
@@ -1585,6 +1589,13 @@
           "who": "jayanti",
           "text": "Invictus wants a 6-week founders programme; she finds the proposal generic. Suggested commission on peakst8 sign-ups.",
           "link": "3buhh9e85jbndnn69zn94x145w",
+          "flag": null
+        },
+        {
+          "date": "2027-01-02",
+          "who": "arth",
+          "text": "Some images look broken; asked Jayanti to re-upload. UTM links are now on the manage experience page to compare channels.",
+          "link": "5nmxdgnqgf8xuc7xgk661sh11y",
           "flag": null
         }
       ],
@@ -3464,7 +3475,7 @@
       "target": null,
       "shipped": null,
       "product_note": "https://github.com/peakst8-Basecamp/product-notes/blob/main/embedded-ticketing/USER-EXPERIENCE.md",
-      "last_activity": "2027-01-01",
+      "last_activity": "2027-01-02",
       "next": "Jithin posts the outcome of the 1 Jan Find Your Fit tech call and whether PRs 227/183 are merged and live.",
       "gaps": [
         {
@@ -3678,6 +3689,20 @@
           "who": "jithinksunil",
           "text": "Call with the Find Your Fit tech team at 12:15 PM.",
           "link": "fciboq6njtbszchdaht3g68xjh",
+          "flag": null
+        },
+        {
+          "date": "2027-01-02",
+          "who": "shoumik",
+          "text": "Asked Jijin whether activity and slot selection is enabled in embedded ticketing.",
+          "link": "henqxpcxj3ybibmjmrrn48mcgr",
+          "flag": null
+        },
+        {
+          "date": "2027-01-02",
+          "who": "jijin_vj",
+          "text": "Confirmed it is enabled.",
+          "link": "4ejcm9t5o7nadmw47hysu3fbpe",
           "flag": null
         }
       ],
@@ -4090,8 +4115,8 @@
       "target": "2026-12-18",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/onboarding-clubs/",
-      "last_activity": "2026-12-31",
-      "next": "Web venue and club pages are live; Hansel shares the club page design list and Jijin finishes the app Discover tab.",
+      "last_activity": "2027-01-02",
+      "next": "Hansel and Jijin hide Venues in the app and show all live clubs, and reply with dates by Mon 4 Jan.",
       "keywords": [
         "training discovery",
         "training sessions",
@@ -4538,6 +4563,13 @@
           "text": "Told Arvind and Mahiyar it's live (club page and memberships).",
           "link": "un81yerf1fgauk5dmwjj58unqw",
           "flag": "done"
+        },
+        {
+          "date": "2027-01-02",
+          "who": "arth",
+          "text": "App review: hide Venues for now, show all live clubs (not just peakst8), and grow listings (6 of 11 are our own).",
+          "link": "a9kdseaxdbd3ibpyr85xtqy71h",
+          "flag": null
         }
       ]
     },
@@ -5192,12 +5224,12 @@
         "arth"
       ],
       "stage": "Assigned",
-      "status": "on-track",
+      "status": "at-risk",
       "requested": "2026-12-03",
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-31",
+      "last_activity": "2027-01-02",
       "next": "Jijin and Shoumik each run the reference video kit on one video, then share a one-page plan with owners and a demo date.",
       "keywords": [
         "content experiment",
@@ -5297,6 +5329,13 @@
           "who": "arth",
           "text": "Asked Shoumik and Jijin for their thoughts; would like to close this piece.",
           "link": "zeaqac1be3n9jg1g7445pb31mc",
+          "flag": "gap"
+        },
+        {
+          "date": "2027-01-02",
+          "who": "arth",
+          "text": "Asked the team to acknowledge messages in the channel; no reply yet on the content experiment plan.",
+          "link": "wjnpsrsrxfy67fm7kkobezqsjc",
           "flag": "gap"
         }
       ]
@@ -6803,12 +6842,12 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2026-12-31",
-      "next": "Hansel and Jijin add a \"get more info\" CTA in the homepage festival section leading to peakst8.club/festival.",
+      "last_activity": "2027-01-02",
+      "next": "Nav bar now opens the festival page; Hansel and Jijin add the \"get more info\" CTA in the homepage festival section.",
       "gaps": [
         {
-          "q": "The peakst8 homepage still says \"join the waitlist\". When will the festival section link to the festival page?",
-          "fix": "Hansel and Jijin add the CTA to peakst8.club/festival and confirm in the festival channel."
+          "q": "The nav bar now leads to the festival page. Is the \"get more info\" CTA in the homepage festival section live too?",
+          "fix": "Hansel and Jijin add the CTA to peakst8.club/festival, replace \"join the waitlist\", and confirm in the festival channel."
         },
         {
           "q": "Book Tickets leads to another info page, then Register, then the event page again. When will it go straight to booking?",
@@ -7167,6 +7206,40 @@
           "text": "Agreed; Hansel to work with Jijin to set up the CTA.",
           "link": "pf7r1bsbnt8apgtz5pus6xswxc",
           "flag": null
+        },
+        {
+          "date": "2027-01-02",
+          "who": "arth",
+          "text": "Asked Jijin to send \"festival\" in the nav bar to the festival landing page.",
+          "link": "qdhph8zkbbniffkkuoyiwhkrmc",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Festival page",
+              "url": "https://peakst8.club/festival/"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "who": "jijin_vj",
+          "text": "Updated the festival nav link.",
+          "link": "ertp5jqefbgkjddut3cu79t4th",
+          "flag": null
+        },
+        {
+          "date": "2027-01-02",
+          "who": "arth",
+          "text": "Asked that this also go to the landing page and not the app.",
+          "link": "jk9ny9smyjb5bbfhqc3tryxo1a",
+          "flag": null
+        },
+        {
+          "date": "2027-01-02",
+          "who": "jijin_vj",
+          "text": "Done: the remaining link now goes to the festival landing page too.",
+          "link": "zair6iuec78f7jdfqjc5a4iaya",
+          "flag": "done"
         }
       ]
     },
@@ -7325,8 +7398,8 @@
       "target": "2026-12-19",
       "shipped": "2026-12-31",
       "product_note": null,
-      "last_activity": "2026-12-31",
-      "next": "Live; Shoumik turns on perks and tests a real payment, renewal and failed payment before the January demo, with dates.",
+      "last_activity": "2027-01-02",
+      "next": "Jijin and Shoumik take Memberships off production, then finish testing; Hansel approves before it returns.",
       "links": [
         {
           "label": "Artifact",
@@ -7345,6 +7418,10 @@
         {
           "q": "Is the membership module specced in the club-onboarding product note?",
           "fix": "Shoumik links the section, or adds one in the product-notes repo."
+        },
+        {
+          "q": "Arvind asked for Memberships to come off production until tested and approved. When will it be hidden?",
+          "fix": "Jijin and Shoumik hide it and confirm in Team Platform; Hansel approves before it goes back live."
         }
       ],
       "keywords": [
@@ -7496,6 +7573,13 @@
           "text": "Confirmed the club page and memberships are live.",
           "link": "rr8t5b5kafdfunxkdddt7b9y3r",
           "flag": "done"
+        },
+        {
+          "date": "2027-01-02",
+          "who": "arth",
+          "text": "Asked to take Memberships off production: not tested or approved yet.",
+          "link": "a9kdseaxdbd3ibpyr85xtqy71h",
+          "flag": "gap"
         }
       ]
     },
@@ -9419,13 +9503,13 @@
         "arth"
       ],
       "stage": "Product note",
-      "status": "on-track",
+      "status": "at-risk",
       "requested": "2026-12-30",
       "target": "2027-01-12",
       "shipped": null,
       "product_note": "https://peakst8-basecamp.github.io/product-notes/club-page/",
-      "last_activity": "2026-12-31",
-      "next": "Shoumik and Jijin write the Club Bio tech spec by Tue 5 Jan; Hansel shares design screens by Wed 6 Jan.",
+      "last_activity": "2027-01-02",
+      "next": "Hansel, Shoumik, Jijin, Jithin and Mahiyar reply with a yes or a new date; the tech spec is due Tue 5 Jan.",
       "keywords": [
         "linktree",
         "club page",
@@ -9478,6 +9562,13 @@
               "url": "https://github.com/peakst8-Basecamp/product-notes/blob/open-tasks/OPEN-TASKS.md"
             }
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "who": "arth",
+          "text": "Asked again for a simple acknowledgement; nobody has confirmed the Club Bio dates yet.",
+          "link": "mj19kimatfg8if7g1ijzndb4ja",
+          "flag": "gap"
         }
       ]
     },
@@ -9930,8 +10021,8 @@
       "target": null,
       "shipped": null,
       "product_note": null,
-      "last_activity": "2027-01-01",
-      "next": "Jijin adds PostHog to the HYROX Bhutan marketing website and confirms in the thread.",
+      "last_activity": "2027-01-02",
+      "next": "Jithin replies to Arvind on PostHog vs GA4 and who asked for it; then Jijin adds the agreed tool.",
       "keywords": [
         "posthog bhutan",
         "hyrox bhutan analytics"
@@ -9941,6 +10032,10 @@
         {
           "q": "Is there a product note for this?",
           "fix": "Jijin drafts one in the product-notes repo."
+        },
+        {
+          "q": "Is PostHog needed for the HYROX Bhutan site, or is GA4 enough, and who raised the request?",
+          "fix": "Jithin replies to Arvind in the thread; Jijin starts once the tool is agreed."
         }
       ],
       "timeline": [
@@ -9964,6 +10059,82 @@
           "text": "Added Jijin as a collaborator.",
           "link": "cjrtcdqzojrk9m4eoejp6ncbde",
           "flag": null
+        },
+        {
+          "date": "2027-01-02",
+          "who": "arth",
+          "text": "Asked if PostHog is needed or simple GA4 would do, and who raised the request.",
+          "link": "apd5weu8a3n6pnpx8wk8ck9src",
+          "flag": null
+        }
+      ]
+    },
+    {
+      "id": "PS-70",
+      "title": "app.peakst8.club: close the visible UX gaps and make the app stand out",
+      "type": "improvement",
+      "workstream": "platform",
+      "owners": [
+        "hansel",
+        "jijin_vj",
+        "shoumik",
+        "mahiyar"
+      ],
+      "reviewers": [
+        "arth"
+      ],
+      "stage": "Requested",
+      "status": "on-track",
+      "requested": "2027-01-02",
+      "target": null,
+      "shipped": null,
+      "product_note": null,
+      "last_activity": "2027-01-02",
+      "next": "Hansel, Jijin, Shoumik and Mahiyar reply with dates by Mon 4 Jan.",
+      "keywords": [
+        "app.peakst8.club",
+        "app ux",
+        "ux gaps",
+        "app listings",
+        "blurred profile"
+      ],
+      "links": [
+        {
+          "label": "Drive · app UX screenshots",
+          "url": "https://drive.google.com/drive/folders/1CpP_Px1_QsNjGdMX0Le9zHApJNRDLLLz"
+        }
+      ],
+      "gaps": [
+        {
+          "q": "Is there a product note for this?",
+          "fix": "Hansel drafts one in the product-notes repo."
+        },
+        {
+          "q": "When will each UI/UX fix be done?",
+          "fix": "Hansel and Jijin reply with a date per fix by Mon 4 Jan."
+        },
+        {
+          "q": "6 of the 11 app listings are our own. How will listings grow in January?",
+          "fix": "Mahiyar shares a January listings plan with target clubs and dates."
+        },
+        {
+          "q": "Will Strava data come through HealthKit or a direct Strava connection?",
+          "fix": "Hansel and Jijin recommend one option in the thread; Arvind confirms."
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2027-01-02",
+          "who": "arth",
+          "text": "App is live but feels incomplete: UX fixes listed, Hansel owns, Jijin is contact, Shoumik supports. Dates due Mon 4 Jan.",
+          "link": "a9kdseaxdbd3ibpyr85xtqy71h",
+          "flag": null,
+          "refs": [
+            {
+              "label": "Drive · app UX screenshots",
+              "url": "https://drive.google.com/drive/folders/1CpP_Px1_QsNjGdMX0Le9zHApJNRDLLLz"
+            }
+          ]
         }
       ]
     }
@@ -10075,6 +10246,12 @@
     "nemt58xo6pd1dkd6oego6razaa": "PS-68",
     "dx9u4jtjn7bnufuoaagdy7ub8o": "PS-11",
     "sc39a1ti9pgaie6rr8aa6n9mro": "PS-11",
-    "gi18fuy793fr8da17dy7k35brh": "PS-69"
+    "gi18fuy793fr8da17dy7k35brh": "PS-69",
+    "qdhph8zkbbniffkkuoyiwhkrmc": "PS-42",
+    "ertp5jqefbgkjddut3cu79t4th": "PS-42",
+    "henqxpcxj3ybibmjmrrn48mcgr": "PS-14",
+    "4ejcm9t5o7nadmw47hysu3fbpe": "PS-14",
+    "a9kdseaxdbd3ibpyr85xtqy71h": "PS-70",
+    "5nmxdgnqgf8xuc7xgk661sh11y": "PS-07"
   }
 }
